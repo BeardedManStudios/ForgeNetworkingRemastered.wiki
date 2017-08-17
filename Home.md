@@ -1,4 +1,4 @@
-Welcome to the ForgeNetworkingRemastered wiki!
+![](http://i.imgur.com/ezLjujn.png)
 
 # Important
 * [[Upgrading instructions]]
