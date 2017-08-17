@@ -9,6 +9,8 @@ And make your project work off of those copies, not the originals, because they 
 
 Apparently in latest versions any usage of this file was removed and now the FNR editor works directly with `.cs` and `.meta` files of generated classes. This means this file is not required anymore for upgrading.
 
+https://github.com/BeardedManStudios/ForgeNetworkingRemastered/commit/b1db7c3b24aed6f3669380acc1a7affcd9ad20f4
+
 ![](http://i.imgur.com/5ZEF6pw.png)
 
 ## Upgrading instructions for later versions that don't use the `.bin` file:
