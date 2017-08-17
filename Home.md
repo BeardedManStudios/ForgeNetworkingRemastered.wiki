@@ -5,4 +5,5 @@ Welcome to the ForgeNetworkingRemastered wiki!
 
 ### Basic
 
-[[Understanding server/owner/other]]
+* [[Understanding server/owner/other]]
+* [[Starting up MasterServer and NatPunch on DigitalOcean droplet]]
