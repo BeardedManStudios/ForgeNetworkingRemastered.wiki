@@ -1,5 +1,7 @@
 Welcome to the ForgeNetworkingRemastered wiki!
 
+# Important
+* [[Upgradint instructions]]
 
 # Tutorials/Tips
 
