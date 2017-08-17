@@ -5,6 +5,11 @@ If you're using NetworkManager, make a copy of it and put inside your own projec
 If you're using any MainMenu scenes, copy them and put them in your project folder.
 And make your project work off of those copies, not the originals, because they will be overwritten by upgrade.
 
+## The `.bin` file
+
+Apparently in latest versions any usage of this file was removed and now the FNR editor works directly with `.cs` and `.meta` files of generated classes. This means this file is not required anymore for upgrading.
+
+![](http://i.imgur.com/5ZEF6pw.png)
 
 ## Upgrading instructions for later versions that don't use the `.bin` file:
 
