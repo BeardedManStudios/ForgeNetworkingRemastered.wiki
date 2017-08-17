@@ -1,4 +1,4 @@
-Before upgrading:
+## Before upgrading:
 
 Make sure you don'y use any of the prefabs in the FNR folder.
 If you're using NetworkManager, make a copy of it and put inside your own project folder.
@@ -6,7 +6,7 @@ If you're using any MainMenu scenes, copy them and put them in your project fold
 And make your project work off of those copies, not the originals, because they will be overwritten by upgrade.
 
 
-Upgrading instructions for later versions that don't use the `.bin` file:
+## Upgrading instructions for later versions that don't use the `.bin` file:
 
 1. Make sure you've read all the before upgrading.
 2. Commit your project, or if you don't use source control make a copy
