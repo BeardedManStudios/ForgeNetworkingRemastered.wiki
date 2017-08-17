@@ -3,6 +3,7 @@
 
 Below images are provided to Forge Networking Remastered project under Attribution 4.0 International (CC BY 4.0) license ( https://creativecommons.org/licenses/by/4.0/ ) for usage with Forge project and any derivative products.
 Usage outside of Forge Networking Remastered or any of it's derivatives or products made with it, is forbidden.
+You are allowed not to give credit, just use them.
 
 Use these in your games in into ;)
 
