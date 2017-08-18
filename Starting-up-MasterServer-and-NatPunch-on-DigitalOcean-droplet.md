@@ -56,3 +56,4 @@ So next you need to figure out which server software your droplet is using (apac
 
 `netstat -plunt` shows all active listening processes on ports
 `ufw status` shows all ports rules
+`ps -ef |grep mono` shows all mono processes
