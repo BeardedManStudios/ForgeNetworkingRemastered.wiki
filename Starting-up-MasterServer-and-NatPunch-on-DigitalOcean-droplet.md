@@ -28,10 +28,9 @@ Done, both should be working. I'm no expert, but there are certainly ways to do 
 
 # Troubleshooting
 
+MY PORT IS CLOSED!
 If your droplet comes with some sort of a server it can block/filter the ports used by master sever.
 So in that case first check the ports if they are opened:
-
-#### On Windows
 
 Download and install Nmap
 https://nmap.org/download.html
@@ -40,17 +39,42 @@ When installing careful not to install additional crap (like Ncap), you wont nee
 now open CMD and navigate to Nmap folder, like:
 `cd C:\Program Files (x86)\Nmap`
 Then you can use nmap ping command on your ports:
+
+*For master server*
+
 `nmap -p 15940 yourdropletip`
+
+*For NHP*
+
+`nmap -p 15941 -sU -P0 YOURIP`
+
+If your ports are blocked you will see this:
+
+![](http://i.imgur.com/I1tbqqB.png)
+
+It will be filtered or blocked, otherwise `open`
+
+** The NHP .exe port will not be shown as open by online port checkers, they all check for TCP listening processes on the port, while the NHP is UDP, thus for them its "closed" **
 
 Master server port is `15940`, NHP is `15941`
 
-If your ports are blocked you will see this:
-![](http://i.imgur.com/I1tbqqB.png)
-It will be filtered or blocked, otherwise `open`
 
-So next you need to figure out which server software your droplet is using (apache/nginx..)
+So first let the both ports through firewall:
 
+ `sudo ufw allow 15940/tcp`
  `sudo ufw allow 15941/tcp`
+
+Add them to IPTable
+
+`sudo iptables -I INPUT 1 -p udp --dport 15940 -j ACCEPT `
+
+`sudo iptables -I INPUT 1 -p udp --dport 15941 -j ACCEPT `
+
+And refresh tables
+
+`iptables -L -n`
+
+See below linux commands 
 
 ##### Commands
 
