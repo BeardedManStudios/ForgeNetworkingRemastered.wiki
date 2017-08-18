@@ -25,3 +25,31 @@ you can switch between windows by using CTR+A, P (previous), CTR+A, N (next)
 7. in the new window navigate to NHT directory and launch it same way
 
 Done, both should be working. I'm no expert, but there are certainly ways to do all of this automatically with scripts so if anyone knows how to, append it below.
+
+# Troubleshooting
+
+If your droplet comes with some sort of a server it can block/filter the ports used by master sever.
+So in that case first check the ports if they are opened:
+
+#### On Windows
+
+Download and install Nmap
+https://nmap.org/download.html
+
+When installing careful not to install additional crap (like Ncap), you wont need it for now.
+now open CMD and navigate to Nmap folder, like:
+`cd C:\Program Files (x86)\Nmap`
+Then you can use nmap ping command on your ports:
+`nmap -p 15940 yourdropletip`
+
+Master server port is `15940`, NHP is `15941`
+
+If your ports are blocked you will see this:
+![](http://i.imgur.com/UBI7mIe.png)
+It will be filtered or blocked, otherwise `open`
+
+So next you need to figure out which server software your droplet is using (apache/nginx..)
+
+##### In case of Apache
+
+Simply `sudo ufw allow 15941/tcp`
