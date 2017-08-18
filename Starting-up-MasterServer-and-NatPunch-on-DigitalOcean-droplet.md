@@ -45,7 +45,7 @@ Then you can use nmap ping command on your ports:
 Master server port is `15940`, NHP is `15941`
 
 If your ports are blocked you will see this:
-![](http://i.imgur.com/UBI7mIe.png)
+![](http://i.imgur.com/I1tbqqB.png)
 It will be filtered or blocked, otherwise `open`
 
 So next you need to figure out which server software your droplet is using (apache/nginx..)
