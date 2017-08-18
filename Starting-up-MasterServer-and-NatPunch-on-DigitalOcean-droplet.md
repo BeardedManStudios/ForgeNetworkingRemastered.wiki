@@ -50,6 +50,9 @@ It will be filtered or blocked, otherwise `open`
 
 So next you need to figure out which server software your droplet is using (apache/nginx..)
 
-##### In case of Apache
+ `sudo ufw allow 15941/tcp`
 
-Simply `sudo ufw allow 15941/tcp`
+##### Commands
+
+`netstat -plunt` shows all active listening processes on ports
+`ufw status` shows all ports rules
