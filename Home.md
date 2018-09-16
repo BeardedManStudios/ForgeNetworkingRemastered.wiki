@@ -14,6 +14,7 @@
 
 * [[Understanding server/owner/other]]
 * [[Starting up MasterServer and NatPunch on DigitalOcean droplet]]
+* [[Creating, sending and receiving binary messages]]
 
 #### Misc
 
