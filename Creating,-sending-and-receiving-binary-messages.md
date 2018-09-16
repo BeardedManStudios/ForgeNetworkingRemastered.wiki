@@ -5,9 +5,9 @@ To send a binary frame, first create a BMSByte with the ObjectMapper, giving it 
 Then create the Frame.Binary object and send it
 
     int MY_GROUP_ID = MessageGroupIds.START_OF_GENERIC_IDS + 1;
-    ulong timestep = 1;
-    bool isTcpClient = true;
-    bool isTcp = true;
+    ulong timestep = client.Time.Timestep;
+    bool isTcpClient = client is TCPClient;
+    bool isTcp = client is BaseTCP;
     Binary bin = new Binary(timestep, isTcpClient, bytes, Receivers.Target, MY_GROUP_ID, isTcp);
     client.Send(bin);
                     
@@ -18,9 +18,9 @@ Then create the Frame.Binary object and send it
     {
         if (msg.GroupId == MessageGroupIds.START_OF_GENERIC_IDS + 1)
             {
-                int number = (int)ObjectMapper.Instance.MapBasicType(typeof(int), msg.StreamData);
-                string text = (string)ObjectMapper.Instance.MapBasicType(typeof(string), msg.StreamData);
-                float f = (float)ObjectMapper.Instance.MapBasicType(typeof(float), msg.StreamData);
+                int number = msg.StreamData.GetBasicType<int>();
+                string text = msg.StreamData.GetBasicType<string>();
+                float f = msg.StreamData.GetBasicType<float>();
             }
        };
     }
