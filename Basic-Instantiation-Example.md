@@ -1,5 +1,3 @@
-# Basic Instantiation Example
-
 _Note: We assume that you have gone through the_ _Basic Moving Cube Example_ _and the_ _Basic RPC Example_ _before going through this example._
 
 **This example is not a continuation of other examples and should be treated as if it were done in a new project.**
