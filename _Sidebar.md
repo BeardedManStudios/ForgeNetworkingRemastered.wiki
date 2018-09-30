@@ -82,4 +82,5 @@
 [[UDP LAN Discovery]]<br>
 [[Offline Mode]]<br>
 [[Lobby System]]<br>
+[[Forge Networking Classic to Remastered Migration Guide]]<br>
 </details>
