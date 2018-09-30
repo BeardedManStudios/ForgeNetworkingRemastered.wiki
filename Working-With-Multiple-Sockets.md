@@ -1,4 +1,3 @@
-# Working With Multiple Sockets
 Working in Forge Networking you may have found that it is extremely easy to setup a server and then setup a client to communicate with each other. Just in case you have forgotten, lets take a trip down memory lane:
 
 ```csharp
