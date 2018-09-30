@@ -7,4 +7,4 @@ The following is a collection of examples/tutorials to get you up and running wi
 * Game Lobby Example
 
 ## Want to watch some Jumpstart videos?
-[!embed?max_width=640300&max_height=360](https://www.youtube.com/watch?v=-KyIVsAnDR8&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5)
+[[https://www.youtube.com/watch?v=-KyIVsAnDR8&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5]]
