@@ -1,4 +1,3 @@
-# Web Server Extending With MVC
 Yes, the web server is a full blown website in it's own right. Being this, you may want to add new controllers and views to the site. We'll start by making a controller named "Test". This will make it so that you can go to **localhost:15942/test** and have your own custom view processed and shown.
 
 #### Our custom "Test" controller
