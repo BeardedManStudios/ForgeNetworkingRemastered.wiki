@@ -1,4 +1,3 @@
-# Adding and Updating Docs
 So you've discovered some new stuff in Forge Networking and you think that it would be important to add documentation around your discovery to share with the community. Great!! We love that and people like you is where real progress comes from :). So lets begin with the requirements to get started:
 
 1. Access to GitHub (You can get this by requesting it in Discord and providing your GitHub username)
