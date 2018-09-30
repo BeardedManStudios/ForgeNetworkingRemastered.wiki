@@ -1,5 +1,3 @@
-# Extending Generated Classes
-
 You may have noticed by now that Forge Networking Remastered (FNR) will generate network code through the Network Contract Wizard (NCW) . The main purpose of this is to completely remove reflection and make the system easier to test and debug. The generated code will hook into the Forge Networking core framework and setup hooks and connections so that you, as the user of the API, does not have to do all that repetitive work and you can just focus on developing your product.
 
 If you have looked through the generated code you may have seen that the classes that are generated are **partial** classes. If you are unfamiliar with partial classes, we would like to invite you to review the standard [MSDN C# documentation](https://msdn.microsoft.com/en-us/library/wa80x488.aspx) for **partial classes**. If you are familiar with the concept of partial classes then you are already a step closer to being able to easily extend the generated code.
