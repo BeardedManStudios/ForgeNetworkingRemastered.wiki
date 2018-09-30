@@ -72,3 +72,8 @@ Azure open ports and endpoints
 ```
 
 These queries should produce some fine results. **MAKE SURE** to replace "Azure" with your cloud hosting provider, like "EC2" or "Rackspace".
+
+## Notes from Community
+Do not put NetworkManager into your scene, it will be spawned on its own
+
+Do not wrap your RPC calls in `MainThreadManger.Run` if you have the "Use Main Thread Manager For RPCs" enabled
