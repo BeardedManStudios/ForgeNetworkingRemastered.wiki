@@ -1,4 +1,4 @@
-_If you have not already, we would suggest reviewing the [Master Server Quick Start](quick-start) documentation to get familiar with the Master Server and to setup the stand alone executable and then reviewing [Connecting to Master Server](connecting-to-master-server) to learn how to register your game server on the master server._
+_If you have not already, we would suggest reviewing the [[Master Server Quick Start]] documentation to get familiar with the Master Server and to setup the stand alone executable and then reviewing [[Connecting to the Master Server]] to learn how to register your game server on the master server._
 
 ## Request stages
 There are a few stages when requesting the list of servers from the master server:
