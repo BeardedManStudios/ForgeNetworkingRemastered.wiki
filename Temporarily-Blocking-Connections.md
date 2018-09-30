@@ -1,4 +1,3 @@
-# Temporarily Blocking Connections
 Sometimes, when a match starts, you don't want people being able to join the server, even when other players leave. You are able to tell the server to no longer accept connections as seen below:
 
 ```csharp
