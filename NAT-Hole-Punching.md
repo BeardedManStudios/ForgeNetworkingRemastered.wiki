@@ -1,5 +1,3 @@
-# NAT Hole Punching
-
 ## Downloading NAT Hole Punch Server
 The NAT Hole Punch Server can either be built from source in the project repo, or downloaded from the [nightly builds](https://fnr.rumstein.eu/).
 
