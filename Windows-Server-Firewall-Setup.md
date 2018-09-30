@@ -1,4 +1,3 @@
-# Windows Server Firewall Setup
 Sometimes images speak louder than words, so we've compiled a list of images to show you exactly what you need to do in order to allow the Master Server to work on your Windows Server either in your home or in the cloud!
 
 First you need to open your **Advanced Firewall Settings"
