@@ -1,4 +1,3 @@
-# Send Binary Frame
 The **Binary** frame (BeardedManStudios.Forge.Networking.Frame.Binary) is a child of the **FrameStream** object which is how all messages are sent in Forge (even our internal code). To use this you need to serialize your data to a byte[] or pack it into a BMSByte object (wrapper around byte[] for caching).
 
 First you need to create your data
