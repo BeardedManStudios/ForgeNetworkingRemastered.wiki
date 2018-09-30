@@ -1,4 +1,3 @@
-# Send File
 Forge Networking works with all kinds of data, but that doesn't exclude sending files across the network. At the end of the day, files are just an array of bytes (`byte[]`) and by now, you probably know you can send that stuff over the network with Forge Networking. So let's get started with a simple desktop->desktop file transfer shall we!
 
 ## The Setup
