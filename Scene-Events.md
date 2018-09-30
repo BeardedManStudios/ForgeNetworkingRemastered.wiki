@@ -1,4 +1,3 @@
-# Scene Events
 There are some events that you can register to in order to know the flow of the scene loading events. Below are a list of the available events to hook into for scene loading and short descriptions of what they are for. **Note** All of these events are available through the `NetworkManager.Instance` so for example `playerLoadedScene` would be `NetworkManager.Instance.playerLoadedScene`.
 
 ## playerLoadedScene
