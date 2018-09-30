@@ -1,5 +1,3 @@
-# Lobby System
-
 The lobby system is a way for you to be able to manage your existing players on your particular server on a global level.
 
 **With this system, you are able to do the following:**
