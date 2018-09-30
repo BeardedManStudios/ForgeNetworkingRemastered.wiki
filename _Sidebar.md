@@ -81,5 +81,4 @@
 [[UDP LAN Discovery]]<br>
 [[Offline Mode]]<br>
 [[Lobby System]]<br>
-[[Adding and Updating Docs]]<br>
 </details>
