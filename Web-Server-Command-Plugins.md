@@ -1,4 +1,3 @@
-# Web Server Command Plugins
 As you know by now, the webserver comes with a fancy console which allows you to type in commands and execute some logic on your server. One thing that we thought would be needed is for you to have the ability to create your own commands.
 
 ## Create the plugin class
