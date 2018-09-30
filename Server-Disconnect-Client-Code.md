@@ -1,4 +1,3 @@
-# Server Disconnect Client Code
 Sometimes it is necessary to manually disconnect a player from the server (on the server). First you will need to find out which NetworkingPlayer you are wishing to kick on the server. Once you have a reference to that player, you are going to want to call the disconnect on them. To do this you need to use the reference to your server's `NetWorker`.
 
 ```csharp
