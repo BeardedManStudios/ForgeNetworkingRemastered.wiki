@@ -29,15 +29,15 @@ If the above steps fail to connect and play the game, you have 1 or more of the 
 2. Your machines are not on the same network
 3. You are not supplying the correct IP address or Port number
 
-####### Issue 1 Resolution
+#### Issue 1 Resolution
 First, let's find out if your issue is the one listed as #1. Open your firewall settings on your local machine, locate the Unity Editor in the firewall settings and make sure it is allowing connections. If you are not sure how to check or change your firewall settings, please reference Google to learn the steps for your operating system.
 
 **NOTE**: If you are not hosting in the Unity Editor, these same steps would apply to the build game, you just need to locate the game name in the firewall settings. If it is not found, you need to add the exception to your machine firewall with the same steps as mentioned above.
 
-####### Issue 2 Resolution
+#### Issue 2 Resolution
 For (#2) you are going to have to make sure that the two machines are on the same exact network. You can do this by making sure that the router name (when connecting) is the same for both machines (when connecting via Wi-Fi). If you are using a Ethernet cable, make sure that both cables for both machines are leading into the same router. If you are using Ethernet for one machine and Wi-Fi for another machine, make sure that the Wi-Fi connected machine is connecting to the same router name as the machine that has the Ethernet cord connected to the router.
 
-####### Issue 3 Resolution
+#### Issue 3 Resolution
 When connecting to **Server**, you are required to input the correct IP address. For the **Server** machine, you should be hosting on 0.0.0.0 for this test; if you are not sure what that means, then you are already set to that and do not need to worry about it as you've not set it explicitly yourself.
 
 First, you need to open the network configuration on **Server**. You can do this by opening a `command prompt` or a `terminal` window. The following is the command that you would input onto a `Windows Command Prompt` window to find your local area networks IP address.
