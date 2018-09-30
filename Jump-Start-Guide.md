@@ -1,5 +1,3 @@
-# Jump Start Guide
-
 This example will go through all of the major uses of Forge Networking Remastered. You will learn the basic building blocks required to build any online multiplayer game using Forge Networking Remastered (FNR).
 
 ## Introduction
