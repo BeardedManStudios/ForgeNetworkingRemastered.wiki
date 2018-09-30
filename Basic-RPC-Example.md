@@ -1,5 +1,3 @@
-# Basic RPC Example
-
 **This example is not a continuation of other examples and should be treated as if it were done in a new project.**
 
 In this example we are going to go over how to use the built in RPC methods inside of Forge Networking Remastered. In this example we are going to make a scene that already has a cube in it, then if anyone presses the up arrow key it will move the cube up, if anyone presses the down arrow key, it will move the cube down.
