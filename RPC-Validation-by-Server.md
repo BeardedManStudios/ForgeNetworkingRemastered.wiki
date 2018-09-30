@@ -1,5 +1,3 @@
-# RPC Validation by Server
-
 We live in a world where we just can't trust our clients to send us messages that they should be in the way that we wish them to. Clients may want to cheat the system and try to exploit the network for fun or just so that they can win. Because of this we have created a simple method for you to override in order to check any game critical RPCs that are received from the client and verify them. Before continuing with this part of the documentation, please review the [Extending Generated Classes](/NetworkContractWizard/extending-generated-classes.md) documentation to learn more about **partial** classes.
 
 When we use the Network Contract Wizard (NCW), it will create 2 generated classes; one for our `MonoBehaviour` and one for our `NetworkObject`.
