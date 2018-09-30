@@ -1,4 +1,3 @@
-# RpcArgs and RpcInfo Structs
 When you setup a Remote Procedure Call you will notice that the argument supplied to this is called `RpcArgs`. This is a struct that helps ease the pain of getting objects from the network byte array. This `RpcArgs` has a `Info` member variable which is a `RpcInfo` struct. This one argument to your RPC helps you get not only the data you sent on the network, but some other useful network meta-data as well.
 
 ## Getting Data From RpcArgs
