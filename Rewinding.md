@@ -1,4 +1,3 @@
-# Rewinding
 Rewinding is a method in which you can go back in "time" and look at what the value of a variable was at/around a specific timestep. The `Rewind` data structure is a pretty simple structure that allows you to do rewinding however you would like. Since you are able to get the Timestep at any point in your code through the use of `NetworkManager.Instance.NetWorker.Time.Timestep`, you can easily store anything into the structure that you need. Below is an example showing you how to get started with rewinding in a practical way.
 
 1. Create a C# file in your project
