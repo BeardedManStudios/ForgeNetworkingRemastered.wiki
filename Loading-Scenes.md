@@ -1,4 +1,3 @@
-# Loading Scenes
 One of the things that you may be worrying about is how you can load into new scenes on the network. Some issues you may worry about are:
 
 - How do clients know when to change scenes?
