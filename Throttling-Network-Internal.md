@@ -1,4 +1,3 @@
-# Throttling Network Internal
 So there are many tools out there to download and use to test applications and the general stability of networks, however we wanted to go over some quick and easy ways that you can test the network using just Forge Networking.
 
 # Network Latency Simulation
