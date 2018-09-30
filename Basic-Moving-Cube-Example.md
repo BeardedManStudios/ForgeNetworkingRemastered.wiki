@@ -1,5 +1,3 @@
-# Basic Moving Cube Example
-
 **This example is not a continuation of other examples and should be treated as if it were done in a new project.**
 
 In this example, we are going to make a simple game where we have a cube in the scene that is owned by the server and all the clients can see it being moved by the server.
