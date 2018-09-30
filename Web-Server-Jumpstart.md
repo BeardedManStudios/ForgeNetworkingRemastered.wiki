@@ -1,4 +1,3 @@
-# Web Server Jumpstart
 Getting up and running with the web server is easier than ever. Just include the plugin into your project, new up the object and start/stop the server at will. The namespace for the web server is `BeardedManStudios.Forge.MVCWebServer`, so if you need to include using statements or view things in the object browser, take a look in this namespace.
 
 ## Including plugin into project
