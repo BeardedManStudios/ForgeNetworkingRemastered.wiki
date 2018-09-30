@@ -1,4 +1,3 @@
-# Getting Host List From Master Server
 _If you have not already, we would suggest reviewing the [Master Server Quick Start](quick-start) documentation to get familiar with the Master Server and to setup the stand alone executable and then reviewing [Connecting to Master Server](connecting-to-master-server) to learn how to register your game server on the master server._
 
 ## Request stages
