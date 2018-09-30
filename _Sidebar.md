@@ -1,6 +1,6 @@
 <details open>
 <summary>Getting Started</summary>
-[[Getting Started|getting-started]]<br>
+[[Getting Started]]<br>
 [[Basic Moving Cube Example|basic-moving-cube-example]]<br>
 [[Basic RPC Example|basic-rpc-example]]<br>
 [[Jump Start Guide|jump-start-guide]]<br>
