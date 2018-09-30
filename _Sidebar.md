@@ -1,3 +1,4 @@
+[[Home]]<br>
 <details open>
 <summary>Getting Started</summary>
 [[Getting Started]]<br>
