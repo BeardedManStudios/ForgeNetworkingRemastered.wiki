@@ -1,1 +1,0 @@
-Section containing getting started
