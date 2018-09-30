@@ -1,4 +1,3 @@
-# Network Instantiation
 Network instantiation is how you are able to create objects on the network so that all other clients are able to see that object. Then you can update this object or send [Remote Procedure Calls](/GettingStarted/basic-rpc-example.md) to the object to perform behaviors across the network or manage local behaviors.
 
 When you use the [Network Contract Wizard](/NetworkContractWizard/network-contract-wizard-ncw.md) you are able to generate what is known as a "Network Object". These objects can then be extended to have custom behavior and to implement network behaviors defined in the Network Contract Wizard (NCW). When you click the "Save & Compile" option in the NCW, an instantiate method will be created for the object you just defined in the NCW. So if you created a Network Object in the NCW named **SuperBall** then you could call the following code in Unity to create an instance of that **SuperBall**:
