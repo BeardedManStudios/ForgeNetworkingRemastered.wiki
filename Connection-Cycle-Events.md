@@ -1,4 +1,3 @@
-# Connection Cycle Events
 Below are a quick explanation of the various events that happen during the connection and acceptance cycles on both the server and the client.
 
 ## Server & Client Events
