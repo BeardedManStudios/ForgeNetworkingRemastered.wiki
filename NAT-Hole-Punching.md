@@ -9,4 +9,4 @@ When you look at the **Connect** method of the **ServerUDP** and **ClientUDP** c
 Setting the correct NAT host in the **Connect** method of the **ServerUDP** and **ClientUDP** is all you will need to do in order to enable NAT hole punching in your application.
 
 ## Video Tutorial On How To Test
-[!embed?max_width=640300&max_height=360](https://www.youtube.com/watch?v=AbZX8GchHS4)
+[Click me!](https://www.youtube.com/watch?v=AbZX8GchHS4)
