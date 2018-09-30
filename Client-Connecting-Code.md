@@ -1,4 +1,3 @@
-# Client Connecting Code
 Before you can take full advantage of setting up a client, you will probably want to setup [server hosting code](server-hosting-code) so that the client has something to actually connect to. Below is a sample of how to start a UDP Client and a TCP Client.
 
 #### UDP Client
