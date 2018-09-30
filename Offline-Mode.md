@@ -1,4 +1,3 @@
-# How to Make "Offline" Mode
 Something you may be curious about is how you can make your game both single player and multi-player. Your main problem is probably going to be trying to figure out how you can separate all your RPC calls and your offline direct calls. The thing that may surprise you is if we were to say that there is no need for the distinction between "Online" and "Offline" code.
 
 ## The Solo Server
