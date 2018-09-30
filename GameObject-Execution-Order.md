@@ -1,4 +1,3 @@
-# GameObject Execution Order
 You may be use to the standard method execution order in Unity and this can cause some confusion when it comes to when you are able to access the network object on a client. You see, when you create a network object **on the client** it takes some time to get to the server, validate, and return back to the client. Because of this, the `networkObject` you are use to using may be null during the `Start` and `Awake` methods of your MonoBehaviour.
 
 ## NetworkStart
