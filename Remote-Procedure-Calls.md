@@ -11,4 +11,4 @@ To get you quickly started, check out the [Basic RPC Example](/GettingStarted/ba
 * [RpcArgs and RpcInfo Structs](rpcargs-and-rpcinfo-structs)
 * [RPC Validation by Server](rpc-validation-by-server)
 * [Replacing Previous Buffered RPCs](replacing-previous-buffered-rpcs)
-+ [Clearing Buffered RPCs](clearing-buffered-rpcs)
+* [Clearing Buffered RPCs](clearing-buffered-rpcs)
