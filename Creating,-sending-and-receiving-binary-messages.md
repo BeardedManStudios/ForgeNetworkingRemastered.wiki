@@ -1,4 +1,4 @@
-To send a binary frame, first create a BMSByte with the ObjectMapper, giving it the data you want to send.
+To send a binary frame, first create a BMSByte with the ObjectMapper, giving it the data you want to send. You can also add data to the byte with Append. Append takes a byte[] so we first need to convert our input.
 
     BMSByte bytes = ObjectMapper.BMSByte(1, "a string", 2.0f);
     bytes.Append(BitConverter.GetBytes(5));
