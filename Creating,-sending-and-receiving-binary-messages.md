@@ -1,6 +1,8 @@
 To send a binary frame, first create a BMSByte with the ObjectMapper, giving it the data you want to send.
 
     BMSByte bytes = ObjectMapper.BMSByte(1, "a string", 2.0f);
+    bytes.Append(BitConverter.GetBytes(5));
+    bytes.Append(Encoding.ASCII.GetBytes("add a string"));
 
 Then create the Frame.Binary object and send it
 
