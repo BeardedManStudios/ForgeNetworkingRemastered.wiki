@@ -122,7 +122,7 @@ As you can see from the code snippet above an RPC is called using the **networkO
 
 **Note**: _In this example, it doesn't use a buffered call and it does not actually synchronize the position, so the client should be connected before the cube is moved.
 
-**Note 2**: _Notice that we use **MainThreadManager** to run the move logic in this example, if you have not used the **MainThreadManager** before or would like more information about threading in Unity, please view [this page](/UnityIntegration/threading-in-unity.md)._
+**Note 2**: _Notice that we use **MainThreadManager** to run the move logic in this example, if you have not used the **MainThreadManager** before or would like more information about threading in Unity, please view [this page](/wiki/Threading-in-Unity)._
 
 ### Code if option 2 was selected
 #### MoveCube
