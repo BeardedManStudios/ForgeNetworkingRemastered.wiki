@@ -121,25 +121,26 @@ Now we have completed the setup for our game, let's setup our **Build Settings**
 
 Now all that is left to do is setup our **Player** prefab and then we will be ready to jump into setting up our network.
 
-1. In Unity select **Assets>Import Package>Characters**
-2. Click the Import button
-3. Open the **Standard Assets>Characters>FirstPersonCharacter>Prefabs** directory
-4. Drag the **FPSController** prefab into the scene
-5. Rename the prefab to **Player**
-6. Add a **Mesh Filter** component
-7. Add a **Mesh Renderer** component
-8. Select the **Capsule** as the **Mesh** in the **MeshFilter** component
-9. Open the **Materials** drop down in the **Mesh Renderer**
-10. Select **Default-Material** in **Element 0**
-11. Add a **Sphere Collider**
+1. Import Standard Assets go to Window>General>Asset Store
+2. Open Asset Store tab, search "Standard Assets"
+3. Click import, then select: Characters, CrossPlatformInput, Utility
+4. Open the **Standard Assets>Characters>FirstPersonCharacter>Prefabs** directory
+5. Drag the **FPSController** prefab into the scene
+6. Rename the prefab to **Player**
+7. Add a **Mesh Filter** component
+8. Add a **Mesh Renderer** component
+9. Select the **Capsule** as the **Mesh** in the **MeshFilter** component
+10. Open the **Materials** drop down in the **Mesh Renderer**
+11. Select **Default-Material** in **Element 0**
+12. Add a **Sphere Collider**
     1. Set **Y** to -0.5
     2. Set **Radius** to 0.5
-12. Add another **Sphere Collider**
+13. Add another **Sphere Collider**
     1. Set **Y** to 0.5
     2. Set **Radius** to 0.5
-13. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
-14. Delete the **Player** Game Object from the scene 
-15. Save the project
+14. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
+15. Delete the **Player** Game Object from the scene 
+16. Save the project
 
 The reason we are adding 2 sphere Colliders is because (at the time of this writing) the Character Controller is not reliable for detecting collisions. You have to "rub" up on the object a bit before it is detected. By adding the sphere colliders to our character, this issue will be resolved.
 
