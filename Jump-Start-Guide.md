@@ -182,7 +182,8 @@ What this will do is create and modify some classes in the **Generated** folder 
 
 ### Player.cs**
 ```csharp
-// We use this namespace as it is where our PlayerBehavior was generated using BeardedManStudios.Forge.Networking;
+// We use this namespace as it is where our PlayerBehavior was generated
+using BeardedManStudios.Forge.Networking;
 using BeardedManStudios.Forge.Networking.Generated;
 using UnityEngine;
 using UnityStandardAssets.Characters.FirstPerson;
