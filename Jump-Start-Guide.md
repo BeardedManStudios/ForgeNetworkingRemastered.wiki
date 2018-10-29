@@ -180,7 +180,7 @@ What this will do is create and modify some classes in the **Generated** folder 
 7. Open the **Player.cs** script you just created 
 8. Insert the following code
 
-### Player.cs**
+### Player.cs
 ```csharp
 // We use this namespace as it is where our PlayerBehavior was generated
 using BeardedManStudios.Forge.Networking;
@@ -425,9 +425,11 @@ public class GameBall : GameBallBehavior
 
 		// Call an RPC on the Game Logic to print the player's name as the last
 		// player to touch the ball
-		gameLogic.networkObject.SendRpc(GameLogicBehavior.RPC_PLAYER_SCORED, Receivers.All,
-
-		c.GetComponent<Player>().Name);
+		gameLogic.networkObject.SendRpc(
+                	GameLogicBehavior.RPC_PLAYER_SCORED,
+			Receivers.All,
+			c.GetComponent<Player>().Name
+		);
 
 		// Reset the ball
 		Reset();
