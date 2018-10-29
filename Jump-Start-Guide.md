@@ -420,7 +420,7 @@ public class GameBall : GameBallBehavior
 			return;
 
 		// Only move if a player touched the ball
-		if (c.GetComponent<Player>() == null)
+		if (c.gameObject.GetComponent<Player>() == null)
 			return;
 
 		// Call an RPC on the Game Logic to print the player's name as the last
@@ -428,7 +428,7 @@ public class GameBall : GameBallBehavior
 		gameLogic.networkObject.SendRpc(
                 	GameLogicBehavior.RPC_PLAYER_SCORED,
 			Receivers.All,
-			c.GetComponent<Player>().Name
+			c.gameObject.GetComponent<Player>().Name
 		);
 
 		// Reset the ball
