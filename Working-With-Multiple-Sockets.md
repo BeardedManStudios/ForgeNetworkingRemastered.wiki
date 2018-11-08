@@ -13,7 +13,7 @@ UDPServer server1 = new UDPServer(32); // Only allowing 32 connections to this U
 server1.Connect();
 
 ushort myPort = 15959;
-TCPServer server2 = new TCPServer(364); // Only allowing 64 connections to this TCP server
+TCPServer server2 = new TCPServer(64); // Only allowing 64 connections to this TCP server
 server2.Connect(myPort);
 
 UDPServer server3 = new UDPServer(1024); // Only allowing 1024 connections to this UDP server
