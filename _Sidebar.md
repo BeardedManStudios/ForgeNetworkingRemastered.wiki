@@ -31,6 +31,7 @@
 <summary>Unity Integration</summary>
 [[GameObject Execution Order]]<br>
 [[Network Instantiation]]<br>
+[[Network Instantiation Flush]]<br>
 [[Threading in Unity]]<br>
 [[Main Threading RPCs]]<br>
 [[Running Unity Specific Code on the Main Thread]]<br>
