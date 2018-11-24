@@ -9,7 +9,7 @@ Upon downloading this file (a .zip file) you will find that within the contents 
 ### Windows
 In windows it is very simple to host a Master Server. Just double click the `MasterServer.exe` and you are up and running!
 Once you have started the server the command prompts for a Host IP, if you are running this on a dedicated server like aws EC2 enter 0.0.0.0.)
-![Example of Master Server running on windows](https://imgur.com/Xs39eig)
+![Example of Master Server running on windows](https://i.imgur.com/Xs39eig.png)
 
 ### Other Platforms
 On any platform other than Windows, as you may know, you can not run an **.exe** file. However with the power of Mono you will be abel to do such things without any extra coding needed. Please follow the instructions required to install mono onto your respective platform. After this you can open up a terminal window in the location where the **.exe** file was extracted and you can run the program by doing `mono MasterServer.exe`.
