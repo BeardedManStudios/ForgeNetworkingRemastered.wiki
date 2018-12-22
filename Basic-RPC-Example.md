@@ -63,7 +63,7 @@ When we use the **Network Contract Wizard (NCW)** we are actually generating a l
 
 1. Open the newly created C# file
 2. Add **using BeardedManStudios.Forge.Networking.Generated;** to the using statements
-3. Derive the class from **BasicCubeBehavior**
+3. Derive the class from **MoveCubeBehavior**
 4. Write the rest of the logic for the cube as seen below
 
 ### Code if option 1 was selected
