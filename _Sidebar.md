@@ -4,6 +4,7 @@
 [[Getting Started]]<br>
 [[Basic Moving Cube Example]]<br>
 [[Basic RPC Example]]<br>
+[[Basic Instantiation Example]]<br>
 [[Jump Start Guide]]<br>
 </details>
 <details open>
