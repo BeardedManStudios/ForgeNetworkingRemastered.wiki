@@ -43,7 +43,7 @@ Lets begin by naming our Network Object:
 
 ## Extending Generated Classes
 
-When we use the **Network Contract Wizard (NCW)** we are actually generating a lot of network code based on what has been input into the editor fields, this actually cuts out a lot of work that you would have to do by hand. There is one class in particular that we want to extend from, this class name will be " **PlayerCubeBehavior**". The naming convention for this generated class is \_\_\_\_\_Behavior where "\_\_\_\_\_" is the name we typed into the NCW. Lets now create a C# file in Unity and write our basic game logic, we will name this file " **PlayerCube**".
+When we use the **Network Contract Wizard (NCW)** we are actually generating a lot of network code based on what has been input into the editor fields, this actually cuts out a lot of work that you would have to do by hand. There is one class in particular that we want to extend from, this class name will be "**PlayerCubeBehavior**". The naming convention for this generated class is \_\_\_\_\_Behavior where "\_\_\_\_\_" is the name we typed into the NCW. Lets now create a C# file in Unity and write our basic game logic, we will name this file " **PlayerCube**".
 
 1. Open the newly created C# file
 2. Add **using BeardedManStudios.Forge.Networking.Generated;** to the using statements
