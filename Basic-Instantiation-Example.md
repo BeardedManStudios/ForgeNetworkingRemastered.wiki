@@ -36,7 +36,8 @@ Lets begin by naming our Network Object:
 8. Name the new field **rotation**
 9. Set the type to **Quaternion**
 10. Click the **Interpolate** button
-11. Set the interpolate time (the text field that pops up after clicking the **Interpolate** button) as **0.15** 12.  Click the **Save & Compile** button
+11. Set the interpolate time (the text field that pops up after clicking the **Interpolate** button) as **0.15**
+12. Click the **Save & Compile** button
 
 ![player-cube](https://raw.githubusercontent.com/BeardedManStudios/ForgeNetworkingRemastered/develop/docs/mkdocs/docs/images/player-cube.jpg "Player Cube")
 
