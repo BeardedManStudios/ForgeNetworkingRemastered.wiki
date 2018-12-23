@@ -26,7 +26,7 @@ Once you have opened this editor you will be presented with a list of all the Ne
 
 Lets begin by naming our Network Object:
 
-1. Lets set the name for our Network object to " **PlayerCube**" (without quotes)
+1. Lets set the name for our Network object to "**PlayerCube**" (without quotes)
 2. Click the **Add Field** button
 3. Name the new field **position**
 4. Set the type to **Vector3**
