@@ -294,7 +294,7 @@ What this will do is create and modify some classes in the **Generated** folder 
 7. Open the **GameLogic.cs** script you just created
 8. Insert the following code
 
-### GameManager.cs
+### GameLogic.cs
 ```csharp
 // We use this namespace as it is where our GameLogicBehavior was generated
 using BeardedManStudios.Forge.Networking.Generated;
