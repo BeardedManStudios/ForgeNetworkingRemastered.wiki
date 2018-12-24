@@ -279,7 +279,8 @@ This is all the code we need to allow for all of the connections to see the move
     2. Open the **Arguments** cascade
         1. Click the ![add-button](https://raw.githubusercontent.com/BeardedManStudios/ForgeNetworkingRemastered/develop/docs/mkdocs/docs/images/add.png "Add Button") button
         2. Type **playerName** into the text field
-        3. Click the drop down iv.  Select **STRING** from the drop down
+        3. Click the drop down
+        4. Select **STRING** from the drop down
 4. Click **Save &amp; Compile**
 
 What this will do is create and modify some classes in the **Generated** folder of your project. Before we continue to add the other network contracts, let's setup our **GameLogic** class.
