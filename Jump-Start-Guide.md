@@ -51,7 +51,9 @@ First we will create the basic world for our players to run around in.
     3. Set Rendering Mode to Transparent
 9. Create a material in **Materials** folder
     1. Name:  GameBall
-    2. Color:  0, 0, 255, 255 Do the following in the Scene we just created.
+    2. Color:  0, 0, 255, 255
+
+Do the following in the Scene we just created.
 
 1. Create a cube:
     1. Position:  0, 0, 0
