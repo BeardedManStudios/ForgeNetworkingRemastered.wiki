@@ -27,6 +27,7 @@
 [[RpcArgs and RpcInfo Structs]]<br>
 [[RPC Validation by Server]]<br>
 [[Replacing Previous Buffered RPCs]]<br>
+[[Clearing Buffered RPCs]]<br>
 </details>
 <details open>
 <summary>Unity Integration</summary>
