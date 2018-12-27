@@ -1,4 +1,4 @@
-So you may have looked at the `MultiplayerMenu.cs` file and noticed there is a lot of amazing useful code samples there, but sometimes all that code can be a bit overwhelming and you just want to know **How do I start a server?**. Below is a sample of how to start a UDP Server and a TCP Server.
+So you may have looked at the `MultiplayerMenu.cs` file and noticed there is a lot of amazing useful code samples there, but sometimes all that code can be a bit overwhelming and **How do I start a server?** is all you want to know. Below is a sample of how to start a UDP Server and a TCP Server.
 
 #### UDP Server
 ```csharp
