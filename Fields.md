@@ -13,7 +13,7 @@ The Network Object (most commonly seen as Network Object) is a variable found in
 | float | 32 bits |
 | double | 64 bits |
 | char | 8 bits |
-| string | 32 bits + length * 8 |
+| ~~string~~ | ~~32 bits + length * 8~~ |
 | Vector | 96 bits |
 | Vector2 | 64 bits |
 | Vector3 | 96 bits |
