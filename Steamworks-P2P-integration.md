@@ -29,6 +29,6 @@ public void HostNewLobby(bool isPrivate)
 A list of active lobbies can be retrieved via `SteamMatchmaking:RequestLobbyList()`
 
 See the following:
-https://github.com/rlabrecque/Steamworks.NET
-https://partner.steamgames.com/doc/api/ISteamMatchmaking#functions
-https://partner.steamgames.com/doc/api/ISteamNetworking#functions
+* https://github.com/rlabrecque/Steamworks.NET
+* https://partner.steamgames.com/doc/api/ISteamMatchmaking#functions
+* https://partner.steamgames.com/doc/api/ISteamNetworking#functions
