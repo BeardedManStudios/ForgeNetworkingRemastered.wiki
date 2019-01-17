@@ -85,5 +85,6 @@
 [[UDP LAN Discovery]]<br>
 [[Offline Mode]]<br>
 [[Lobby System]]<br>
+[[Steamworks P2P Integration]]<br>
 [[Forge Networking Classic to Remastered Migration Guide]]<br>
 </details>
