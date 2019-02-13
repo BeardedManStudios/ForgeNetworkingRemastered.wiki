@@ -33,7 +33,7 @@ public class SendThatFile : MonoBehaviour
 		NetworkManager.Instance.Networker.binaryMessageReceived += ReceiveFile;
 	}
 
-	private void ReceiveFile(NetworkingPlayer player, Binary frame)
+	private void ReceiveFile(NetworkingPlayer player, Binary frame, NetWorker sender)
 	{
 		// We are looking to read a very specific message
 		if (frame.GroupId != MessageGroupIds.START_OF_GENERIC_IDS + 1)
