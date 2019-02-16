@@ -1,7 +1,7 @@
 ## Installation
 <details open>
 <summary>Nightly Builds (recommended)</summary>
-1) Download the nightly build unitypackage from the <a href="https://fnr.rumstein.eu/">builds</a><br>
+1) Download the nightly build unitypackage from the <a href="http://www.titomoskito.com/forgenetworking/">builds</a><br>
 2) Open the package in Unity<br>
 3) Done, you are ready to start working with doc examples<br>
 </details>
