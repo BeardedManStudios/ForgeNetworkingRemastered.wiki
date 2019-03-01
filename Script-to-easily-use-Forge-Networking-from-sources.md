@@ -3,7 +3,7 @@ There are many reasons why you would want to use Forge Networking directly from 
 - Modify Forge Networking code that adds/removes/changes certain behaviors to what you need
 - Develop and test modifications of Forge Networking that could be merged into this repository later so everyone benefits from it
 
-On the [[Getting-Started]] page you will already find instructions on how to use Forge Networking from source in your Unity project. However, extracting and preparing files from this repository is a bit involved and error prone. To simplify this we have a script called `create-assets-package-for-unity.sh` that automates the whole process for you. It will create an archive file where its contents can be directly dropped into your Unity project and you should be ready to go.
+On the [[Getting Started]] page you will already find instructions on how to use Forge Networking from source in your Unity project. However, extracting and preparing files from this repository is a bit involved and error prone. To simplify this we have a script called `create-assets-package-for-unity.sh` that automates the whole process for you. It will create an archive file where its contents can be directly dropped into your Unity project and you should be ready to go.
 
 ## Requirements
 The script is written in Bash and does not have dependencies to special commands.
