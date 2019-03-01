@@ -22,7 +22,8 @@
 5) Right click on `Bearded Man Studios Inc` and export a unity package<br>
 6) Follow the steps above listed under `Unity Package:` starting with step #2<br>
 <br>
-**Note** Sometimes when you try to build from GitHub you will get an error about missing references. To fix this you need to open the Unity project for Forge Networking. Then open any script inside your IDE by double click it. This will force Unity to update the `.csproj` file for the Unity project. After this you can close that instance of the IDE and return to the `BeardedManStudios.sln` and continue back at step 3 above.
+
+**NOTE:** Sometimes when you try to build from GitHub you will get an error about missing references. To fix this you need to open the Unity project for Forge Networking. Then open any script inside your IDE by double click it. This will force Unity to update the `.csproj` file for the Unity project. After this you can close that instance of the IDE and return to the `BeardedManStudios.sln` and continue back at step 3 above.
 </details>
 <br>
 <details>
@@ -34,6 +35,10 @@
 5) Remove the contents of `Assets\Bearded Man Studios Inc\Editor\`, leaving the `Resources\` folder<br>
 6) Copy the .cs files from `ForgeNetworkingRemastered\ForgeNetworkingUnityEditor\` into `Assets\Bearded Man Studios Inc\Editor\`<br>
 7) Copy the `ForgeNetworkingRemastered\ForgeNetworkingCommon\Templating\` folder into `Assets\Bearded Man Studios Inc\`<br>
+<br>
+
+**NOTE:** See [[Script to easily use Forge Networking from sources]] if you prefer an automated process over the instructions shown above.
+
 </details>
 
 ## Tutorials
