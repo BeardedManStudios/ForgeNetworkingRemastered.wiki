@@ -1,90 +1,114 @@
 [[Home]]<br>
 <details open>
 <summary>Getting Started</summary>
-[[Getting Started]]<br>
-[[Basic Moving Cube Example]]<br>
-[[Basic RPC Example]]<br>
-[[Basic Instantiation Example]]<br>
-[[Jump Start Guide]]<br>
+
+* [[Getting Started]]<br>
+* [[Basic Moving Cube Example]]<br>
+* [[Basic RPC Example]]<br>
+* [[Basic Instantiation Example]]<br>
+* [[Jump Start Guide]]<br>
 </details>
+
 <details open>
 <summary>Network Contract Wizard (NCW)</summary>
-[[Network Contract Wizard (NCW)]]<br>
-[[Extending Generated Classes]]<br>
-[[Name Collision Issues]]<br>
+
+* [[Network Contract Wizard (NCW)]]<br>
+* [[Extending Generated Classes]]<br>
+* [[Name Collision Issues]]<br>
 </details>
+
 <details open>
 <summary>Network Object</summary>
-[[Changing Ownership]]<br>
-[[Destroying the Network Object]]<br>
-[[Fields]]<br>
+
+* [[Changing Ownership]]<br>
+* [[Destroying the Network Object]]<br>
+* [[Fields]]<br>
 </details>
+
 <details open>
 <summary>Remote Procedure Calls (RPCs)</summary>
-[[Remote Procedure Calls]]<br>
-[[Buffered RPCs]]<br>
-[[Sending RPC to a Single Player]]<br>
-[[RpcArgs and RpcInfo Structs]]<br>
-[[RPC Validation by Server]]<br>
-[[Replacing Previous Buffered RPCs]]<br>
-[[Clearing Buffered RPCs]]<br>
+
+* [[Remote Procedure Calls]]<br>
+* [[Buffered RPCs]]<br>
+* [[Sending RPC to a Single Player]]<br>
+* [[RpcArgs and RpcInfo Structs]]<br>
+* [[RPC Validation by Server]]<br>
+* [[Replacing Previous Buffered RPCs]]<br>
+* [[Clearing Buffered RPCs]]<br>
 </details>
+
 <details open>
 <summary>Unity Integration</summary>
-[[GameObject Execution Order]]<br>
-[[Network Instantiation]]<br>
-[[Network Instantiation Flush]]<br>
-[[Threading in Unity]]<br>
-[[Main Threading RPCs]]<br>
-[[Running Unity Specific Code on the Main Thread]]<br>
-[[Unity Integration Network Start]]<br>
+
+* [[GameObject Execution Order]]<br>
+* [[Network Instantiation]]<br>
+* [[Network Instantiation Flush]]<br>
+* [[Threading in Unity]]<br>
+* [[Main Threading RPCs]]<br>
+* [[Running Unity Specific Code on the Main Thread]]<br>
+* [[Unity Integration Network Start]]<br>
 </details>
+
 <details open>
 <summary>Basic Network Samples</summary>
-[[Server Hosting Code]]<br>
-[[Client Connecting Code]]<br>
-[[Server Disconnect Client Code]]<br>
-[[Ban Client Code]]<br>
-[[Send Binary Frame]]<br>
-[[Send File]]<br>
+
+* [[Server Hosting Code]]<br>
+* [[Client Connecting Code]]<br>
+* [[Server Disconnect Client Code]]<br>
+* [[Ban Client Code]]<br>
+* [[Send Binary Frame]]<br>
+* [[Send File]]<br>
 </details>
+
 <details open>
 <summary>Scene Navigation</summary>
-[[Loading Scenes]]<br>
-[[Scene Events]]<br>
+
+* [[Loading Scenes]]<br>
+* [[Scene Events]]<br>
 </details>
+
 <details open>
 <summary>NetWorker</summary>
-[[Temporarily Blocking Connections]]<br>
-[[Thread Safe Player Iteration]]<br>
-</detail>
+
+* [[Temporarily Blocking Connections]]<br>
+* [[Thread Safe Player Iteration]]<br>
+</details>
+
 <details open>
 <summary>Master Server</summary>
-[[Master Server Quick Start]]<br>
-[[Connecting to the Master Server]]<br>
-[[Getting Host List from Master Server]]<br>
-[[Windows Server Firewall Setup]]<br>
+
+* [[Master Server Quick Start]]<br>
+* [[Connecting to the Master Server]]<br>
+* [[Getting Host List from Master Server]]<br>
+* [[Windows Server Firewall Setup]]<br>
 </details>
+
 <details open>
 <summary>Web Server</summary>
-[[Web Server Jumpstart]]<br>
-[[Web Server Extending with MVC]]<br>
-[[Web Server Command Plugins]]<br>
+
+* [[Web Server Jumpstart]]<br>
+* [[Web Server Extending with MVC]]<br>
+* [[Web Server Command Plugins]]<br>
+</details>
+
 <details open>
 <summary>Troubleshooting</summary>
-[[Troubleshooting]]<br>
-[[Throttling Network Internal]]<br>
+
+* [[Troubleshooting]]<br>
+* [[Throttling Network Internal]]<br>
 </details>
+
 <details open>
 <summary>Miscellaneous</summary>
-[[Connection Cycle Events]]<br>
-[[Rewinding]]<br>
-[[Network Logging]]<br>
-[[Working with Multiple Sockets]]<br>
-[[NAT Hole Punching]]<br>
-[[UDP LAN Discovery]]<br>
-[[Offline Mode]]<br>
-[[Lobby System]]<br>
-[[Steamworks P2P Integration]]<br>
-[[Forge Networking Classic to Remastered Migration Guide]]<br>
+
+* [[Connection Cycle Events]]<br>
+* [[Rewinding]]<br>
+* [[Network Logging]]<br>
+* [[Working with Multiple Sockets]]<br>
+* [[NAT Hole Punching]]<br>
+* [[UDP LAN Discovery]]<br>
+* [[Offline Mode]]<br>
+* [[Lobby System]]<br>
+* [[Steamworks P2P Integration]]<br>
+* [[Forge Networking Classic to Remastered Migration Guide]]<br>
 </details>
