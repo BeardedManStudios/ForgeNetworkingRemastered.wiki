@@ -63,7 +63,7 @@ namespace BeardedManStudios.Forge.Networking.Generated {
             switch (identity) {
                 case MyPlayerNetworkObject.IDENTITY:
                     // Always deny instantiation requests by clients.
-                	return false;
+                    return false;
                  default:
                     // Allow any other NetworkObject by clients to be instantiated
                     return true;
