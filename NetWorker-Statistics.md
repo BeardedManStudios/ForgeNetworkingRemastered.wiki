@@ -3,7 +3,7 @@ The `NetWorker` class contains several statistics via properties that you will p
 ### `List<NetworkingPlayer> Players`
 The list of all of the networked players. This is a wrapper around the native network socket with extra meta-data for each connection. Please note that you will need to use a `lock` to make accesses to this list thread-safe. See [[Thread Safe Player Iteration]] for more information on this topic.
 
-Also note that the player count on clients do **NOT** include the server as a player so be sure to add it to the count yourself if needed.
+Also note that this list only reflects the number of players (read: connections) that have been directly established. In other words, on a server this list will be populated with the server's own client connection and every other client that is currently connected to it. On a client, this list will only contain the connection to the server.
 
 ### `int MaxConnections`
 Maximum number of allowed connections. Should only be used in server-side code.
