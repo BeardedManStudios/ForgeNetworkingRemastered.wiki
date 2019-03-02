@@ -20,6 +20,7 @@
 <details open>
 <summary>Network Object</summary>
 
+* [[Object Identification]]<br>
 * [[Changing Ownership]]<br>
 * [[Destroying the Network Object]]<br>
 * [[Fields]]<br>
