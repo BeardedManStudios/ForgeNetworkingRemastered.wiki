@@ -70,6 +70,7 @@
 <details open>
 <summary>NetWorker</summary>
 
+* [[NetWorker Statistics]]<br>
 * [[Temporarily Blocking Connections]]<br>
 * [[Thread Safe Player Iteration]]<br>
 </details>
