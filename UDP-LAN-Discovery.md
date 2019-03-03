@@ -12,7 +12,7 @@ NetWorker.RefreshLocalUdpListings();
 
 // ... Some code and stuff
 
-private void LocalServerLocated(NetWorker.BroadcastEndpoints endpoint, Networker sender)
+private void LocalServerLocated(NetWorker.BroadcastEndpoints endpoint, NetWorker sender)
 {
     Debug.Log("Found endpoint: " + endpoint.Address + ":" + endpoint.Port);
 }
