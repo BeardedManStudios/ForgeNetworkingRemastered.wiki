@@ -7,6 +7,9 @@ bool forcefully = true;
 // Consider the player you want to disconnect is the targetPlayer object
 // Also consider that serverNetworker is the server's networker (this can be NetworkManager.Instance.Networker)
 ((IServer)serverNetworker).Disconnect(targetPlayer, forcefully);
+
+// This needs to be called whether "forced" in true or false in Disconnect()
+((IServer)serverNetworker).CommitDisconnects();
 ```
 
 That is it, you are ready to start kicking all of the players! :D
