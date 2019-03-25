@@ -8,7 +8,7 @@ bool forcefully = true;
 // Also consider that serverNetworker is the server's networker (this can be NetworkManager.Instance.Networker)
 ((IServer)serverNetworker).Disconnect(targetPlayer, forcefully);
 
-// This needs to be called whether "forced" in true or false in Disconnect()
+// This needs to be called whether "forced" is true or false in Disconnect()
 ((IServer)serverNetworker).CommitDisconnects();
 ```
 
