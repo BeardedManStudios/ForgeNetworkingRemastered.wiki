@@ -124,7 +124,7 @@ Now we have completed the setup for our game, let's setup our **Build Settings**
 Now all that is left to do is setup our **Player** prefab and then we will be ready to jump into setting up our network.
 
 1. Go to **Window>General>Asset Store**
-2. Open **Asset Store** tab, search "Standard Assets"
+2. Open **Asset Store** tab, search "Standard Assets", alternatively follow the steps in the [Unity manual](https://docs.unity3d.com/Manual/AssetPackages.html).
 3. Click **Import**, then make sure the following are checked: **Characters, CrossPlatformInput, Utility**
 4. Open the **Standard Assets>Characters>FirstPersonCharacter>Prefabs** directory
 5. Drag the **FPSController** prefab into the scene
