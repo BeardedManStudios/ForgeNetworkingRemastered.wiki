@@ -34,6 +34,9 @@ See the following:
 * https://partner.steamgames.com/doc/api/ISteamNetworking#functions
 
 ## Where to get it
+Current asset store version and nightly builds should include full source code instead of dlls.
+
+Old information or when built dlls are required:
 Currently the automatic nightly builds do not include the Steam client and server and any related classes.
 To use it you have to build the code from source. On how to do that please refer to the [Git Source Code (Built)](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Getting-Started) section of the Getting started guide.
 
