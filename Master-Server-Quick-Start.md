@@ -1,7 +1,7 @@
 The Master Server is a stand alone server that allows for games to be publicly (or privately with password) listed for the world to join. If you've ever played an online game with friends, chances are that you have had to get their IP address in order to join their hosted games. The Master Server gives your game the ability to have these fancy server listings.
 
 ## Getting the Master Server
-The Master Server can either be built from source in the project repo, or downloaded from the [nightly builds](https://fnr.rumstein.eu/).
+The Master Server can either be built from source in the project repo, or downloaded from the [nightly builds](http://www.titomoskito.com/forgenetworking/).
 
 ## Running the Master Server
 Upon downloading this file (a .zip file) you will find that within the contents is a README file to get you started and the .exe file to be run.
