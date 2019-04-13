@@ -20,3 +20,5 @@ server.Connect();
 
 ## Notes
 When you specify receivers that do not include the server, such as `Receivers.Others` then the server will not call the method, even with no other connections.
+
+Your code will still need to initialize the NetworkManager just as you would when doing online mode. The only difference between the two modes is that offline will not accept any connections, and your server will be your "singleplayer" instance.
