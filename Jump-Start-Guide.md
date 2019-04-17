@@ -297,6 +297,7 @@ What this will do is create and modify some classes in the **Generated** folder 
 ### GameLogic.cs
 ```csharp
 // We use this namespace as it is where our GameLogicBehavior was generated
+using BeardedManStudios.Forge.Networking;
 using BeardedManStudios.Forge.Networking.Generated;
 using BeardedManStudios.Forge.Networking.Unity;
 using UnityEngine;
