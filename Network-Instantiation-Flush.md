@@ -4,7 +4,7 @@ This is to notify Forge that unity is ready and it is possible to spawn NetworkB
 The function gets automatically called by the NetworkManager when you switch scenes if "Automatic Scenes" is ticked on said NetworkManager. (This is also what happens during the default MultiplayerMenu).
 
 
-Server Example:
+On the server:
 ```cssharp
         int maxAllowedClients = 32;
         UDPServer server = new UDPServer(maxAllowedClients);
@@ -13,10 +13,16 @@ Server Example:
         NetworkObject.Flush(server);
 ```
 
-Client Example:
+On the client when not switching scenes manually:
 ```cssharp
+    client.serverAccepted += OnAccepted;
+
+    ...
+
     public void OnAccepted(NetWorker sender)
     {
         NetworkObject.Flush(sender);
     }
 ```
+
+If you are manually loading new scenes then `Flush` needs to be called every time when the new scene loaded both on the server and the client. The easiest is to subscribe to Unity's `SceneManager.sceneLoaded` event.
