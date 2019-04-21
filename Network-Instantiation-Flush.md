@@ -25,4 +25,4 @@ On the client when not switching scenes manually:
     }
 ```
 
-If you are manually loading new scenes then `Flush` needs to be called every time when the new scene loaded both on the server and the client. The easiest is to subscribe to Unity's `SceneManager.sceneLoaded` event.
+If you are manually loading new scenes then `Flush` needs to be called every time when the new scene loaded both on the server and the client. The easiest is to subscribe to Unity's `SceneManager.sceneLoaded` event. Optionally you could use the `NetworkManager.SceneReady` method just like it would be used when "Automatic Scenes" is turned on.
