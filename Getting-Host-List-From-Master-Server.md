@@ -22,7 +22,7 @@ ushort port = 15937;
 TCPMasterClient client = new TCPMasterClient();
 
 // Just call the connect method and you are ready to go
-client.Connect(host, ort);
+client.Connect(host, port);
 ```
 
 (2) Once your server is accepted (which you can use the `serverAccepted` event) you can create your request to the master server. The request is a JSONNode object that follows this structure:
