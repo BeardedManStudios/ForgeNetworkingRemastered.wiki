@@ -341,6 +341,11 @@ public class GameLogic : GameLogicBehavior
 	}
 }
 ```
+Before we proceed, when we call `NetworkManager.Instance.InstantiatePlayer` on Start(), Forge doesn't know what it is supposed to instantiate. So, for Forge to instantiate the **Player** prefab on the above call, do the following:
+
+1. On the Project tab, Open **Bearded Man Studios Inc > Prefabs**
+2. Select the prefab named **NetworkManager**
+3. In the **Player Network Object** array field, put the **Player** prefab from the **Prefabs** folder as the **Element 0** (0th index)
 
 Now we are able to not only spawn the player, but we are also able to print out the last player that scored to the screen. Talking about scoring, we possibly want to get the ball rolling (if you would excuse the expression) and instantiate the **ball** and serialize it's position to all the clients. However just before that, lets fill out our scoreLabel object on our **Game Logic** Game Object.
 
@@ -522,16 +527,12 @@ public class StartTrigger : MonoBehaviour
 	}
 }
 ```
+Like GameLogic.cs, calling `NetworkManager.Instance.InstantiateGameBall`, Forge doesn't know it should spawn the prefab **GameBall**. So, for Forge to instantiate the **GameBall** prefab on the above call, do the following:
 
-**Finalization of our game!**
 
-Now that we have finished all of the network code, we need to tell Forge what prefabs are suppose to be instantiated when we make those **NetworkManager.Instance.Instantiat...** calls.
-
-1. Open **Bearded Man Studios Inc>Prefabs**
+1. On the Project tab, Open **Bearded Man Studios Inc > Prefabs**
 2. Select the prefab named **NetworkManager**
-3. Locate the various empty fields in the **NetworkManager** component that is attached to this prefab
-4. In the **GameBall Network Object** array field, put the **GameBall** prefab from the **Prefabs** folder as the **Element 0** (0th index)
-5. In the **Player Network Object** array field, put the **Player** prefab from the **Prefabs** folder as the **Element 0** (0th index)
+3. In the **GameBall Network Object** array field, put the **GameBall** prefab from the **Prefabs** folder as the **Element 0** (0th index)
 
 ## Congratulations
 
