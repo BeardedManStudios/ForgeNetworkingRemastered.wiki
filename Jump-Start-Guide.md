@@ -455,22 +455,21 @@ public class GameBall : GameBallBehavior
 With the ball complete, we are finally ready to move onto the last script that we will need to create, the behavior for the trigger that starts the whole game!
 
 1. Open the **Scripts** folder
-2. Create a new C# script named **GameTrigger**
+2. Create a new C# script named **StartTrigger**
 3. Select the **Start Trigger** Game Object from the **Hierarchy** of our previously saved scene
 4. Click **Add Component**
-5. Add the **GameTrigger** script to the Game Object
+5. Add the **StartTrigger** script to the Game Object
 6. Select the **Scripts** folder
-7. Open the **GameTrigger.cs** script you just created
+7. Open the **StartTrigger.cs** script you just created
 8. Insert the following code
 
-### GameTrigger.cs
+### StartTrigger.cs
 ```csharp
 using BeardedManStudios.Forge.Networking.Unity;
 using UnityEngine;
 
-public class GameTrigger : MonoBehaviour
+public class StartTrigger : MonoBehaviour
 {
-	private bool started;
 
 	private void Update()
 	{
@@ -481,10 +480,6 @@ public class GameTrigger : MonoBehaviour
 
 	private void OnTriggerEnter(Collider c)
 	{
-		// Since we added 2 sphere colliders to the player, we need to
-		// make sure to only trigger this 1 time
-		if (started)
-			return;
 
 		// Only allow the server player to start the game so that the
 		// server is the owner of the ball, otherwise if a client is the
@@ -496,8 +491,6 @@ public class GameTrigger : MonoBehaviour
 
 		if (player == null)
 			return;
-
-		started = true;
 
 		// We need to create the ball on the network
 		GameBall ball = NetworkManager.Instance.InstantiateGameBall() as GameBall;
