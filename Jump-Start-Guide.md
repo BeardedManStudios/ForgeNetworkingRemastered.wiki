@@ -396,15 +396,38 @@ public class GameBall : GameBallBehavior
 		if (!networkObject.IsOwner)
 		{
 			// If we are not the owner then we set the position to the
-			// position that is syndicated across the network for this ball
+			// position that is syndicated across the network
+ 			// for this ball
 			transform.position = networkObject.position;
 			return;
 		}
 
-		// When our position changes the networkObject.position will detect the
-		// change based on this assignment automatically, this data will then be
-		// syndicated across the network on the next update pass for this networkObject
+		// Registers and syndicates transform.position  
+                // across the network, on the next update pass
 		networkObject.position = transform.position;
+	}
+
+	private void OnCollisionEnter(Collision triggeringCollision)
+	{
+		// We are making this authoritative by only
+		// allowing the server to call it
+		if (!networkObject.IsServer)
+			return;
+
+		// Only move if a player touched the ball
+		if (triggeringCollision.gameObject.GetComponent<Player>() == null)
+			return;
+
+		// **Call an RPC on the Game Logic** to print the player's name 
+		// as the last player to touch the ball
+		gameLogic.networkObject.SendRpc(
+                	GameLogicBehavior.RPC_PLAYER_SCORED,
+			Receivers.All,
+			triggeringCollision.gameObject.GetComponent<Player>().Name
+		);
+
+		// Reset the ball
+		Reset();
 	}
 
 	public void Reset()
@@ -415,43 +438,28 @@ public class GameBall : GameBallBehavior
 		// Reset the velocity for this object to zero
 		rigidbodyRef.velocity = Vector3.zero;
 
-		// Create a random force to apply to this object between 300 to 500 or -300 to -500
+		// Create a random force to apply to this object 
+		// between 300 to 500 or -300 to -500
 		Vector3 force = new Vector3(0, 0, 0);
 		force.x = Random.Range(300, 500);
 		force.z = Random.Range(300, 500);
 
-		// Randomly invert along the number line by 50%
+		// 50% to make the force.x, inverted/negative.
 		if (Random.value < 0.5f)
 			force.x *= -1;
 
+		// 50% to make the force.z, inverted/negative.
 		if (Random.value < 0.5f)
 			force.z *= -1;
 
 		// Add the random force to the ball
 		rigidbodyRef.AddForce(force);
-	}
 
-	private void OnCollisionEnter(Collision c)
-	{
-		// We are making this authoritative by only
-		// allowing the server to call it
-		if (!networkObject.IsServer)
-			return;
 
-		// Only move if a player touched the ball
-		if (c.gameObject.GetComponent<Player>() == null)
-			return;
-
-		// Call an RPC on the Game Logic to print the player's name as the last
-		// player to touch the ball
-		gameLogic.networkObject.SendRpc(
-                	GameLogicBehavior.RPC_PLAYER_SCORED,
-			Receivers.All,
-			c.gameObject.GetComponent<Player>().Name
-		);
-
-		// Reset the ball
-		Reset();
+		// ^A note on the rigidbody's force:
+		// The force of it is only added to the server
+		// since what we really care about is the position. 
+		// And the position is relayed via the network.
 	}
 }
 ```
@@ -472,6 +480,8 @@ With the ball complete, we are finally ready to move onto the last script that w
 using BeardedManStudios.Forge.Networking.Unity;
 using UnityEngine;
 
+// Do note that this script is just a Monobehaviour
+// but we have access to NetworkManager.Instance which is very helpful!
 public class StartTrigger : MonoBehaviour
 {
 
@@ -482,19 +492,22 @@ public class StartTrigger : MonoBehaviour
 			Destroy(gameObject);
 	}
 
-	private void OnTriggerEnter(Collider c)
+	private void OnTriggerEnter(Collider triggeringCollider)
 	{
 
-		// Only allow the server player to start the game so that the
-		// server is the owner of the ball, otherwise if a client is the
-		// owner of the ball, if they disconnect, the ball will be destroyed
+		// Only allow the server player to start the game 
+		// so the server is the owner of the ball
+		// because if a client is the owner of the ball
+		// and that client disconnects, the ball will be destroyed.
 		if (!NetworkManager.Instance.IsServer)
 			return;
 
-		Player player = c.GetComponent<Player>();
+		// We detect if the colliding gameobject has
+		// the Component/Script Player.cs and if it doesn't have it
+		// we simply don't do anything by using return;
+		if (triggeringCollider.GetComponent<Player>() == null)
+                	return;
 
-		if (player == null)
-			return;
 
 		// We need to create the ball on the network
 		GameBall ball = NetworkManager.Instance.InstantiateGameBall() as GameBall;
