@@ -46,9 +46,10 @@ First we will create the basic world for our players to run around in.
 6. Delete the **Main Camera**
 7. Save your scene as a new scene into **Scenes** folder
 8. Create a material in **Materials** folder
-    1. Name:  Trigger
-    2. Color:  0, 255, 0, 128
-    3. Set Rendering Mode to Transparent
+    1. Shader-Type: Standard (which is set by default)
+    2. Name:  Trigger
+    3. Color:  0, 255, 0, 128
+    4. Set Rendering Mode to Transparent
 9. Create a material in **Materials** folder
     1. Name:  GameBall
     2. Color:  0, 0, 255, 255
@@ -194,6 +195,7 @@ using UnityStandardAssets.Characters.FirstPerson;
 // We extend PlayerBehavior which extends NetworkBehavior which extends MonoBehaviour
 public class Player : PlayerBehavior
 {
+	// These strings are to be used to construct a player's, by randomly combining 2 strings
 	private string[] nameParts = new string[] { "crazy", "cat", "dog", "homie", "bobble", "mr", "ms", "mrs", "castle", "flip", "flop" };
 
 	public string Name { get; private set; }
@@ -202,6 +204,7 @@ public class Player : PlayerBehavior
 	{
 		base.NetworkStart();
 
+		// If this networkObject is actually the **enemy** Player, hence not the one we will control and own
 		if (!networkObject.IsOwner)
 		{
 			// Don't render through a camera that is not ours
@@ -224,7 +227,8 @@ public class Player : PlayerBehavior
 	{
 		// Only the owning client of this object can assign the name
 		if (!networkObject.IsOwner)
-		return;
+			return;
+
 		// Get a random index for the first name
 		int first = Random.Range(0, nameParts.Length - 1);
 		// Get a random index for the last name
@@ -244,18 +248,21 @@ public class Player : PlayerBehavior
 	// Default Unity update method
 	private void Update()
 	{
-		// Check to see if we are the owner of this player
+		// Check to see if we are NOT the owner of this player
 		if (!networkObject.IsOwner)
 		{
-			// If we are not the owner then we set the position to the
-			// position that is syndicated across the network for this player
+			// Set this object's transform.position
+ 			// to the position that is syndicated across the network
+			// In simpler words, its position is updated via the network.
 			transform.position = networkObject.position;
 			return;
 		}
 
-		// When our position changes the networkObject.position will detect the
-		// change based on this assignment automatically, this data will then be
-		// syndicated across the network on the next update pass for this networkObject
+		// When our position changes, the networkObject.position will detect the change
+                // based on this assignment automatically, and this data will then be syndicated
+                // across the network on the next update pass for this networkObject.
+                // In simpler words, our local position (transform.position) is 
+                // registered and shared onto the network -> see above if
 		networkObject.position = transform.position;
 	}
 
@@ -263,7 +270,7 @@ public class Player : PlayerBehavior
 	public override void UpdateName(RpcArgs args)
 	{
 		// Since there is only 1 argument and it is a string we can safely
-		// cast the first argument to a string knowing that it is going to
+		// cast the first argument to a string, knowing that it is going to
 		// be the name for this player
 		Name = args.GetNext<string>();
 	}
