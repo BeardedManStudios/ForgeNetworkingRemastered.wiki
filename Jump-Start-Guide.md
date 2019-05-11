@@ -1,8 +1,12 @@
-This example will go through all of the major uses of Forge Networking Remastered. You will learn the basic building blocks required to build any online multiplayer game using Forge Networking Remastered (FNR).
+This example will go through **all** of the major uses of Forge Networking Remastered. You will learn the basic building blocks required to build **any** online multiplayer game using Forge Networking Remastered (FNR).
+
+Hence, it is heavily recommended to read or re-create the previous examples, or at least, see the official series of tutorials, in order to understand fully this project/example. [![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
+
 
 ## Introduction
 
-The game we will be creating for this example is very simple. We will have two or more players that can see each other as capsules and we will have a volume (trigger), in this trigger if our player activates it (triggers it) then it will spawn a sphere to the center of the map that will have a rigidbody and random x and z force. Note that the trigger will need to be destroyed when the ball is spawned in order to prevent it from spawning more than one sphere. When the sphere is collided with y the player, then the sphere is destroyed and we add a point to the player who touched the sphere.
+The game we will be creating for this example is very simple. We will have two or more players that can see each other as capsules and we will have a cube (trigger)  
+When players walk into the cube, the cube is triggered and will spawn a sphere to the center of the map that will have a rigidbody and a random X and Z force. Note that the trigger will need to be destroyed when the ball is spawned in order to prevent it from spawning more than one sphere. When the sphere is collided with a player, it is destroyed and we add a point to the player who touched the sphere.
 
 ## Very First Step
 
