@@ -135,15 +135,12 @@ Now all that is left to do is setup our **Player** prefab and then we will be re
 9. Select the **Capsule** as the **Mesh** in the **MeshFilter** component
 10. Open the **Materials** drop down in the **Mesh Renderer**
 11. Select **Default-Material** in **Element 0**
-12. Add a **Sphere Collider**
-    1. Set **Y** to -0.5
+12. Add a **Capsule Collider**
+    1. Set **Height** to 2
     2. Set **Radius** to 0.5
-13. Add another **Sphere Collider**
-    1. Set **Y** to 0.5
-    2. Set **Radius** to 0.5
-14. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
-15. Delete the **Player** Game Object from the scene 
-16. Save the project
+13. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
+14. Delete the **Player** Game Object from the scene 
+15. Save the project
 
 The reason we are adding 2 sphere Colliders is because (at the time of this writing) the Character Controller is not reliable for detecting collisions. You have to "rub" up on the object a bit before it is detected. By adding the sphere colliders to our character, this issue will be resolved.
 
