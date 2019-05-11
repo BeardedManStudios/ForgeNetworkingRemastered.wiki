@@ -196,7 +196,9 @@ using UnityStandardAssets.Characters.FirstPerson;
 public class Player : PlayerBehavior
 {
 	// These strings are to be used to construct a player's, by randomly combining 2 strings
-	private string[] nameParts = new string[] { "crazy", "cat", "dog", "homie", "bobble", "mr", "ms", "mrs", "castle", "flip", "flop" };
+	private string[] nameParts = new string[] { 
+				"crazy", "cat", "dog", "homie", "bobble", "mr", 
+				"ms", "mrs", "castle", "flip", "flop" };
 
 	public string Name { get; private set; }
 
@@ -214,8 +216,8 @@ public class Player : PlayerBehavior
 			// Don't accept inputs from objects that are not ours
 			GetComponent<FirstPersonController>().enabled = false;
 
-			// There is no reason to try and simulate physics since the position is
-			// being sent across the network anyway
+			// There is no reason to try and simulate physics since 
+			// the position is being sent across the network anyway
 			Destroy(GetComponent<Rigidbody>());
 		}
 
