@@ -377,7 +377,7 @@ using BeardedManStudios.Forge.Networking.Generated;
 using BeardedManStudios.Forge.Networking.Unity;
 using UnityEngine;
 
-// We extend BallBehavior which extends NetworkBehavior which extends MonoBehaviour
+// We extend GameBallBehavior which extends NetworkBehavior which extends MonoBehaviour
 public class GameBall : GameBallBehavior
 {
 	private Rigidbody rigidbodyRef;
@@ -430,6 +430,14 @@ public class GameBall : GameBallBehavior
 		Reset();
 	}
 
+        /* Minor note on this function:
+        /// Check out the invokes and references of this function.
+        /// Everything inside here, is called always from a server.
+        /// 
+        /// The velocity or force dont matter for other clients
+        /// since the server relays the **position** across the network.
+        /// And we only really care about the position.
+        */
 	public void Reset()
 	{
 		// Move the ball to 0, 10, 0
@@ -454,12 +462,6 @@ public class GameBall : GameBallBehavior
 
 		// Add the random force to the ball
 		rigidbodyRef.AddForce(force);
-
-
-		// ^A note on the rigidbody's force:
-		// The force of it is only added to the server
-		// since what we really care about is the position. 
-		// And the position is relayed via the network.
 	}
 }
 ```
