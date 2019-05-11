@@ -195,7 +195,8 @@ using UnityStandardAssets.Characters.FirstPerson;
 // We extend PlayerBehavior which extends NetworkBehavior which extends MonoBehaviour
 public class Player : PlayerBehavior
 {
-	// These strings are to be used to construct a player's, by randomly combining 2 strings
+	// These strings are to be used to construct a player's
+	// by randomly combining 2 strings
 	private string[] nameParts = new string[] { 
 				"crazy", "cat", "dog", "homie", "bobble", "mr", 
 				"ms", "mrs", "castle", "flip", "flop" };
@@ -206,7 +207,8 @@ public class Player : PlayerBehavior
 	{
 		base.NetworkStart();
 
-		// If this networkObject is actually the **enemy** Player, hence not the one we will control and own
+		// If this networkObject is actually the **enemy** Player
+		// hence not the one we will control and own
 		if (!networkObject.IsOwner)
 		{
 			// Don't render through a camera that is not ours
@@ -242,8 +244,8 @@ public class Player : PlayerBehavior
 		// Send an RPC to let everyone know what the name is for this player
 		// We use "AllBuffered" so that if people come late they will get the
 		// latest name for this object
-		// We pass in "Name" for the args because we have 1 argument that is to
-		// be a string as it is set in the NCW
+		// We pass in "Name" for the args because we have 1 argument that 
+		// is to be a string as it is set in the NCW
 		networkObject.SendRpc(RPC_UPDATE_NAME, Receivers.AllBuffered, Name);
 	}
 
@@ -260,9 +262,10 @@ public class Player : PlayerBehavior
 			return;
 		}
 
-		// When our position changes, the networkObject.position will detect the change
-                // based on this assignment automatically, and this data will then be syndicated
-                // across the network on the next update pass for this networkObject.
+		// When our position changes, the networkObject.position 
+		// will detect the change based on this assignment automatically
+		// and this data will then be syndicated across the network
+                // on the next update pass for this networkObject.
                 // In simpler words, our local position (transform.position) is 
                 // registered and shared onto the network -> see above if
 		networkObject.position = transform.position;
