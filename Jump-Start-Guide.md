@@ -139,9 +139,8 @@ Now all that is left to do is setup our **Player** prefab and then we will be re
 9. Select the **Capsule** as the **Mesh** in the **MeshFilter** component
 10. Open the **Materials** drop down in the **Mesh Renderer**
 11. Select **Default-Material** in **Element 0**
-12. Add a **Capsule Collider**
-    1. Set **Height** to 2
-    2. Set **Radius** to 0.5
+12. Add a **Capsule Collider** (keep its default settings)
+![CapsuleCollider](https://i.imgur.com/EZIqGM8.png)
 13. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
 14. Delete the **Player** Game Object from the scene 
 15. Save the project
@@ -173,6 +172,8 @@ Now let's get started on making the network contract for our simple game:
         3. Click the drop down
         4.  Select **STRING** from the drop down
 5. Click **Save &amp; Compile**
+
+![Player](https://i.imgur.com/WkVJNfQ.png)
 
 What this will do is create and modify some classes in the **Generated** folder of your project. Before we continue to add the other network contracts, let's setup our **Player** class.
 
@@ -296,6 +297,8 @@ This is all the code we need to allow for all of the connections to see the move
         4. Select **STRING** from the drop down
 4. Click **Save &amp; Compile**
 
+![GameLogic](https://i.imgur.com/OXxYcIC.png)
+
 What this will do is create and modify some classes in the **Generated** folder of your project. Before we continue to add the other network contracts, let's setup our **GameLogic** class.
 
 1. Open the **Scripts** folder
@@ -362,6 +365,8 @@ Okay, now we are actually ready to make the ball now! So let's start by opening 
     3. Select **VECTOR3** from the options
     4. Click the **Interpolate** button and leave the value at **0.15**
 4. Click **Save &amp; Compile**
+
+![Imgur](https://i.imgur.com/uAQVnxA.png)
 
 What this will do is create and modify some classes in the **Generated** folder of your project. Before we continue to add the other network contracts, let's setup our **GameBall** class.
 
