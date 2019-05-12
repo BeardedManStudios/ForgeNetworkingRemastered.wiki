@@ -7,7 +7,7 @@ Below is an example of how to override the `NetworkStart` method in order to dis
 using BeardedManStudios.Forge.Networking.Generated;
 using UnityEngine;
 
-public class NetCam : NetworkCameraBehavior
+public class NetCamera : NetworkCameraBehavior
 {
     protected override void NetworkStart()
 	{
@@ -24,7 +24,7 @@ public class NetCam : NetworkCameraBehavior
 ```
 
 ## networkStarted Event
-For your convenience, we've added a networkStarted event to `NetworkBehavior` so that you can do other operations on other objects that have a reference to the object in question.
+For your convenience, we've added a networkStarted event to `NetworkBehavior` so that you can do other operations on other objects that have a reference to the object in question.  
 For example; if you instantiate the object (obviously from another script) and you want to do some special action on that object once it has been setup on the network, you can hook into this event.
 
 ```csharp
