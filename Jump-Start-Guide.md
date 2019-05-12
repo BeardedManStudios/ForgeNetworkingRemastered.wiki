@@ -533,7 +533,10 @@ public class StartTrigger : MonoBehaviour
 		// Reset the ball position and give it a random velocity
 		ball.Reset();
 
-		// We no longer need this trigger, the game has started
+		// We destroy this trigger gameobject since we dont need it anymore.
+		// This gameobject is destroyed only for the server.
+		// However, it is destroyed for the client via Update() because
+		// the ball is spawned.
 		Destroy(gameObject);
 	}
 }
