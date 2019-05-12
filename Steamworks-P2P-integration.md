@@ -34,9 +34,14 @@ See the following:
 * https://partner.steamgames.com/doc/api/ISteamNetworking#functions
 
 ## Where to get it
-Current asset store version and nightly builds should include full source code instead of dlls.
+**Current** asset store version and nightly builds should include full source code instead of dlls.
+You will need to add `STEAMWORKS` to the Scripting Define Symbols list in your Player settings 
 
-Old information or when built dlls are required:
+![](https://docs.unity3d.com/uploads/Main/ScriptDefines.png)
+
+See the [Platform dependent compilation's Platform custom #defines](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html) section of the Unity online documentation.
+
+### Old information or when built dlls are required:
 Currently the automatic nightly builds do not include the Steam client and server and any related classes.
 To use it you have to build the code from source. On how to do that please refer to the [Git Source Code (Built)](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Getting-Started) section of the Getting started guide.
 
