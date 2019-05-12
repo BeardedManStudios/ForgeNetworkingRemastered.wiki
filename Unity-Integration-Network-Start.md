@@ -10,7 +10,7 @@ public class NetCam : NetworkCameraBehavior
 	{
 		base.NetworkStart();
 
-		cameraRef = GetComponent<Camera>();
+		Camera cameraRef = GetComponent<Camera>();
 		networkObject.UpdateInterval = 100;
 
 		// If this is not our camera then we should not render using it
