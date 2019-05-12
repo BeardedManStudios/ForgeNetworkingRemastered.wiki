@@ -483,7 +483,7 @@ public class GameBall : GameBallBehavior
 }
 ```
 
-With the ball complete, we are finally ready to move onto the last script that we will need to create, the behavior for the trigger that starts the whole game!
+With the ball complete, we are finally ready to move onto the last script that we will need to create, the behavior for the trigger that spawns the above GameBall!
 
 1. Open the **Scripts** folder
 2. Create a new C# script named **StartTrigger**
