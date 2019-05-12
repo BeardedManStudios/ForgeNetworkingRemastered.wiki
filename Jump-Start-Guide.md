@@ -211,6 +211,12 @@ public class Player : PlayerBehavior
 
 	public string Name { get; private set; }
 
+
+	/* Minor note on this function:
+	/// NetworkStart() is **automatically** called, when a networkObject 
+	/// has been fully setup on the network and ready/finalized on the network!
+	/// In simpler words, think of it like Unity's Start() but for the network ;)
+	*/
 	protected override void NetworkStart()
 	{
 		base.NetworkStart();
@@ -289,6 +295,7 @@ public class Player : PlayerBehavior
 	}
 }
 ```
+For more information on `NetworkStart()` used above, read [Editing Unity Integration Network Start](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Unity-Integration-Network-Start)
 
 This is all the code we need to allow for all of the connections to see the movement of the players. The next thing we need is to be able to actually instantiate our **Player** prefab since it will not be in the scene at the start of the game. To do this let's open the **NCW** window again.
 
