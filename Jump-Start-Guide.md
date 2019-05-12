@@ -5,7 +5,7 @@ Hence, it is heavily recommended to read or re-create the previous examples, or 
 
 ## Introduction
 
-The game we will be creating for this example is very simple. We will have two or more players that can see each other as capsules and we will have a cube (trigger)  
+The game we will be creating for this example is simple. We will have two or more players that can see each other as capsules and we will have a cube (trigger)  
 When players walk into the cube, the cube is triggered and will spawn a sphere to the center of the map that will have a rigidbody and a random X and Z force. Note that the trigger will need to be destroyed when the ball is spawned in order to prevent it from spawning more than one sphere. When the sphere is collided with a player, it is destroyed and we add a point to the player who touched the sphere.
 
 ## Very First Step
@@ -55,7 +55,7 @@ First we will create the basic world for our players to run around in.
     3. Set Rendering Mode to Transparent
 9. Create a material in **Materials** folder
     1. Name:  GameBall
-    2. Color:  255, 255, 0, 255
+    2. Color:  255, 0, 0, 255
 10. Create a material in **Materials** folder
     1. Name:  Player
     2. Color:  0, 0, 255, 255
@@ -203,7 +203,7 @@ using UnityStandardAssets.Characters.FirstPerson;
 // We extend PlayerBehavior which extends NetworkBehavior which extends MonoBehaviour
 public class Player : PlayerBehavior
 {
-	// These strings are to be used to construct a player's
+	// These strings are to be used to construct a player's name
 	// by randomly combining 2 strings
 	private string[] nameParts = new string[] { 
 				"crazy", "cat", "dog", "homie", "bobble", "mr", 
@@ -430,7 +430,8 @@ public class GameBall : GameBallBehavior
 		if (!networkObject.IsServer)
 			return;
 
-		// Only move if a player touched the ball
+		// Only continue, if a player touches the ball
+		// otherwise normal collision/bounciness happens.
 		if (triggeringCollision.gameObject.GetComponent<Player>() == null)
 			return;
 
@@ -468,11 +469,11 @@ public class GameBall : GameBallBehavior
 		force.x = Random.Range(300, 500);
 		force.z = Random.Range(300, 500);
 
-		// 50% to make the force.x, inverted/negative.
+		// 50% chance to make the force.x inverted/negative.
 		if (Random.value < 0.5f)
 			force.x *= -1;
 
-		// 50% to make the force.z, inverted/negative.
+		// 50% chance to make the force.z inverted/negative.
 		if (Random.value < 0.5f)
 			force.z *= -1;
 
@@ -488,7 +489,7 @@ With the ball complete, we are finally ready to move onto the last script that w
 2. Create a new C# script named **StartTrigger**
 3. Select the **Start Trigger** Game Object from the **Hierarchy** of our previously saved scene
 4. Click **Add Component**
-5. Add the **StartTrigger** script to the Game Object
+5. Add the **StartTrigger** script to the Game Object named "StartTrigger"
 6. Select the **Scripts** folder
 7. Open the **StartTrigger.cs** script you just created
 8. Insert the following code
