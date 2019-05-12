@@ -212,11 +212,10 @@ public class Player : PlayerBehavior
 	public string Name { get; private set; }
 
 
-	/* Minor note on this function:
-	/// NetworkStart() is **automatically** called, when a networkObject 
-	/// has been fully setup on the network and ready/finalized on the network!
-	/// In simpler words, think of it like Unity's Start() but for the network ;)
-	*/
+	
+	// NetworkStart() is **automatically** called, when a networkObject 
+	// has been fully setup on the network and ready/finalized on the network!
+	// In simpler words, think of it like Unity's Start() but for the network ;)
 	protected override void NetworkStart()
 	{
 		base.NetworkStart();
