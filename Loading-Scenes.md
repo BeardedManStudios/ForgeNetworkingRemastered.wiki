@@ -44,6 +44,7 @@ if (Networker.IsServer)
 	SceneManager.LoadSceneAsync(1, LoadSceneMode.Additive);
 ```
 
-However, if you don't want for the server to automatically change scenes for the clients, do take a look into NetworkManager prefab's `Automatic Scenes` bool variable. (Located in BeardedManStudiosInc>Prefabs)
+However, if you don't want for the server to automatically change scenes for the clients, do take a look into NetworkManager prefab's `Automatic Scenes` bool variable.  
+(Located in BeardedManStudiosInc>Prefabs)
 
-![NetworkManagerPrefab](https://cdn.discordapp.com/attachments/297201646549598209/577170276345839643/14.PNG)
+![NetworkManagerPrefab](https://i.imgur.com/PtHwo2p.png)
