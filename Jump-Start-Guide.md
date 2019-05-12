@@ -50,12 +50,14 @@ First we will create the basic world for our players to run around in.
 6. Delete the **Main Camera**
 7. Save your scene as a new scene into **Scenes** folder
 8. Create a material in **Materials** folder
-    1. Shader-Type: Standard (which is set by default)
-    2. Name:  Trigger
-    3. Color:  0, 255, 0, 128
-    4. Set Rendering Mode to Transparent
+    1. Name:  Trigger
+    2. Color:  0, 255, 0, 128
+    3. Set Rendering Mode to Transparent
 9. Create a material in **Materials** folder
     1. Name:  GameBall
+    2. Color:  255, 255, 0, 255
+10. Create a material in **Materials** folder
+    1. Name:  Player
     2. Color:  0, 0, 255, 255
 
 Do the following in the Scene we just created.
@@ -97,10 +99,11 @@ Do the following in the Scene we just created.
     2. Rotation: 0, 0, 0
     3. Scale:  1, 1, 1
     4. Name:  GameBall
-    5. Set Material to the **GameBall** material we created
-    6. Add a **Rigidbody** component
-    7. Save as a Prefab in the **Prefabs** folder
-    8. Delete from scene
+    5. (Optional) Set the material of SphereCollider, to **Bouncy**, if you have the Unity Standard Assets
+    6. Set Material to the **GameBall** material we previously created
+    7. Add a **Rigidbody** component
+    8. Save as a Prefab in the **Prefabs** folder
+    9. Delete from scene
 8. Create an empty Game Object
     1. Position:  0, 0, 0
     2. Rotation:  0, 0, 0
@@ -116,6 +119,9 @@ Do the following in the Scene we just created.
     7. Set **Pos Y** to 0
     8. Set **Pos Z** to 0
     9. Set **Width** to 500
+10. (Optional) Create a Light>Directional Light
+    1. Set its position and rotation at 0,0,0.
+    2. Set **Rotation X** at 90.
 11. Save the scene
 
 Now we have completed the setup for our game, let's setup our **Build Settings**
@@ -138,7 +144,7 @@ Now all that is left to do is setup our **Player** prefab and then we will be re
 8. Add a **Mesh Renderer** component
 9. Select the **Capsule** as the **Mesh** in the **MeshFilter** component
 10. Open the **Materials** drop down in the **Mesh Renderer**
-11. Select **Default-Material** in **Element 0**
+11. Select **Player** material from **Materials** folder in MeshRenderer's **Element 0**
 12. Add a **Capsule Collider** (keep its default settings)
 ![CapsuleCollider](https://i.imgur.com/EZIqGM8.png)
 13. Drag the **Player** GameObject from the **Hierarchy** into the **Prefabs** folder that we made in the beginning
