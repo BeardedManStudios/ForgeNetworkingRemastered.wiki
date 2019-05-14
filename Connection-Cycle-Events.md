@@ -1,4 +1,9 @@
-Below are a quick explanation of the various events that happen during the connection and acceptance cycles on both the server and the client.
+Below are a quick explanation of the various events that happen during the connection and acceptance cycles on both the server and the client. These events are accessible from
+```csharp
+NetworkManager.Instance.Networker.
+```
+![EventCalls](https://i.imgur.com/OKFYzGh.png)
+
 
 ## Server & Client Events
 The below are events that are local-aware, that is to say that they are called without any need for an active connection.
@@ -37,7 +42,9 @@ Called at any time that a player has disconnected on its own or by the server.
 The following events are called on the client only and deal with the various connection events that relate to this client and the server.
 
 ### serverAccepted
-Called whenever the server has accepted this client. At this point it is safe to start sending messages to the server and to know it is a live connection.
+Called whenever the server has accepted this client. At this point it is safe to start sending messages to the server and to know it is a live connection. 
+
+Remember that **serverAccepted**, fires on connection with the server, so you need to subscribe to it, **before** the client connects. Otherwise, **serverAccepted** will fire before your listener is subscribed. Hence, do subscribe on it after the client is made and before the connection with a server is established!
 
 ### connectAttemptFailed
 Called if the client cannot connect to the server. The client will make 10 connect attempts, waiting 3 seconds between attempts, then call this event if none of the connection attempts were successful.
