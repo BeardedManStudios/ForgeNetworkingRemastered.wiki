@@ -35,9 +35,17 @@ cameraPlayer.networkStarted += CameraReadyOnNetwork;
 
 private void CameraReadyOnNetwork(NetworkBehavior playerCamera)
 {
-    UnityEngine.Debug.Log("The player camera " + playerCamera.name + " has been setup on the network");
+	UnityEngine.Debug.Log("The player camera " + playerCamera.name + " has been setup on the network");
 }
 ```
 
 Do note that `networkStarted` triggers **after** `NetworkStart` since it is called from it.
-![baseNetwork](https://i.imgur.com/oYJ40KR.png)
+```csharp
+protected virtual void NetworkStart()
+{
+	CompleteRegistration();
+
+	if (networkStarted != null)
+		networkStarted(this);
+}
+```
