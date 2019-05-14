@@ -1,9 +1,5 @@
 Below are a quick explanation of the various events that happen during the connection and acceptance cycles on both the server and the client. These events are accessible from
-```csharp
-NetworkManager.Instance.Networker.
-```
 ![EventCalls](https://i.imgur.com/OKFYzGh.png)
-
 
 ## Server & Client Events
 The below are events that are local-aware, that is to say that they are called without any need for an active connection.
