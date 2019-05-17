@@ -44,7 +44,7 @@ public override void MyCustomRPC(object[] args)
 }
 ```
 
-### Automatic MainThreadManager.Run() on RPCs**
+### Automatic MainThreadManager.Run() on RPCs
 
 If you have ticked the box `UseMainThreadManager` in the MultiplayerMenu (script, default in BeardedManStudios and default on the starting MultiplayerMenu Scene), then inside **every** RPC, the entire function is wrapped
 ```csharp
