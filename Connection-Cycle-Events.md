@@ -44,6 +44,3 @@ Remember that **serverAccepted**, fires on connection with the server, so you ne
 
 ### connectAttemptFailed
 Called if the client cannot connect to the server. The client will make 10 connect attempts, waiting 3 seconds between attempts, then call this event if none of the connection attempts were successful.
-
-## Minor Note
-Remember that all of these events, are **not** automatically wrapped in `MainThreadManager.Run()` (automatically called via NetworkManager)
