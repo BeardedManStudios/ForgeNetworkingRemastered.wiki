@@ -151,8 +151,6 @@ Now all that is left to do is setup our **Player** prefab and then we will be re
 14. Delete the **Player** Game Object from the scene 
 15. Save the project
 
-The reason we are adding 2 sphere Colliders is because (at the time of this writing) the Character Controller is not reliable for detecting collisions. You have to "rub" up on the object a bit before it is detected. By adding the sphere colliders to our character, this issue will be resolved.
-
 Now you are ready to start setting up your network contract using the **Network Contract Wizard**.
 
 ## Network Contract Wizard
