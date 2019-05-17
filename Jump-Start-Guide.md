@@ -453,7 +453,7 @@ public class GameBall : GameBallBehavior
 
         /* Minor note on this function:
         /// Check out the invokes and references of this function.
-        /// Everything inside here, is called always from a server.
+        /// This function is called always from a server.
         /// 
         /// The velocity or force dont matter for other clients
         /// since the server relays the **position** across the network.
