@@ -44,8 +44,9 @@ public override void MyCustomRPC(object[] args)
 }
 ```
 
-**RPCs run MainThreadManager.Run() Automatically**
-If you have ticked the box `UseMainThreadManager` in the MultiplayerMenu (script, default in BeardedManStudios and default on the starting MultiplayerMenu Scene), then inside **every** RPC, the entire function is wrapped inside a
+### Automatic MainThreadManager.Run() on RPCs**
+
+If you have ticked the box `UseMainThreadManager` in the MultiplayerMenu (script, default in BeardedManStudios and default on the starting MultiplayerMenu Scene), then inside **every** RPC, the entire function is wrapped
 ```csharp
 MainThreadManager.Run(() => { your code });
 ```
@@ -61,7 +62,7 @@ public void override PrintRPC(RpcArgs args)
 }
 ```
 
-with the ticked checkbox (which is true by default) automatically becomes:
+When you tick/check the `UseMainThreadManager` checkbox (which is true by default), the code automatically becomes:
 
 ```csharp
 // This is an RPC function made via the NetworkContractWizard, inside a network object
@@ -75,11 +76,11 @@ public void override PrintRPC(RpcArgs args)
 }
 ```
 
-There is no real disadvantage to have any reason to not use the automatic checkbox, unless you simply don't use Unity (See C# headless server), since MainThreadManager is essentially Unity's Main Thread.
+There is no real reason to **not** use the automatic checkbox, **unless** you simply don't use Unity (See C# headless server), since **MainThreadManager** is essentially Unity's Main Thread.
 
-However, do remember that this automatic MainThreadManager.Run() happens **inside** an RPC.
+However, do remember that this automatic MainThreadManager.Run() happens only **inside** an RPC.
 ```csharp
 sendRPC(RPC_PRINT_RPC, Receivers.All);
 ```
-The above code, will **not** be automatically wrapped inside MainThreadManager.Run()
+The above code, will **not** be automatically wrapped inside MainThreadManager.Run()  
 It may be obvious, but since this is documentations, it should be crystal-clear ;)
