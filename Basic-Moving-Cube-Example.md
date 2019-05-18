@@ -2,7 +2,7 @@
 
 In this example, we are going to make a simple game where we have a cube in the scene that is owned by the server and all the clients can see it being moved by the server.
 
-Also, this example exists in a well-made and digestible video format, if you don't feel like reading
+If you don't feel like reading, this example also exists in a well-made and digestible video format!
 [![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
 
 ## Planning Network Code
