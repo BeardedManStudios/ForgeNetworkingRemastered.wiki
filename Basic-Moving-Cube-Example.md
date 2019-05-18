@@ -2,6 +2,9 @@
 
 In this example, we are going to make a simple game where we have a cube in the scene that is owned by the server and all the clients can see it being moved by the server.
 
+Also, this example exists in a well-made and digestible video format, if you don't feel like reading
+[![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
+
 ## Planning Network Code
 
 So, one of the first things we want to think about is our **Network Contract**. This is basically a fancy word for how we design/setup network communication. It is helpful to imagine our final result to our application so that we can properly design for it. In this application when a client connects it will see a cube, then the cube will move around in sync with the server, who is the person actually moving the cube. To accomplish this, we need to:
@@ -63,6 +66,15 @@ public class BasicCube : BasicCubeBehavior
 
 	private void Update()
 	{
+		// If unity's Update() runs, before the object is
+		// instantiated in the network, then simply don't
+		// continue, otherwise a bug/error will happen.
+		// 
+		// Unity's Update() running, before this object is instantiated
+		// on the network is **very** rare, but better be safe 100%
+		if (networkObject == null)
+			return;
+		
 		// If we are not the owner of this network object then we should
 		// move this cube to the position/rotation dictated by the owner
 		if (!networkObject.IsOwner)
