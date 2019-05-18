@@ -439,7 +439,7 @@ public class GameBall : GameBallBehavior
 		if (triggeringCollision.gameObject.GetComponent<Player>() == null)
 			return;
 
-		// **Call an RPC on the Game Logic** to print the player's name 
+		// **Call an RPC from gameLogic** to print the player's name 
 		// as the last player to touch the ball
 		gameLogic.networkObject.SendRpc(
                 	GameLogicBehavior.RPC_PLAYER_SCORED,
