@@ -39,7 +39,7 @@ private void CameraReadyOnNetwork(NetworkBehavior playerCamera)
 }
 ```
 
-Do note that **networkStarted** triggers **after** `NetworkStart` since it is called from it.
+Do note that **networkStarted** triggers **after** `NetworkStart` since it triggers it.
 ```csharp
 protected virtual void NetworkStart()
 {
