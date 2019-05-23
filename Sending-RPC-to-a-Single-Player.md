@@ -17,7 +17,7 @@ if (networker.IsServer)
 
 // ...
 
-private void PlayerAcceptedSetup(NetworkingPlayer newPlayer, Networker sender)
+private void PlayerAcceptedSetup(NetworkingPlayer newPlayer, NetWorker sender)
 {
     networkObject.SendRpc(newPlayer, RPC_RPC_NAME, args);
 }
