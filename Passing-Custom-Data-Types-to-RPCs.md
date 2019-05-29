@@ -31,7 +31,9 @@ The answer is....
 # Serialization
 In short, you have to convert the custom data-type into an array of bytes (byte[]) and send this byte[] as a parameter to `SendRpc`
 
-And when the RPC function fires, the data it gets (in byte[] format), should be converted back to an object (and hence its original custom data-type), a process which is called **De-Serialization**
+And when the RPC function fires, the data it gets (in byte[] format), should be converted back to an object (and hence its original custom data-type)
+
+Converting an object to a byte array, is called **Serialization**, and converting a byte-array to its custom object data-type, is called **De-Serialization**
 
 Sounds confusing? Seeing it in-code should help!
 We will use 2 functions from a very useful repo  
