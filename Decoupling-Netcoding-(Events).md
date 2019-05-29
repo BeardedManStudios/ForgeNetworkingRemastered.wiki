@@ -69,10 +69,10 @@ public class ShootLogic : MonoBehaviour
 		// which means that it will NOT be null.
 		// In this way, we ensure the subscriptions will
 		// never happen on a null object, and actually subscribe.
-		networkObject.networkStarted += StartSubscriptions();
+		networkObject.networkStarted += StartNetworkSubscriptions();
 	}
 	
-	public void NetworkSubscriptions()
+	public void StartNetworkSubscriptions()
 	{
 		// When networkObject fires off the ShootEvent
 		// it will trigger OnShoot automatically
