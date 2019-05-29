@@ -1,4 +1,4 @@
-When networkObjects go very big, there is the issue of bloat, and hence, it is hard to understand what part of the code falls to the responsibility of the server, client and/or both.  
+When networkObjects become very big, there is the issue of bloat, and hence, it is hard to understand what part of the code falls to the responsibility of the server, client and/or both.  
 Splitting the code in a readable way, which seperates the responsibilities of server/client/server&client, helps a lot in more than debugging ;)
 
 This responsibility-split can only be achieved by using events, so it is suggested you look on [Decoupling Netcoding (Events)](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Decoupling-Netcoding-(Events)) beforehand, because it uses what is shown there, and hence, it will be easier to understand this example if you have understood that one!
