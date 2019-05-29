@@ -115,3 +115,5 @@ public class ShootLogic : MonoBehaviour
 	}
 }
 ```
+
+Lastly, like all events and actions, they should be used with care, so don't forget to unsubscribe when necessary!
