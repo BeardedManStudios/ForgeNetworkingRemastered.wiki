@@ -19,7 +19,7 @@ And single-responsibility pattern applies, which is always a part of clean code.
 Look at it in practice!
 
 ```csharp
-public Action ShootEvent;
+public System.Action ShootEvent;
 
 //RPC for Shooting
 public override void Shoot(RpcArgs args)
@@ -42,6 +42,8 @@ Of course, a reference to it, prior to NetworkStart() is required for this desig
 You may be confused, so let's see it in action!
 
 ```csharp
+using System;
+
 public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 {
 	public Action ShootEvent;
@@ -92,6 +94,8 @@ And of course, as a reminder, we used the `networkStarted` event, to subscribe o
 
 If you want to pass RpcArgs, instead of just notifying the RPC function happened, with a few small tweaks on the above, it should all work smoothly.
 ```csharp
+using System;
+
 public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 {
 	public Action<RpcArgs> ShootEvent;
@@ -107,7 +111,25 @@ public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 
 public class ShootLogic : MonoBehaviour
 {
-        //...
+        // This is by default referenced, via the Inspector.
+	public ExampleNetworkObject networkObject;
+	
+	public void Start()
+	{
+		// This ensures that the subscriptions happen AFTER
+		// the networkObject's NetworkStart()
+		// which means that it will NOT be null.
+		// In this way, we ensure the subscriptions will
+		// never happen on a null object, and actually subscribe.
+		networkObject.networkStarted += StartNetworkSubscriptions();
+	}
+	
+	public void StartNetworkSubscriptions()
+	{
+		// When networkObject fires off the ShootEvent
+		// it will trigger OnShoot automatically
+		networkObject.ShootEvent += OnShoot;
+	}
         
 	public void OnShoot(RpcArgs args)
 	{
