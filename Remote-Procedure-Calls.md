@@ -8,6 +8,7 @@ To get you quickly started, check out the [[Basic RPC Example]]. Once you have g
 
 * [Buffered RPCs](buffered-rpcs)
 * [Sending RPC To Single Player](sending-rpc-to-a-single-player)
+* [Passing Custom Data-Types to RPCs](passing-custom-data-types-to-rpcs)
 * [RpcArgs and RpcInfo Structs](rpcargs-and-rpcinfo-structs)
 * [RPC Validation by Server](rpc-validation-by-server)
 * [Replacing Previous Buffered RPCs](replacing-previous-buffered-rpcs)
