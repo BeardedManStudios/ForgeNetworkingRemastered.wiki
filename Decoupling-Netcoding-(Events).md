@@ -7,7 +7,7 @@ For example, if you want to shoot a gun, you invoke `SendRpc(RPC_Shoot, Receiver
 public override void Shoot(RpcArgs args)
 {
     // Shoot Logic here...
-    // Which means that for every RPC
+    // Which means that for every RPC,
     // networkObject won't really have a single responsibility
     // and end up bloated over time, with an ugly amount of code.
 }
