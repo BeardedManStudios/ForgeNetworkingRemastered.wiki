@@ -31,16 +31,8 @@ public override void Shoot(RpcArgs args)
 }
 ```
 
-# The Event Subscription Problem
-The other components/scripts, cannot subscribe to the networkObject, since they don't know when it is fully setup and ready. They cannot subscribe on Awake/Start, since it is unknown if NetworkStart() will be done by then.
-
-Forge has that covered though!  
-In every networkObject, there is an Action, called [networkStarted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Unity-Integration-Network-Start)  
-Hence, with other components/scripts, we subscribe to it, so as we are notified when the networkObject is no longer null, and we can now properly subscribe to all its events!
-
-Of course, a reference to it, prior to NetworkStart() is required for this design, usually by simply using the Inspector and dragging a network's object to the objects that will subscribe to it.
-
-You may be confused, so let's see it in action!
+So, assuming you have a reference to the networkObject (by the Inspector usually), then all you have to do is subscribe!  
+Let's see a fully fleshed out example!
 
 ```csharp
 using System;
@@ -62,20 +54,10 @@ public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 
 public class ShootLogic : MonoBehaviour
 {
-	// This is by default referenced, via the Inspector.
+	// This is by default referenced, via the Inspector
 	public ExampleNetworkObject networkObject;
 	
 	public void Start()
-	{
-		// This ensures that the subscriptions happen AFTER
-		// the networkObject's NetworkStart()
-		// which means that it will NOT be null.
-		// In this way, we ensure the subscriptions will
-		// never happen on a null object, and actually subscribe.
-		networkObject.networkStarted += StartNetworkSubscriptions();
-	}
-	
-	public void StartNetworkSubscriptions()
 	{
 		// When networkObject fires off the ShootEvent
 		// it will trigger OnShoot automatically
@@ -119,20 +101,11 @@ public class ShootLogic : MonoBehaviour
 	
 	public void Start()
 	{
-		// This ensures that the subscriptions happen AFTER
-		// the networkObject's NetworkStart()
-		// which means that it will NOT be null.
-		// In this way, we ensure the subscriptions will
-		// never happen on a null object, and actually subscribe.
-		networkObject.networkStarted += StartNetworkSubscriptions();
-	}
-	
-	public void StartNetworkSubscriptions()
-	{
 		// When networkObject fires off the ShootEvent
 		// it will trigger OnShoot automatically
 		networkObject.ShootEvent += OnShoot;
 	}
+
         
 	public void OnShoot(RpcArgs args)
 	{
