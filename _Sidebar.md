@@ -32,6 +32,7 @@
 * [[Remote Procedure Calls]]<br>
 * [[Buffered RPCs]]<br>
 * [[Sending RPC to a Single Player]]<br>
+* [[Passing Custom Data-Types to RPCs]]<br>
 * [[RpcArgs and RpcInfo Structs]]<br>
 * [[RPC Validation by Server]]<br>
 * [[Replacing Previous Buffered RPCs]]<br>
