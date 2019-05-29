@@ -33,7 +33,8 @@ public override void Shoot(RpcArgs args)
 # The Event Subscription Problem
 The other components/scripts, cannot subscribe to the networkObject, since they don't know when it is fully setup and ready. They cannot subscribe on Awake/Start, since it is unknown if NetworkStart() will be done by then.
 
-Forge got that covered though! In every networkObject, there is an Action, called [networkStarted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Unity-Integration-Network-Start)  
+Forge has that covered though!  
+In every networkObject, there is an Action, called [networkStarted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Unity-Integration-Network-Start)  
 Hence, with other components/scripts, we subscribe to it, so as we are notified when the networkObject is no longer null, and we can now properly subscribe to all its events!
 
 Of course, a reference to it, prior to NetworkStart() is required for this design, usually by simply using the Inspector and dragging a network's object to the objects that will subscribe to it.
