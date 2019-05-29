@@ -111,9 +111,7 @@ public class TestNetworkObject : TestNetworkObjectBehavior
 }
 ```
 
-# GameObject Serialization
-Unity's GameObjects, cannot be serialized, using BinaryFormatter.
-However, gameobjects can definitely be serialized in many ways. Odin Serializer is the most-used nowadays, and while there are definitely free serializers, you can even roll your own.  
-And after you have managed to make a GameObject serializer, de-serialization is the same as above ;)
+Lastly, perhaps, you found this page, wanting to serialize a GameObject and pass it to an RPC.  
+However, this is very likely an indication of a bad design, and is to be avoided.
 
-Though, keep in mind that you may have a flawed design if you must pass an entire gameobject to the network.
+GameObject Serialization is a huge and complex topic, and it is **heavily** suggested, to never serialize and send a GameObject on the network.
