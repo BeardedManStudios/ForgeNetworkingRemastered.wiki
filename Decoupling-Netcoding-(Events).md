@@ -73,8 +73,6 @@ public class ShootLogic : MonoBehaviour
 ```
 So, whenever we invoke `SendRPC(RPC_SHOOT, Receivers.All);`, it will always and succesfully call `OnShoot()`, and the logic is decoupled clearly. It is also extremely readable for everyone, and in this way, networkObject will never get bloated, since the single-responsibility pattern applies.
 
-And of course, as a reminder, we used the `networkStarted` event, to subscribe on the networkObject, when it is initialized and hence not null (subscribing to a null object, will lead to an error)
-
 If you want to pass RpcArgs, instead of just notifying the RPC function happened, with a few small tweaks on the above, it should all work smoothly.
 ```csharp
 using System;
