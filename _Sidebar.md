@@ -98,7 +98,7 @@
 <summary>Netcoding Design Patterns</summary>
 
 * [[Decoupling Netcoding (Events)]]<br>
-* [[Decoupling Netcoding (Server&#38;Client Responsibility)]]<br>
+* [[Decoupling Netcoding (Server and Client Responsibility)]]<br>
 </details>
 
 <details open>
