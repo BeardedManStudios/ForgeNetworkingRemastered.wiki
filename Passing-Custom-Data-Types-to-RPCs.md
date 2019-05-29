@@ -36,7 +36,7 @@ And when the RPC function fires, the data it gets (in byte[] format), should be 
 **Serialization** means, converting an object to a byte array  
 **De-Serialization** means, converting a byte-array to its custom object data-type (that it used to have before serialization)
 
-Sounds confusing? Seeing it in-code should help!
+Sounds confusing? Seeing it in-code should help!  
 We will use 2 functions from a very useful repo  
 https://github.com/k77torpedo/ForgeAndUnity/blob/master/Examples/NodeManager%20Example/Assets/ForgeAndUnity/Forge/2_Classes/ExtensionMethodsForge.cs  
 From that link/repo, we will be copy-pasting a part of it, onto a new script, in order to make the serialization and de-serialization process, a piece of cake!
@@ -117,4 +117,4 @@ public class TestNetworkObject : TestNetworkObjectBehavior
 Lastly, perhaps, you found this page, wanting to serialize a GameObject and pass it to an RPC.  
 However, this is very likely an indication of a bad design, and is to be avoided.
 
-GameObject Serialization is a huge and complex topic, and it is **heavily** suggested, to never serialize and send a GameObject on the network.
+GameObject Serialization is a huge and complex topic, and it is **heavily** suggested, to never serialize&send a GameObject on the network.
