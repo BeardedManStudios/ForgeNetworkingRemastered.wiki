@@ -24,7 +24,8 @@ public System.Action ShootEvent;
 //RPC for Shooting
 public override void Shoot(RpcArgs args)
 {
-    // The subscriber(s) to shootEvent, do the actual logic.
+    // The subscriber(s) to shootEvent, are notified 
+    // to do the actual logic.
     if (ShootEvent != null)
        ShootEvent();
 }
