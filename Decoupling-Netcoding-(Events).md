@@ -48,7 +48,7 @@ public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 {
 	public Action ShootEvent;
 
-	//RPC for Shooting
+	// RPC for Shooting
 	public override void Shoot(RpcArgs args)
 	{
 		// The subscriber to shootEvent, does the actual logic.
@@ -98,12 +98,14 @@ using System;
 
 public class ExampleNetworkObject: ExampleNetworkObjectBehavior
 {
+	// Note that we have 1 parameter instead of none ;)
 	public Action<RpcArgs> ShootEvent;
 
-	//RPC for Shooting
+	// RPC for Shooting
 	public override void Shoot(RpcArgs args)
 	{
 		// The subscriber to shootEvent, does the actual logic.
+		// Note that we pass `args` inside the event parameter.
 		if (ShootEvent != null)
 		   ShootEvent(args);
 	}
