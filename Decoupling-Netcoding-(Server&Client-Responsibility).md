@@ -81,5 +81,5 @@ public class CustomExampleNetworkBehavior : ExampleNetworkBehavior
     }
 }
 ```
-Of course, the code ends up a lot bigger, but you can use the above as a template for every new networkObject!
-So, the code will always be clean and easily readable, allowing you to skip parts you don't care about!
+Of course, the code ends up a lot bigger, but you can use the above as a template for every new networkObject!  
+So, the code will always be clean and easily readable, allowing you to skip parts you don't care about. In simpler words, it is bigger in code, but smaller and easier to read than "normal" ;)
