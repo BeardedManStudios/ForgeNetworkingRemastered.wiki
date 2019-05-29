@@ -95,6 +95,13 @@
 </details>
 
 <details open>
+<summary>Netcoding Design Patterns</summary>
+
+* [[Decoupling Netcoding (Events)]]<br>
+* [[Decoupling Netcoding (Server&Client Responsibility)]]<br>
+</details>
+
+<details open>
 <summary>Troubleshooting</summary>
 
 * [[Troubleshooting]]<br>
