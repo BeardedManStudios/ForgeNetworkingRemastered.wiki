@@ -16,7 +16,7 @@ public class CustomExampleNetworkBehavior : ExampleNetworkBehavior
     public Action<RpcArgs> OnExampleRPC;
     
     
-    // This is called when the networkObject
+    // This is automatically called when the networkObject
     // is initialized in the network and ready to work!
     protected override void NetworkStart () 
     {
