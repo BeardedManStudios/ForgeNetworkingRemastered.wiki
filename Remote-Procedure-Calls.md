@@ -3,8 +3,9 @@ So lets imagine that you (**ClientA**) had a method named **"Explode"** and I (*
 Your main question might be:
 > "Well how can I call that function so that we both can see the fireworks explode at the same time?"
 
-The answer of course is by doing a Remote Procedure call. An RPC can be called on a specific client, all clients, buffered clients, etc. 
-RPCs use a reliable protocol - They always come in the right order and reception of RPCs is confirmed.
+The answer of course is by doing a Remote Procedure call.  
+An RPC can be called on a specific client, all clients, buffered clients, etc.  
+RPCs use a reliable protocol - They always come in the right order and reception of RPCs is confirmed.  
 To get you quickly started, check out the [[Basic RPC Example]]. Once you have gone through that example and consumed all of its educational value, feel free to browse the links below for more information.
 
 
