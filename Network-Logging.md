@@ -20,7 +20,7 @@ The final location of this log file will be dependent on whether it is in the ed
 
 Editor location: Root Unity Directory/Assets/Logs/bmslog.txt
 
-Windows Build Location: ExecutableDirectoryExecutableName\_DataLogsbmslog.txt
+Windows Build Location: ExecutableDirectory/ExecutableName_Data/Logs/bmslog.txt
 
 **Using the Logger yourself for development purposes**
 
