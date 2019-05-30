@@ -18,7 +18,7 @@ Note: This will allow you to see the logs in the build itself on any device.
 
 The final location of this log file will be dependent on whether it is in the editor or a build.
 
-Editor location: Root Unity DirectoryAsset Logsbmslog.txt
+Editor location: Root Unity Directory/Assets/Logs/bmslog.txt
 
 Windows Build Location: ExecutableDirectoryExecutableName\_DataLogsbmslog.txt
 
