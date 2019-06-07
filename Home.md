@@ -12,8 +12,11 @@ Forge Networking Remastered (FNR) is a re-imagining of networking for Forge. We 
 See the [[getting started]] docs for installation instructions and tutorials.
 
 ## Support & Questions
-For everything related to Forge, please join the [official Discord](https://discord.gg/yzZwEYm)
-Everyone is super helpful and the whole community is based on here. 
+For anything related to Forge, there is a [community Discord!](https://discord.gg/yzZwEYm)  
+[![Join us on discord!](https://www.freepnglogos.com/uploads/discord-logo-png/discord-logo-vector-download-0.png)](https://discord.gg/yzZwEYm)  
+Everyone is **super** helpful and the entire community is in there, helping each other!  
+Even if you think your question is "silly" or super basic, a solution to it should arrive swiftly!!  
+Of course, it is more than just a place to ask questions ;)
 
 ## Contributing
 First please familiarize yourself with the [contribution guidelines](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/master/CONTRIBUTING.md)
