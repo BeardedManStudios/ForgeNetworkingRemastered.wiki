@@ -51,4 +51,4 @@ The following is a collection of examples/tutorials to get you up and running wi
 * Game Lobby Example
 
 ## Want to watch some Jumpstart videos?
-[[https://www.youtube.com/watch?v=-KyIVsAnDR8&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5]]
+[![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
