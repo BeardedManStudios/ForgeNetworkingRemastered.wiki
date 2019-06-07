@@ -2,8 +2,8 @@
 
 Welcome to Forge Networking Remastered, we would like to personally thank you for electing to become a part of our journey into Networking systems and Software as a whole.
 
-### Here for the [Video Tutorials](https://www.youtube.com/playlist?list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5)?
-
+### Here for the [Video Tutorials](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)?
+[![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
 ## Welcome
 
 ### Forge Networking Remastered (FNR) is a re-imagining of networking for Forge.  
@@ -15,7 +15,7 @@ In short:
 * We wanted to completely remove any kind of reflection "magic" that was in the system. In place of reflection, we opted for generated class files and code, this makes debugging and tracking execution much easier to maintain and test.
 
 ## Where to start
-See the [[getting started]] docs for installation instructions and tutorials.
+See the [[Getting Started]] docs for installation instructions and tutorials.
 
 ## Support & Questions
 For anything related to Forge, there is a [community Discord!](https://discord.gg/yzZwEYm)  
@@ -25,7 +25,7 @@ Even if you think your question is "silly" or super basic, a solution to it shou
 Of course, it is more than just a place to ask questions ;)
 
 ## Contributing
-First please familiarize yourself with the [contribution guidelines](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/master/CONTRIBUTING.md)
+First please familiarize yourself with the [Contribution Guidelines](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/master/CONTRIBUTING.md)
 
 When you are done with that. Fork this repository to your own github account by clicking the `Fork` icon in the top right corner.
 
