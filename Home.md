@@ -9,7 +9,6 @@ We took everything we learned, all the feedback we could get, and we started **f
 
 In short:
 * We kept some of the helper classes such as **ObjectMapper** and **BMSByte**, as those were optimized classes just for generic network data transfer. 
-* We started FNR with the thought of **Web Sockets** and WebGL in mind. Though (at the time of this writing), WebGL support is not officially complete, and we are working very hard to solidify this platform (mainly in relation to Unity integration and limitations). 
 * We wanted to completely remove any kind of reflection "magic" that was in the system. In place of reflection, we opted for generated class files and code, this makes debugging and tracking execution much easier to maintain and test.
 
 ## Where to start
