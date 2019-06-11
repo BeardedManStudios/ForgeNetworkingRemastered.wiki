@@ -145,7 +145,7 @@ public void Refresh()
     };
 
     // An event that is raised when the server responds with hosts
-    client.textMessageReceived += (player, frame) =>
+    client.textMessageReceived += (player, frame, sender) =>
     {
         try
         {
