@@ -36,7 +36,7 @@ And when the RPC function fires, the data it gets (in byte[] format), should be 
 **Serialization** means, converting an object to a byte array  
 **De-Serialization** means, converting a byte-array to its custom object data-type (that it used to have before serialization)
 
-Of course, for this all to work, and be able to send **Custom Data** (e.g. above enum), you must have set the NCW RPC parameter/argument, as a **byte-array**!
+Of course, for this all to work, and be able to send **Custom Data** (aka any data-type that isn't default in the NCW), you must have set the NCW RPC parameter/argument data-type, as a **byte-array**!
 
 Sounds confusing? Seeing it in-code should help!  
 We will use 2 functions from a very useful repo  
