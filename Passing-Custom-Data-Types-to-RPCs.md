@@ -22,7 +22,7 @@ public class TestNetworkObject : TestNetworkObjectBehavior
 }
 ```
 So, in the above class what we do, is have an enum data-type, and just send it as an argument over the RPC.  
-**However**... The Unity Log will just throw an **error!**
+**However**... The Unity Log will just throw an **error** in the above code!
 
 So, you are wondering "well geez, how do I send custom data with RPC then?"
 
@@ -35,6 +35,8 @@ And when the RPC function fires, the data it gets (in byte[] format), should be 
 
 **Serialization** means, converting an object to a byte array  
 **De-Serialization** means, converting a byte-array to its custom object data-type (that it used to have before serialization)
+
+Of course, for this all to work, and be able to send **Custom Data** (e.g. above enum), you must have set the NCW RPC parameter/argument, as a **byte-array**!
 
 Sounds confusing? Seeing it in-code should help!  
 We will use 2 functions from a very useful repo  
