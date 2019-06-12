@@ -36,8 +36,6 @@ And when the RPC function fires, the data it gets (in byte[] format), should be 
 **Serialization** means, converting an object to a byte array  
 **De-Serialization** means, converting a byte-array to its custom object data-type (that it used to have before serialization)
 
-Of course, for this all to work, and be able to send **Custom Data** (aka any data-type that isn't default in the NCW), you must have set the NCW RPC parameter/argument data-type, as a **byte-array**!
-
 Sounds confusing? Seeing it in-code should help!  
 We will use 2 functions from a very useful repo  
 https://github.com/k77torpedo/ForgeAndUnity/blob/master/Examples/NodeManager%20Example/Assets/ForgeAndUnity/Forge/2_Classes/ExtensionMethodsForge.cs  
@@ -115,6 +113,9 @@ public class TestNetworkObject : TestNetworkObjectBehavior
     
 }
 ```
+
+Of course, for this all to work, and be able to send **Custom Data-Types** (any data-type that isn't default in the NCW), you must have set the NCW RPC parameter/argument data-type, as a **byte-array**!
+
 
 Lastly, perhaps, you found this page, wanting to serialize a GameObject and pass it to an RPC.  
 However, this is very likely an indication of a bad design, and is to be avoided.
