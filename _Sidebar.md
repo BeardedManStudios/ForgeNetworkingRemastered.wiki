@@ -60,6 +60,7 @@
 * [[Ban Client Code]]<br>
 * [[Send Binary Frame]]<br>
 * [[Send File]]<br>
+* [[Basic Authentication]]<br>
 </details>
 
 <details open>
