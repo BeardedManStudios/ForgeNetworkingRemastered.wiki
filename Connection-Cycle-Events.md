@@ -22,6 +22,9 @@ Called when a player has successfully connected with the server. This player **C
 ### playerGuidAssigned
 This event is called once the server has gotten the unique guid for a player. This triggers just before the accepted message and is useful to prepare any network player lookups.
 
+### playerAuthenticated
+This event is fired when the player has connected and successfully authenticates.
+
 ### playerAccepted
 Fired when the player has been officially accepted by the server and now is the time you are able to start sending your messages to this player.
 
