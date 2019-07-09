@@ -14,6 +14,8 @@ Once you have started the server the command prompts for a Host IP, if you are r
 ### Other Platforms
 On any platform other than Windows, as you may know, you can not run an **.exe** file. However with the power of Mono you will be abel to do such things without any extra coding needed. Please follow the instructions required to install mono onto your respective platform. After this you can open up a terminal window in the location where the **.exe** file was extracted and you can run the program by doing `mono MasterServer.exe`.
 
+Once you have started the server the command prompts for a Host IP, if you are running this on a dedicated server like aws EC2 enter 0.0.0.0.)
+
 ### Firewall
 So in order for your MasterServer to be effective, you will need to allow the process through your machine firewall (see instructions on how to allow a process on your operating system through the firewall). Once you have allowed the process on your machine through your machine's firewall, it is time for you to allow the port to your machine on the network. Yes, there are technically 2 firewalls that you have to setup to allow an application to be visible to the outside world. Every router is different and so there are many different ways to allow port forwarding to your machine. Please view an online guide on how to set this up for your router make/model. The default port number for the master server is **15940**.
 
