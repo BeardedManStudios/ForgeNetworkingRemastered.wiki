@@ -14,19 +14,6 @@
 </details>
 <br>
 <details>
-<summary>Git Source Code (Built)</summary>
-1) Clone the source<br>
-2) Open the `BeardedManStudios/BeardedManStudios.sln`<br>
-3) Build it (See note below if you get errors)<br>
-4) Open `Forge Networking Remastered Unity` in Unity<br>
-5) Right click on `Bearded Man Studios Inc` and export a unity package<br>
-6) Follow the steps above listed under `Unity Package:` starting with step #2<br>
-<br>
-
-**NOTE:** Sometimes when you try to build from GitHub you will get an error about missing references. To fix this you need to open the Unity project for Forge Networking. Then open any script inside your IDE by double click it. This will force Unity to update the `.csproj` file for the Unity project. After this you can close that instance of the IDE and return to the `BeardedManStudios.sln` and continue back at step 3 above.
-</details>
-<br>
-<details>
 <summary>Git Source Code (CS Files)</summary>
 1) Clone the source<br>
 2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your assets<br>
