@@ -11,7 +11,7 @@ Well this makes sense so far, if a server doesn't accept any clients then techni
 
 ```csharp
 // Zero connections allowed to this server
-NetWorker server = new UdpServer(0);
+NetWorker server = new UDPServer(0);
 server.Connect();
 
 // Block all connections to skip the validation phase
