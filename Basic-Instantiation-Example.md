@@ -193,3 +193,4 @@ The most common user errors with this part of the documentation are:
 - Forgot to turn on **Run in Background\***
 - Tried pressing the play button in the scene and not loading the **MultiplayerMenu** scene first
 - Not setting up the **MultiplayerMenu** scene as index 0 and the demo scene as index 1
+- Copied **NetworkManager** prefab into scene instead of altering it in project
