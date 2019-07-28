@@ -17,11 +17,8 @@
 <summary>Git Source Code (CS Files)</summary>
 1) Clone the source<br>
 2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your assets<br>
-3) Remove the `Assets\Bearded Man Studios Inc\Plugins\` folder<br>
-4) Copy the `ForgeNetworkingRemastered\BeardedManStudios\Source` folder into `Assets\Bearded Man Studios Inc\`<br>
-5) Remove the contents of `Assets\Bearded Man Studios Inc\Editor\`, leaving the `Resources\` folder<br>
-6) Copy the .cs files from `ForgeNetworkingRemastered\ForgeNetworkingUnityEditor\` into `Assets\Bearded Man Studios Inc\Editor\`<br>
-7) Copy the `ForgeNetworkingRemastered\ForgeNetworkingCommon\Templating\` folder into `Assets\Bearded Man Studios Inc\`<br>
+3) Remove the contents of `Assets\Bearded Man Studios Inc\Editor\`, leaving the `Resources\` folder<br>
+4) Copy the .cs files from `ForgeNetworkingRemastered\ForgeNetworkingUnityEditor\` into `Assets\Bearded Man Studios Inc\Editor\`<br>
 <br>
 
 **NOTE:** See [[Script to easily use Forge Networking from sources]] if you prefer an automated process over the instructions shown above.
