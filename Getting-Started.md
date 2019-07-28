@@ -1,24 +1,17 @@
 ## Installation
 <details open>
-<summary>Nightly Builds (recommended)</summary>
-1) Download the nightly build unitypackage from the <a href="http://www.titomoskito.com/forgenetworking/">builds</a><br>
-2) Open the package in Unity<br>
-3) Done, you are ready to start working with doc examples<br>
-</details>
-<br>
-<details>
-<summary>Unity Package</summary>
-1) Download the unitypackage<br>
-2) Open the package in Unity<br>
-3) Done, you are ready to start working with doc examples<br>
-</details>
-<br>
-<details>
-<summary>Git Source Code (CS Files)</summary>
+<summary>Copy from source</summary>
 1) Clone the source<br>
 2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your assets<br>
 3) Remove the contents of `Assets\Bearded Man Studios Inc\Editor\`, leaving the `Resources\` folder<br>
 4) Copy the .cs files from `ForgeNetworkingRemastered\ForgeNetworkingUnityEditor\` into `Assets\Bearded Man Studios Inc\Editor\`<br>
+</details>
+<details>
+<summary>Unity Package (older version)</summary>
+1) Download the unitypackage<br>
+2) Open the package in Unity<br>
+3) Done, you are ready to start working with doc examples<br>
+</details>
 <br>
 
 **NOTE:** See [[Script to easily use Forge Networking from sources]] if you prefer an automated process over the instructions shown above.
