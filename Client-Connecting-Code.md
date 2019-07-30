@@ -23,3 +23,5 @@ NetworkManager.Instance.Initialize(client);
 ```
 
 By doing this, the passed in client will be the `NetWorker` that is used for all communication managed by the `NetworkManager`. This includes spawning objects, RPC calls on those objects, scene transitions and so forth.
+
+Please note that you should instantiate the network manager prefab yourself, like the MultiplayerMenu does, else the network manager's singleton instance will be null!
