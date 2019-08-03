@@ -41,7 +41,7 @@ Okay so now you know how to instantiate network objects. What should you do if y
 
 This is where [[Connection Cycle Events]] come in. When a client joins the [serverAccepted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Connection-Cycle-Events#serveraccepted) event will be fired on the client. This is when the client is fully setup on the network and can begin sending and receiving messages.
 
-To react to this event you will need to subscribe to it when you are creating your client.
+To react to this event you will need to subscribe to it when you are creating your client. For simplicity we will be using the UDPClient here, but the same applies to the other clients.
 
 ```csharp
 string hostAddress = "127.0.0.1";
@@ -63,6 +63,8 @@ private void OnServerAccepted(Networker sender)
 ## Instantiating an object by the server when a client joins
 
 Alright that is nice and cool that clients can instantiate their own network objects. What if I want my server to be the one that handle these. To do that you would be using the [playerAccepted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Connection-Cycle-Events#playeraccepted) event on the server.
+
+For simplicity as with the above client instantiation we will be using the UDPServer, but the same would apply to the other server types.
 
 ```csharp
 int maxAllowedClients = 32;
