@@ -54,7 +54,7 @@ client.Connect(hostAddress, port);
 
 ...
 
-private void OnServerAccepted(Networker clientNetworker)
+private void OnServerAccepted(NetWorker clientNetworker)
 {
     NetworkManager.Instance.InstantiateSuperBall();
 }
@@ -76,7 +76,7 @@ server.Connect();
 
 ...
 
-private void OnPlayerAccepted(NetworkingPlayer player, Networker serverNetworker)
+private void OnPlayerAccepted(NetworkingPlayer player, NetWorker serverNetworker)
 {
     var behavior = NetworkManager.Instance.InstantiateSuperBall() as SuperBall;
 
