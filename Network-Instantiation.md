@@ -35,6 +35,53 @@ Debug.Log(ball.gameObject.name);
 Debug.Log(ball.transform.position);
 ```
 
+## Instantiating an object by the client when it joins
+
+Okay so now you know how to instantiate network objects. What should you do if you want each client to instantiate their own character or player? For simplicity let's use the above `SuperBall` network object as the player's character.
+
+This is where [[Connection Cycle Events]] come in. When a client joins the [serverAccepted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Connection-Cycle-Events#serveraccepted) event will be fired on the client. This is when the client is fully setup on the network and can begin sending and receiving messages.
+
+To react to this event you will need to subscribe to it when you are creating your client.
+
+```csharp
+string hostAddress = "127.0.0.1";
+ushort port = 15937;
+UDPClient client = new UDPClient();
+
+client.serverAccepted += OnServerAccepted;
+
+client.Connect(hostAddress, port);
+
+...
+
+private void OnServerAccepted(Networker sender)
+{
+    NetworkManager.Instance.InstantiateSuperBall();
+}
+```
+
+## Instantiating an object by the server when a client joins
+
+Alright that is nice and cool that clients can instantiate their own network objects. What if I want my server to be the one that handle these. To do that you would be using the [playerAccepted](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Connection-Cycle-Events#playeraccepted) event on the server.
+
+```csharp
+int maxAllowedClients = 32;
+UDPServer server = new UDPServer(maxAllowedClients);
+
+server.playerAccepted += OnPlayerAccepted;
+
+server.Connect();
+
+
+private void OnPlayerAccepted(NetworkingPlayer player, Networker server)
+{
+    var behavior = NetworkManager.Instance.InstantiateSuperBall() as SuperBall;
+
+    // Let's also assign ownership to the player that just joined.
+    behavior.networkObject.AssignOwnership(player);
+}
+```
+
 ----------
 
 ## Notes
