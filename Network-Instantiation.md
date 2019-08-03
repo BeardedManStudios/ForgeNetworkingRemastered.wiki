@@ -74,6 +74,7 @@ server.playerAccepted += OnPlayerAccepted;
 
 server.Connect();
 
+...
 
 private void OnPlayerAccepted(NetworkingPlayer player, Networker server)
 {
