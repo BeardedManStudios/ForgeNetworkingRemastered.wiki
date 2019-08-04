@@ -1,21 +1,19 @@
 ## Installation
 <details open>
+<summary>Asset store</summary>
+1) Remove any old installation of Forge if you have installed it before March 2019 and have not yet updated <br>
+2) Install new version from Asset store.
+</details>
+<details open>
 <summary>Copy from source</summary>
 1) Clone the source<br>
-2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your assets<br>
-3) Remove the contents of `Assets\Bearded Man Studios Inc\Editor\`, leaving the `Resources\` folder<br>
-4) Copy the .cs files from `ForgeNetworkingRemastered\ForgeNetworkingUnityEditor\` into `Assets\Bearded Man Studios Inc\Editor\`<br>
+2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your Assets folder<br>
 </details>
 <details>
 <summary>Unity Package (older version)</summary>
 1) Download the unitypackage<br>
 2) Open the package in Unity<br>
 3) Done, you are ready to start working with doc examples<br>
-</details>
-<br>
-
-**NOTE:** See [[Script to easily use Forge Networking from sources]] if you prefer an automated process over the instructions shown above.
-
 </details>
 
 ## Tutorials
