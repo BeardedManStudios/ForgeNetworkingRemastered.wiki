@@ -116,8 +116,6 @@ public class TestNetworkObject : TestNetworkObjectBehavior
 
 Of course, for this all to work, and be able to send **Custom Data-Types** (any data-type that isn't default in the NCW), you must have set the NCW RPC parameter/argument data-type, as a **byte-array**!
 
-**Warning** This byte-array has a size limit so make sure to split this byte-array if it is larger than 4096 bytes (this is not the strong limit but a value that Forge uses internally to buffer ([see here](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/8e77ec38ddb6b1543a24161ed9a4204d6ce5e2f0/Forge%20Networking%20Remastered%20Unity/Assets/Bearded%20Man%20Studios%20Inc/Scripts/Networking/BufferManager.cs)).
-
 Lastly, perhaps, you found this page, wanting to serialize a GameObject and pass it to an RPC.  
 However, this is very likely an indication of a bad design, and is to be avoided.
 
