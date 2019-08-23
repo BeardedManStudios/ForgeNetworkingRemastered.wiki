@@ -12,7 +12,8 @@
 <details open>
 <summary>Copy from source - dev (develop branch)</summary>
 1) Clone the source<br>
-2) Copy the `ForgeNetworkingRemastered\ForgeUnity\Assets\BeardedManStudios\` folder into your Assets folder<br>
+2) Check out the `develop` branch
+3) Copy the `ForgeNetworkingRemastered\ForgeUnity\Assets\BeardedManStudios\` folder into your Assets folder<br>
 </details>
 <details>
 <summary>Unity Package (older version)</summary>
