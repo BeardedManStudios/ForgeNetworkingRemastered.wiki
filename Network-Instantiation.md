@@ -56,7 +56,9 @@ client.Connect(hostAddress, port);
 
 private void OnServerAccepted(NetWorker clientNetworker)
 {
-    NetworkManager.Instance.InstantiateSuperBall();
+    MainThreadManager.Run(() => {
+        NetworkManager.Instance.InstantiateSuperBall();
+    });
 }
 ```
 
@@ -78,10 +80,12 @@ server.Connect();
 
 private void OnPlayerAccepted(NetworkingPlayer player, NetWorker serverNetworker)
 {
-    var behavior = NetworkManager.Instance.InstantiateSuperBall() as SuperBall;
+    MainThreadManager.Run(() => {
+        var behavior = NetworkManager.Instance.InstantiateSuperBall() as SuperBall;
 
-    // Let's also assign ownership to the player that just joined.
-    behavior.networkObject.AssignOwnership(player);
+        // Let's also assign ownership to the player that just joined.
+        behavior.networkObject.AssignOwnership(player);
+    });
 }
 ```
 
