@@ -5,9 +5,14 @@
 2) Install new version from Asset store.
 </details>
 <details open>
-<summary>Copy from source</summary>
+<summary>Copy from source - stable (master branch)</summary>
 1) Clone the source<br>
 2) Copy the `ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\` folder into your Assets folder<br>
+</details>
+<details open>
+<summary>Copy from source - dev (develop branch)</summary>
+1) Clone the source<br>
+2) Copy the `ForgeNetworkingRemastered\ForgeUnity\Assets\BeardedManStudios\` folder into your Assets folder<br>
 </details>
 <details>
 <summary>Unity Package (older version)</summary>
