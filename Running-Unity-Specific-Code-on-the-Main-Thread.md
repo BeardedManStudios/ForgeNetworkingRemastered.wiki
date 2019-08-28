@@ -62,25 +62,6 @@ public void override PrintRPC(RpcArgs args)
 }
 ```
 
-When you tick/check the `UseMainThreadManager` checkbox (which is true by default), the code automatically becomes:
+When you tick/check the `UseMainThreadManager` checkbox (which is true by default), then Forge will automatically make sure that the RPC will be executed on the Unity main thread without the need for you to wrap your code inside a `MainThreadManager.Run()` call.
 
-```csharp
-// This is an RPC function made via the NetworkContractWizard, inside a network object
-public void override PrintRPC(RpcArgs args)
-{
-    MainThreadManager.Run(() => {
-        Debug.Log("Hello World!");
-        Debug.Log("We are inside an RPC!");
-    });
-    
-}
-```
-
-There is no real reason to **not** use the automatic checkbox, **unless** you simply don't use Unity (See C# headless server), since **MainThreadManager** is essentially Unity's Main Thread.
-
-However, do remember that this automatic MainThreadManager.Run() happens only **inside** an RPC.
-```csharp
-sendRPC(RPC_PRINT_RPC, Receivers.All);
-```
-The above code, will **not** be automatically wrapped inside MainThreadManager.Run()  
-It may be obvious, but since this is documentations, it should be crystal-clear ;)
+There is no real reason to **not** use the automatic checkbox, **unless** you simply don't use Unity (See C# headless server), the **MainThreadManager** is a Monobehaviour that ensures that code run by it will always execute on the main thread. 
