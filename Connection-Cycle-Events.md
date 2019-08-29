@@ -13,6 +13,8 @@ Called when the local machine rejected the binding of the port requested.
 ### disconnected
 Called when the local machine has completely disconnected from any communications in the Forge life cycle
 
+***
+
 ## Server Events
 The following events are called on the **server only** based on the behavior of clients connecting or disconnecting.
 
@@ -36,6 +38,8 @@ Called when a player has timed out on the server. This happens after they have b
 
 ### playerDisconnected
 Called at any time that a player has disconnected on its own or by the server.
+
+***
 
 ## Client Events
 The following events are called on the client only and deal with the various connection events that relate to this client and the server.
