@@ -5,7 +5,7 @@ Rewinding is a method in which you can go back in "time" and look at what the va
 3. Open the file and paste the code following these steps
 4. Create a new scene
 5. Place a cube in the scene
-6. Attach the `RewindTeste.cs` script to the cube
+6. Attach the `RewindTest.cs` script to the cube
 7. Attach a `Rigidbody` component to the cube
 8. Save the scene as **RewindTest**
 9. Open the Multiplayer Menu sample scene
