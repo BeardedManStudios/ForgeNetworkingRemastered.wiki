@@ -4,7 +4,7 @@ The Forge Networking logger will only log network exceptions so it will not have
 
 **How To Enable Logging**
 
-1. Navigate to Bearded Man Studios IncScripts->Logging->ResourcesBMSLogger
+1. Navigate to `Bearded Man Studios Inc/Scripts/Logging/Resources/BMSLogger`
 2. Having the BMSLogger selected, you can then check 'Log To File'
 
 This will then allow you to log all exceptions and common networking debug logs into the logging folder (including logs that you write).
@@ -13,14 +13,14 @@ This will then allow you to log all exceptions and common networking debug logs 
 
 Note: This will allow you to see the logs in the build itself on any device.
 
-1. Navigate to Bearded Man Studios IncScripts->Logging->ResourcesBMSLogger
+1. Navigate to `Bearded Man Studios Inc/Scripts/Logging/Resources/BMSLogger`
 2. Having the BMSLogger selected, you can then check 'Logger Visible'
 
 The final location of this log file will be dependent on whether it is in the editor or a build.
 
-Editor location: Root Unity Directory/Assets/Logs/bmslog.txt
+Editor location: `Root Unity Directory/Assets/Logs/bmslog.txt`
 
-Windows Build Location: ExecutableDirectory/ExecutableName_Data/Logs/bmslog.txt
+Windows Build Location: `ExecutableDirectory/ExecutableName_Data/Logs/bmslog.txt`
 
 **Using the Logger yourself for development purposes**
 
