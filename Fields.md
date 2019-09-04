@@ -28,7 +28,9 @@ When you generate a class it will be generated with a **networkObject** variable
 On some fields (such as VECTOR3) you will notice that it has a greyed out button labeled interpolate. If you were to click this, it will turn on interpolation for this field. You can set the interpolation time by assigning the text input field to the right of the button once it is active, default is 0.15. If you are not familiar with interpolation, basically when we send messages across the network we are dealing with millisecond gaps of information, this will cause objects to seem as though they were teleporting or lagging. By using interpolation, you can smooth out these movements to look more natural.
 
 ### Setting the value of a field
-You need to be aware that only the **owner** can set a field's value. If you try and set the value on a non-owner then the value will be set only locally and will not be propagated to other clients ower the network.
+You need to be aware that only the **owner** can set a field's value. If you try and set the value on a non-owner then the value will be set only locally and will not be propagated to other clients over the network.
+
+This behaviour can be overridden to allow the server to also set the field by setting the `AuthorityUpdateMode` to true for the network object on the server. **BEWARE, this can cause race conditions in data transfer, so only use as a last resort!**
 
 ### Synchronization settings
 You can change the interval at which fields are synchronized over the network using
