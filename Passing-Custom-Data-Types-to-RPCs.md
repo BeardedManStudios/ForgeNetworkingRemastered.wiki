@@ -40,6 +40,9 @@ Sounds confusing? Seeing it in-code should help!
 We will use 2 functions from a very useful repo  
 https://github.com/k77torpedo/ForgeAndUnity/blob/master/Examples/NodeManager%20Example/Assets/ForgeAndUnity/Forge/2_Classes/ExtensionMethodsForge.cs  
 From that link/repo, we will be copy-pasting a part of it, onto a new script, in order to make the serialization and de-serialization process, a piece of cake!
+
+**Please note that this tool is merely help to get you started. The binary formatter is not very efficient and you should look into other serializers, which packs the data way more efficient and doesn't take as much CPU usage per serialization**
+
 ```csharp
 using System.IO;
 using System.Runtime.Serialization.Formatters.Binary;
