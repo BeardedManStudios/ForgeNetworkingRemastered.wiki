@@ -1,3 +1,5 @@
+## Obsolete as Forge now ships with full source instead of built dlls.
+
 There are many reasons why you would want to use Forge Networking directly from source, for example:
 - Debug Forge Networking code in case you suspect a bug in it
 - Modify Forge Networking code that adds/removes/changes certain behaviors to what you need
