@@ -10,7 +10,7 @@ Hierarchy should look something like this:
 
 ### Second:
 1. Run `dotnet new sln` in the root directory of new folder from CMD (command prompt)
-2. Run `dotnet sln add ‘folderName’` for all folders in the folder (three in this case)
+2. Run `dotnet sln add ‘folderName’` for all folders in the root directory(three in this case)
 3. Now open Visual Studio using newly created .sln file
 
 ### Third:
