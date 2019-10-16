@@ -5,7 +5,7 @@ In this guide we are going to cover how to setup *Master Server* or *Basic Stand
 2. Create Folder where you are going to store the whole project
 3. Copy `ForgeNetworkingCommon` and `BeardedManStudios` folders to newly created folder.
 4. Copy `MasterServer` or `BasicStandAloneServer` folder depending on what you want to set up
-Hierarchy should look something like this:
+*Hierarchy should look something like this:*
 [[https://imgur.com/5Zk9J11]]
 
 ### Second:
