@@ -30,5 +30,5 @@ And copy following files to the same **source** folder as before: `HostResolver.
 
 *If you are getting errors, put these 2 new files in visual studio’s explorer manually and restart visual studio.*
 
-Note: this guide tested on Standalone and Master server
+Note: this guide tested with Standalone and Master server
 
