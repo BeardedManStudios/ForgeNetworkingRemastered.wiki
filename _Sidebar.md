@@ -116,7 +116,7 @@
 * [[Rewinding]]<br>
 * [[Network Logging]]<br>
 * [[Working with Multiple Sockets]]<br>
-* [[Modify Master & Standalone servers]]<br>
+* [[Modify Master and Standalone servers]]<br>
 * [[NAT Hole Punching]]<br>
 * [[UDP LAN Discovery]]<br>
 * [[Offline Mode]]<br>
