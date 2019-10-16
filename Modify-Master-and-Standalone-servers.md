@@ -1,4 +1,4 @@
-In this guide we are going to cover how to setup *Master Server* for editing and building. If you want to modify standalone server or others, process should be the same. I am going to use Visual Studio Community version as a reference, If you use other IDE, such as VS Code, you might need extra steps since we are going to use multiple projects together, but that won't be cover in this guide.
+In this guide we are going to cover how to setup *Master Server* or *Basic Standalone Server* for editing and building. I am going to use Visual Studio Community version as a reference, If you use other IDE, such as VS Code, you might need extra steps since we are going to use multiple projects together, but that won't be cover in this guide.
 
 ### First:
 1. Clone project from github
