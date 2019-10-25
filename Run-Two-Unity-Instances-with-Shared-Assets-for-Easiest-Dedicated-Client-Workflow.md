@@ -12,7 +12,7 @@ mklink /D %~dp0SERVER\UserSettings %~dp0UserSettings
 
 pause
 ```
-Make this file in your Unity root folder, next to Assets, etc. Then, right-click and run as administrator. You'll see a new folder called SERVER appear, and when you browse into it, you'll see a curious link/folder icon on the above folders. When you click into those, they magically teleport you back into your original project's folders.
+Make this file in your Unity root folder, next to Assets, etc. Name it something like `makeserver.bat`. Then, right-click and run as administrator (needed for symbolic link creation). You'll see a new folder called SERVER appear, and when you browse into it, you'll see a curious link/folder icon on the above folders. When you click into those, they magically teleport you back into your original project's folders.
 
 Now, you can open a second Unity project with this SERVER folder as the root, and automagically share code and assets. Now you're ready to test your dedicated/client setup without ever having to build.
 
