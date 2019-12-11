@@ -50,4 +50,4 @@ Called whenever the server has accepted this client. At this point it is safe to
 Remember that **serverAccepted**, fires on connection with the server, so you need to subscribe to it, **before** the client connects. Otherwise, **serverAccepted** will fire before your listener is subscribed. Hence, do subscribe on it after the client is made and before the connection with a server is established!
 
 ### connectAttemptFailed
-Called if the client cannot connect to the server. The client will make 10 connect attempts, waiting 3 seconds between attempts, then call this event if none of the connection attempts were successful.
+Called if the client cannot connect to the server. The client will make 10 connect attempts, waiting 3 seconds between attempts, then call this event if none of the connection attempts were successful. This event is only present in the `UDPClient` or `TCPClient` subclasses of `NetWorker`.
