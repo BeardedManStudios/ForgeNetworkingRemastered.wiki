@@ -1,5 +1,7 @@
 [[Home]]<br>
 <details open>
+<summary>[[Forge Networking Remastered]]</summary>
+<details open>
 <summary>Getting Started</summary>
 
 * [[Getting Started]]<br>
@@ -125,4 +127,9 @@
 * [[Forge Networking Classic to Remastered Migration Guide]]<br>
 * [[Script to easily use Forge Networking from sources]]<br>
 * [[Run Two Unity Instances with Shared Assets for Easiest Dedicated Client Workflow]]<br>
+</details>
+</details>
+<details closed>
+<summary>[[Forge Networking Alloy]]</summary>
+* [[Alloy Design Patterns]]
 </details>
