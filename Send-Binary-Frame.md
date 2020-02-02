@@ -26,7 +26,7 @@ else
     ((TCPServer)networker).Send(targetNetworkingPlayer, bin);
 ```
 
-To read this message you need to listen to the NetWorker::binaryMessageReceived event on the client. You can filter by the group id you've specified
+To read this message you need to listen to the NetWorker::binaryMessageReceived event on the client. You can filter by the group if you've specified
 ```csharp
 NetworkManager.Instance.Networker.binaryMessageReceived += ReadBinary;
 
