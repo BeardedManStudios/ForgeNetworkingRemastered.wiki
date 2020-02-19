@@ -22,3 +22,7 @@ You can replace the above debug log with whatever code you would like. The endpo
 
 ## RefreshLocalUdpListings
 Notice that this is a refresh method, that means that you will need to call it each time you want to refresh the listings of servers on the network. This method can be called at an interval if you would like or you could have your players click a button to invoke it. Also notice that the `RefreshLocalUdpListings` takes in an argument (time in milliseconds) to wait for server responses. The default is 1000 (1 second). If a server doesn't respond in that amount of time it will not be counted. If you do not want to rely on the event callback alone you can also get the listings of servers from the `NetWorker.LocalEndpoints` list.
+
+## Known Issues on Android
+This doesn't seem to always work on Android. The reasons why are being mildly investigated, and more help could be used:
+https://github.com/BeardedManStudios/ForgeNetworkingRemastered/pull/304
