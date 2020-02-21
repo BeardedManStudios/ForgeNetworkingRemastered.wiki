@@ -1,7 +1,9 @@
 # User Manual (Forge Networking Remastered)
 
 ### Here for the [Video Tutorials](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)?
-[![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
+[![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)<br>
+_**Note:** Some of the code shown is missing fixes that are present on the wiki version of the same example_
+
 ## Welcome
 
 ### Forge Networking Remastered (FNR) is a re-imagining of networking for Forge.  
