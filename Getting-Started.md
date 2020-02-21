@@ -16,12 +16,6 @@
 2) Check out the develop branch<br>
 3) Copy the ForgeNetworkingRemastered\ForgeUnity\Assets\BeardedManStudios\ folder into your Assets folder<br>
 </details>
-<details>
-<summary>Unity Package (older version)</summary>
-1) Download the unitypackage<br>
-2) Open the package in Unity<br>
-3) Done, you are ready to start working with doc examples<br>
-</details>
 
 ## Tutorials
 The following is a collection of examples/tutorials to get you up and running with Forge Networking. Our goal with these examples is to help you learn the basics of the engine quickly through guided step by step processes. We do cover more in-depth explanations of the various components of the engine outside of the examples, however, we do suggest going through these examples first before taking a deeper dive into the complexities and extensions of the engine found in other sections of this documentation.
@@ -30,7 +24,7 @@ The following is a collection of examples/tutorials to get you up and running wi
 * [Basic RPC Example](basic-rpc-example)
 * [Basic Instantiation Example](basic-instantiation-example)
 * [Jump Start Guide](jump-start-guide)
-* Game Lobby Example
 
 ## Want to watch some Jumpstart videos?
+_Some of the code shown is missing fixes that are present on the wiki version of the same example_
 [![ForgeYoutubeImageLink](http://img.youtube.com/vi/feLUmzaogCk/0.jpg)](https://www.youtube.com/watch?v=feLUmzaogCk&list=PLm1w78-UUlMIi5Vfwy6ckJQIQMHMT-QS5&index=3)
