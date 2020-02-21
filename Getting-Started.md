@@ -1,5 +1,6 @@
 ## Installation
 <details open>
+### Choose one of the below options
 <summary>Asset store</summary>
 1) Remove any old installation of Forge if you have installed it before March 2019 and have not yet updated <br>
 2) Install new version from Asset store.
