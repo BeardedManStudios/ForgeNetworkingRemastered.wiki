@@ -1,7 +1,5 @@
 [[Home]]<br>
 <details open>
-<summary>[[Forge Networking Remastered]]</summary>
-<details open>
 <summary>Getting Started</summary>
 
 * [[Getting Started]]<br>
