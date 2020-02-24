@@ -13,7 +13,7 @@ On the server:
         NetworkObject.Flush(server);
 ```
 
-On the client when not switching scenes manually:
+On the client when not switching scenes or switching scenes manually:
 ```cssharp
     client.serverAccepted += OnAccepted;
 
