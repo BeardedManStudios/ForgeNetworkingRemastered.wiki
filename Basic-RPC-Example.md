@@ -93,7 +93,7 @@ public class MoveCube : MoveCubeBehavior
 	public override void MoveUp(RpcArgs args)     
 	{
 		// RPC calls are not made from the main thread for performance, since we
-		// are interacting with Unity enginge objects, we will need to make sure
+		// are interacting with Unity engine objects, we will need to make sure
 		// to run the logic on the main thread
 		MainThreadManager.Run(() =>
 		{
