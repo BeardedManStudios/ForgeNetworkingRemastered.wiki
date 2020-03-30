@@ -4,7 +4,7 @@ There are two different methods to use for changing ownership of an object; one 
 ## Validating ownership change
 We live in a world where we just can't trust our clients to send us messages that they should be in the way that we wish them to. Clients may want to cheat the system and try to exploit the network for fun or just so that they can win.
 
-By default when a client calls `TakeOwnership()` the server will not check if the client can actually get ownership or not. To actually get the server to check and approve the ownership change there is one method to override. Before continuing with this part of the documentation, please review the [[Extending Generated Classes]] documentation to learn more about **partial** classes.
+By default when a client calls `TakeOwnership()` the server will not check if the client can actually get ownership or not and simply allow the change. To actually get the server to check and approve the ownership change there is one method to override. Before continuing with this part of the documentation, please review the [[Extending Generated Classes]] documentation to learn more about **partial** classes.
 
 When we use the Network Contract Wizard (NCW), it will create 2 generated classes; one for our MonoBehaviour and one for our NetworkObject.
 
