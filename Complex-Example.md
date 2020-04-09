@@ -1,4 +1,6 @@
-**PREVIOUS:** [[Spawning Example]] | **NEXT:** TBD
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Spawning Example]] | TBD |
 
 ---
 
@@ -6,4 +8,6 @@
 
 ---
 
-**PREVIOUS:** [[Spawning Example]] | **NEXT:** TBD
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Spawning Example]] | TBD |
