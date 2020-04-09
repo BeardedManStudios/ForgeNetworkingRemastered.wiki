@@ -1,4 +1,6 @@
-**PREVIOUS:** [[Getting Started With Alloy]] | **NEXT:** [[Spawning Example]]
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Getting Started With Alloy]] | [[Spawning Example]] |
 
 ---
 
@@ -6,4 +8,6 @@
 
 ---
 
-**PREVIOUS:** [[Getting Started With Alloy]] | **NEXT:** [[Spawning Example]]
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Getting Started With Alloy]] | [[Spawning Example]] |
