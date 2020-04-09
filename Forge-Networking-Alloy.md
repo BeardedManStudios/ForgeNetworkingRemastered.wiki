@@ -34,6 +34,6 @@ Forge Networking Alloy is the 3.0 version of Forge Networking released in 2020. 
 | :------------------: | :--: | :------------------------- |
 | Alloy 3.0            | 2020 | Message and interpreters   |
 | Remastered 2.0       | 2017 | Ease of use, no reflection |
-| Forge Networking 1.0 | 2015 | Cross platform networking  |
+| Forge Networking 1.0 | 2014 | Cross platform networking  |
 
 With each iteration of Forge Networking we have kept the key principals of the previous version and have added something to the idea. As with all software we highly recommend you using the latest released version of the software for best results.
