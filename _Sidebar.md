@@ -129,6 +129,6 @@
 </details>
 <details closed>
 <summary>[[Forge Networking Alloy]]</summary>
-* [[Getting Started With Alloy]]
+* [[Getting Started With Alloy]]<br>
 * [[Alloy Design Patterns]]
 </details>
