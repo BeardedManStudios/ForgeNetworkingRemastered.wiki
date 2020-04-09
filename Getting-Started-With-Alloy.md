@@ -1,4 +1,4 @@
-**PREVIOUS:** [[Forge Networking Alloy]]
+**PREVIOUS:** [[Forge Networking Alloy]] | **NEXT:** [[Chat Example]]
 
 ---
 
@@ -14,3 +14,7 @@ There are a few examples already built into the Unity project for you to check o
 
 ## TBD
 This page is currently being filled out, please check back soon for more information.
+
+---
+
+**PREVIOUS:** [[Forge Networking Alloy]] | **NEXT:** [[Chat Example]]
