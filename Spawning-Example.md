@@ -1,4 +1,6 @@
-**PREVIOUS:** [[Chat Example]] | **NEXT:** [[Complex Example]]
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Chat Example]] | [[Complex Example]] |
 
 ---
 
@@ -6,4 +8,6 @@
 
 ---
 
-**PREVIOUS:** [[Chat Example]] | **NEXT:** [[Complex Example]]
+| Directory | Previous | Next |
+|---|---|---|
+| [[Directory]] | [[Chat Example]] | [[Complex Example]] |
