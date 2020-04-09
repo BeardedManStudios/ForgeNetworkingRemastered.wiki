@@ -40,4 +40,6 @@ With each iteration of Forge Networking we have kept the key principals of the p
 
 ---
 
-**NEXT:** [[Getting Started With Alloy]]
+| Directory | Next |
+|---|---|
+| [[Directory]] | [[Getting Started With Alloy]] |
