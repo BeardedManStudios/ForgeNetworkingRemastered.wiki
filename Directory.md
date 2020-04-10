@@ -1,5 +1,8 @@
 * [[Forge Networking Alloy]]
 * [[Getting Started With Alloy]]
+* **Core Concepts**
+  * [[Network Messages]]
+  * [[Network Message Interpreters]]
 * **Examples**
   * [[Chat Example]]
   * [[Spawning Example]]
