@@ -38,6 +38,14 @@ Forge Networking Alloy is the 3.0 version of Forge Networking released in 2020. 
 
 With each iteration of Forge Networking we have kept the key principals of the previous version and have added something to the idea. As with all software we highly recommend you using the latest released version of the software for best results.
 
+## Contributing to the Wiki
+You are free to contribute to the wiki to help improve it for all other people who need it. There are a couple of things to keep in mind when editing the wiki.
+
+1. Please use spell check to make sure things are spelled correctly
+2. Please be mindful that idioms or colloquialisms do not translate well to other languages
+3. If you wish to make a wiki page in another language, please also make an English page as well if you can as that is the primary language of both the library and the primary developers
+4. Feel free to create video tutorials to explain a wiki page; however, if you do, please write out a text based tutorial as well so that it can remain up to date and have the ability to be translated to other languages easily
+
 ---
 
 | Directory | Next |
