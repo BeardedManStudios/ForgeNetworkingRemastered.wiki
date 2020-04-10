@@ -3,6 +3,7 @@
 * **Core Concepts**
   * [[Network Messages]]
   * [[Network Message Interpreters]]
+  * [[Message Pools]]
 * **Examples**
   * [[Chat Example]]
   * [[Spawning Example]]
