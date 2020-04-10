@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Complex Example]] |
+| [[Directory]] | [[Network Message Interpreters]] | TBD |
 
 ---
 
@@ -10,4 +10,4 @@
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Complex Example]] |
+| [[Directory]] | [[Network Message Interpreters]] | TBD |
