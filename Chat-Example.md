@@ -26,7 +26,54 @@ Now that you have the project all setup, you can make a build of the game. Once 
 
 At this point you should see the same white box with a text input box at the bottom that says "Send". Type a message into the message box on one of the instances and click the send button. The other instance should instantly see the message (with a name next to the message). If you do the same in the other instance you will have the same result in the previous instance. Great! Now we see the messages being sent across the network, it is time to check out the code and see what all has been made in order for this example to work.
 
-## What makes the sample work
+## The Message
+We'll start by looking at the `ChatMessage.cs` file within the `Assets/Examples/Chat/src/Messages` folder. *If you have not read about [[Network Messages]] then you should read that first.* In this class there are 2 fields **Name** and **Text**. The **Name** is used to tell the recipient what sending player's name is, the **Text** is the actual message that was typed in by the player. As far as network messages go, this is one of the simplest and the reason why we chose for the Chat example to be the first example we show. This is the only message that is used by this example. Next we'll take a look at the interpreter for this message
+
+```csharp
+public string Name { get; set; }
+public string Text { get; set; }
+```
+
+## The interpreter
+Now we'll take a look at the `ChatInterpreter.cs` file within the `Assets/Examples/Chat/src/Messages/Interpreters` folder. *If you have not read about [[Network Message Interpreters]] then you should read that first.* The first thing to notice about this interpreter is that it is processed on both the **client** and the **server**. You can tell this because the `ValidOnClient` and `ValidOnServer` booleans are set to `true`. This will ensure that both the client and server are able to process the `ChatMessage` when it comes in on the network.
+
+```csharp
+public bool ValidOnClient => true;
+public bool ValidOnServer => true;
+```
+
+The following code is just used to print the message to the screen. It is not necessarily related to forge so we won't spend too much time going over this here.
+
+```csharp
+var m = (ChatMessage)message;
+var cl = GameObject.FindObjectOfType<ChatListener>();
+cl.PrintMessage(m.Name, m.Text);
+```
+
+Something you may notice in the interpreter is that we are going to need to check to see if the code that is currently being executed is being done as the server in order to know to send the messages to all other connected clients. If your interpreter is locked to be client only or server only (through the above booleans) then this check would **not** be necessary.
+
+```csharp
+private bool IsServer(INetworkMediator netMediator)
+{
+	return netMediator.SocketFacade is ISocketServerFacade;
+}
+```
+
+The last bit of code is for the server to go through all of the connected players and send a copy of the message that it received from the player to all other connected players. You will notice that it checks `itr.Current.EndPoint != sender` which makes sure that the server doesn't send the message back to the player who sent it (they printed their message locally already as you will see soon).
+
+```csharp
+private void SendMessageToOtherClients(INetworkMediator netMediator, EndPoint sender, IMessage message)
+{
+	var itr = netMediator.PlayerRepository.GetEnumerator();
+	while (itr.MoveNext())
+	{
+		if (itr.Current != null && itr.Current.EndPoint != sender)
+			netMediator.SendReliableMessage(message, itr.Current.EndPoint);
+	}
+}
+```
+
+## The program code
 TBD
 
 ---
