@@ -73,8 +73,23 @@ private void SendMessageToOtherClients(INetworkMediator netMediator, EndPoint se
 }
 ```
 
-## The program code
-TBD
+## How the message is sent
+To find where the message is being sent, open the `SendButton.cs` file located in the `Assets/Examples/Chat/src` folder. If not evident by the name of the script, this script is on the **Send** button located in the `Chat` scene. When the button is clicked it executes the `Send` function in this class which in turn calls `SendNetworkMessage`. Here you see that a message is pulled from the message pool. Please be sure to read about [[Message Pools]] if you have not already. After being pulled, the message fields are being assigned to the name and message being sent, then are sent using the `SendMessageAsServer` or `SendMessageAsClient` function.
+
+```csharp
+private void SendNetworkMessage(string txt)
+{
+	var m = _chatMessagePool.Get();
+	m.Name = _myName;
+	m.Text = txt;
+	if (_isServer)
+		SendMessageAsServer(m);
+	else
+		SendMessageAsClient(m);
+}
+```
+
+In the `SendMessageAsServer` function, you will see that the message is sent to all clients by not providing a specific client in the `_engine.NetworkMediator.SendReliableMessage` function. As for the client, it will send it's message to the server by providing the specific endpoint `_engine.NetworkMediator.SendReliableMessage(m, _mySocket.EndPoint);`. *Note that clients can not send messages directly to each other, they must go through the server*
 
 ---
 
