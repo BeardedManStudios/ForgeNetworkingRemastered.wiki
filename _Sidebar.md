@@ -132,4 +132,5 @@
 
 * [[Getting Started With Alloy]]<br>
 * [[Alloy Design Patterns]]
+* [[Chat Example]]
 </details>
