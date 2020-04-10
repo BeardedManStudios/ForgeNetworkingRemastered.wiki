@@ -9,7 +9,7 @@
 * [[Jump Start Guide]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Network Contract Wizard (NCW)</summary>
 
 * [[Network Contract Wizard (NCW)]]<br>
@@ -17,7 +17,7 @@
 * [[Name Collision Issues]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Network Object</summary>
 
 * [[Object Identification]]<br>
@@ -26,7 +26,7 @@
 * [[Fields]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Remote Procedure Calls (RPCs)</summary>
 
 * [[Remote Procedure Calls]]<br>
@@ -39,7 +39,7 @@
 * [[Clearing Buffered RPCs]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Unity Integration</summary>
 
 * [[GameObject Execution Order]]<br>
@@ -51,7 +51,7 @@
 * [[Unity Integration Network Start]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Basic Network Samples</summary>
 
 * [[Server Hosting Code]]<br>
@@ -63,14 +63,14 @@
 * [[Basic Authentication]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Scene Navigation</summary>
 
 * [[Loading Scenes]]<br>
 * [[Scene Events]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>NetWorker</summary>
 
 * [[NetWorker Statistics]]<br>
@@ -78,7 +78,7 @@
 * [[Thread Safe Player Iteration]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Master Server</summary>
 
 * [[Master Server Quick Start]]<br>
@@ -87,7 +87,7 @@
 * [[Windows Server Firewall Setup]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Web Server</summary>
 
 * [[Web Server Jumpstart]]<br>
@@ -95,21 +95,21 @@
 * [[Web Server Command Plugins]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Netcoding Design Patterns</summary>
 
 * [[Decoupling Netcoding (Events)]]<br>
 * [[Decoupling Netcoding (Server and Client Responsibility)]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Troubleshooting</summary>
 
 * [[Troubleshooting]]<br>
 * [[Throttling Network Internal]]<br>
 </details>
 
-<details open>
+<details closed>
 <summary>Miscellaneous</summary>
 
 * [[Connection Cycle Events]]<br>
