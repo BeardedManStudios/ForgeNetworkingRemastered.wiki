@@ -59,7 +59,7 @@ private bool IsServer(INetworkMediator netMediator)
 }
 ```
 
-The last bit of code is for the server to go through all of the connected players and send a copy of the message that it received from the player to all other connected players. You will notice that it checks `itr.Current.EndPoint != sender` which makes sure that the server doesn't send the message back to the player who sent it (they printed their message locally already as you will see soon). If it isn't the sending player then the server will do `netMediator.SendReliableMessage(message, itr.Current.EndPoint);` to send the message reliably to the client.
+The last bit of code is for the server to go through all of the connected players and send a copy of the message that it received from the player to all other connected players. You will notice that it checks `itr.Current.EndPoint != sender` which makes sure that the server doesn't send the message back to the player who sent it (they printed their message locally already as you will see soon). If it isn't the sending player then the server will do `netMediator.SendReliableMessage(message, itr.Current.EndPoint);` to send the message reliably to the client. *Feel free to wrap something like this into a helper function if you wish, I may add one into the lib at a later time.*
 
 ```csharp
 private void SendMessageToOtherClients(INetworkMediator netMediator, EndPoint sender, IMessage message)
