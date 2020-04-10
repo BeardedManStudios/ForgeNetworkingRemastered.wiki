@@ -5,4 +5,4 @@
   * [[Spawning Example]]
   * [[Complex Example]]
 * **Templates**
-  * [[Wiki Page Template]]
+  * [[Wiki Page Template]] (click edit and copy body, please do not change!)
