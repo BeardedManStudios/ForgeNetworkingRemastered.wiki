@@ -91,6 +91,9 @@ private void SendNetworkMessage(string txt)
 
 In the `SendMessageAsServer` function, you will see that the message is sent to all clients by not providing a specific client in the `_engine.NetworkMediator.SendReliableMessage` function. As for the client, it will send it's message to the server by providing the specific endpoint `_engine.NetworkMediator.SendReliableMessage(m, _mySocket.EndPoint);`. *Note that clients can not send messages directly to each other, they must go through the server*
 
+## Conclusion
+This is all the critical code that is needed for the chat program to work across the network. Feel free to take a look at the `Chat` scene and the other non-network related code to understand how the UI is setup and all of that to get a full feel for the program.
+
 ---
 
 | Directory | Previous | Next |
