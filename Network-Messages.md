@@ -59,8 +59,22 @@ Now on to the **Deserialize** and the **Serialize** functions respectively. It i
 
 Lastly you see the `ForgeSerializer` come into play here for serialization and deserialization. We will go more into details about the `ForgeSerializer` in the [[Serialization Strategy]] documentation page. For now, just know that it is responsible for knowing how to take a specific data type and write it to bytes and also how to take a series of bytes and covert them back into a specific data type.
 
+## Troubleshoot
+What if 2 of my messages have the same message code (6 in our sample)?
+1. In Unity, go to `Window -> Forge -> Networking Editor`
+2. Click on **Message Checker**
+3. This window will tell you if you have any message conflicts
+4. Look at the top of the window, it will tell you the next available message code that is free
+5. Go to one of the conflicting message codes and change the number manually to the number you see in the window
+
 ## Advanced info
-TBD
+You may have come to this section of the documentation to learn about what the `EngineMessageContract` is and how it works. Before continuing I would like to point out there are many different kinds of attributes that describe message contracts. You can view the code that defines all there attributes [here](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Networking/Messaging/ForgeMessageAttribute.cs).
+
+The message contract attribute is responsible for separating out the messages by a given id (6 in our sample above). When the message comes across the network there has to be a way of identifying what type of message it is, this code is responsible for looking up what type to create based on the identifier.
+
+The reason there are many attributes is because we want to make sure that the underlying Forge Networking code has the ability to create some pre-made messages for the system to operate. So that we don't overwrite developers identifiers, we have made it so that you, the developer, will use `EngineMessageContractAttribute` to describe your messages. This basically is the negative number space, while Forge will occupy the positive number space (so you get 1 extra message than the Forge number space).
+
+If this is all confusing, don't worry, you can come back to this at a later time, there is no need for you to worry about understanding this portion right now.
 
 ---
 
