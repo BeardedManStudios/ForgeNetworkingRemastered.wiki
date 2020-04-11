@@ -13,7 +13,7 @@ Forge comes with a generic class built in named [MessagePool](https://github.com
 private MessagePool<ChatMessage> _chatMessagePool = new MessagePool<ChatMessage>();
 ```
 
-To get a message from the pool you just need to call the **Get** function `_chatMessagePool.Get()`. This will take care of creating a new message if the pool is empty, otherwise it will return the first free message that can be used. Below is an example of how to use the message pool and sending off the message (modified from [[Network Messages]] documentation).
+To get a message from the pool you just need to call the **Get** function `_chatMessagePool.Get()`. This will take care of creating a new message if the pool is empty, otherwise it will return the first free message that can be used. Below is an example of how to use the message pool and sending off the message (modified from [[Network Messages#sending-a-message]] documentation).
 
 ```csharp
 ChatMessage m = _chatMessagePool.Get();
