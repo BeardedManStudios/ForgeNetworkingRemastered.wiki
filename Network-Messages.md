@@ -72,6 +72,8 @@ IEngineFacade engine = GameObject.FindObjectOfType<ForgeEngineFacade>();
 engine.NetworkMediator.SendReliableMessage(m, _mySocket.EndPoint);
 ```
 
+*Note: Please also review [[Message Pools]]*
+
 ## Troubleshoot
 What if 2 of my messages have the same message code (6 in our sample)?
 1. In Unity, go to `Window -> Forge -> Networking Editor`
