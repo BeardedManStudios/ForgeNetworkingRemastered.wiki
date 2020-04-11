@@ -20,7 +20,7 @@ ChatMessage m = _chatMessagePool.Get();
 m.Name = "Forge";
 m.Text = "Hello World!";
 IEngineFacade engine = GameObject.FindObjectOfType<ForgeEngineFacade>();
-ISocket mySocket => engine.NetworkMediator.SocketFacade.ManagedSocket;
+ISocket mySocket = engine.NetworkMediator.SocketFacade.ManagedSocket;
 engine.NetworkMediator.SendReliableMessage(m, mySocket.EndPoint);
 ```
 
