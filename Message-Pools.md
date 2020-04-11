@@ -7,7 +7,7 @@
 It is very likely that you will be creating messages that are not intended to be sent only once, but instead be sent many times over the runtime of your program, for this, message pooling comes in handy.
 
 ## Creating a message pool
-Forge comes with a generic class built in named `MessagePool` which will take care of all the backend pooling of messages so that you don't need to. A pool allows you to re-use the memory allocated to a message that you previously used of the same type. Below is an example of how a message pool for the message `ChatMessage` is created.
+Forge comes with a generic class built in named [MessagePool](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Networking/Messaging/MessagePool.cs) which will take care of all the backend pooling of messages so that you don't need to. A pool allows you to re-use the memory allocated to a message that you previously used of the same type. Below is an example of how a message pool for the message `ChatMessage` is created.
 
 ```csharp
 private MessagePool<ChatMessage> _chatMessagePool = new MessagePool<ChatMessage>();
