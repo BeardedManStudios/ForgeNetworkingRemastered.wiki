@@ -69,7 +69,8 @@ ChatMessage m = new ChatMessage
 	Text = "Hello World!"
 };
 IEngineFacade engine = GameObject.FindObjectOfType<ForgeEngineFacade>();
-engine.NetworkMediator.SendReliableMessage(m, _mySocket.EndPoint);
+ISocket mySocket = engine.NetworkMediator.SocketFacade.ManagedSocket;
+engine.NetworkMediator.SendReliableMessage(m, mySocket.EndPoint);
 ```
 
 *Note: Please also review [[Message Pools]]*
