@@ -26,6 +26,40 @@ After you select the network message script option you will be presented with th
 *Note about singletons: I am by no means a fan of singletons, the only singletons that make any sense are ones that contain no state and are supplied arguments to work with, basically turning them into static functions/classes.*
 
 ## How the message works
+The message is mainly a data object, that is to say it is a class that's primary role is to house some properties that describe the message. *You see that the message is decorated with some information like `EngineMessageContract` but we'll cover that more in detail in the advanced info section of this page.* Below is an example of a message which was created using the name **Chat** and was selected to be interpreted both on the client. *Note that I've filled out some dummy data for this sample. Also note that the value 6 is chosen at random for `EngineMessageContract` in this sample.*
+
+```csharp
+[EngineMessageContract(6, typeof(Chat))]
+public class ChatMessage : ForgeMessage
+{
+	public string Name { get; set; }
+	public string Text { get; set; }
+
+	public override IMessageInterpreter Interpreter => ChatInterpreter.Instance;
+
+	public override void Deserialize(BMSByte buffer)
+	{
+		Name = ForgeSerializer.Instance.Deserialize<string>(buffer);
+		Text = ForgeSerializer.Instance.Deserialize<string>(buffer);
+	}
+
+	public override void Serialize(BMSByte buffer)
+	{
+		ForgeSerializer.Instance.Serialize(Name, buffer);
+		ForgeSerializer.Instance.Serialize(Text, buffer);
+	}
+}
+```
+
+Let's start by going over the properties. We have 2 properties **Name** and **Text** (both happen to be strings in this case, but you can use any data type you wish). These fields are to be filled out when you create the message, but before you send the message across the network. This is the data that you are wishing to send, this could be player position (Vector3), some sort of identifier (int), etc.
+
+Next you will notice the **Interpreter** for the message, this is the class that will be handling this message when it is received on the network. We will go into more details on what the interpreter is and does in the [[Network Message Interpreters]] documentation page.
+
+Now on to the **Deserialize** and the **Serialize** functions respectively. It is important that you take note of the order that you serialize and deserialize your message data. These functions are the place where you can write custom code to compress your data (say you want to send less data over the wire) or you can send the data raw. You could even choose not to send specific fields of the message and instead use that field for other purposes to describe how to compress the message for example. Again, the order **does** matter. Make sure if you `Serialize` first the **Name** field and then the **Text** field, that you `Deserialize` them in that exact same order **Name** then **Text** just as you can see in the sample.
+
+Lastly you see the `ForgeSerializer` come into play here for serialization and deserialization. We will go more into details about the `ForgeSerializer` in the [[Serialization Strategy]] documentation page. For now, just know that it is responsible for knowing how to take a specific data type and write it to bytes and also how to take a series of bytes and covert them back into a specific data type.
+
+## Advanced info
 TBD
 
 ---
