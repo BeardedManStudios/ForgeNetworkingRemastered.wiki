@@ -63,9 +63,11 @@ Lastly you see the `ForgeSerializer` come into play here for serialization and d
 There is a fancy thing called a `NetworkMediator` that takes on the responsibility of sending your messages. The easiest way to get this mediator from anywhere is to get the reference to the `ForgeEngineFacade`. The engine facade is a way of interfacing with the larger Forge code from within your engine code (thus "Engine" in it's name). You typically can find a reference to this object by doing `GameObject.FindObjectOfType<ForgeEngineFacade>();` from within your code. With a reference to this object you can send your message.
 
 ```csharp
-ChatMessage m = _chatMessagePool.Get();
-m.Name = "Forge";
-m.Text = "Hello World!";
+ChatMessage m = new ChatMessage
+{
+	Name = "Forge",
+	Text = "Hello World!"
+};
 IEngineFacade engine = GameObject.FindObjectOfType<ForgeEngineFacade>();
 engine.NetworkMediator.SendReliableMessage(m, _mySocket.EndPoint);
 ```
