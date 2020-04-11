@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Network Message Interpreters]] | TBD |
+| [[Directory]] | [[Network Message Interpreters]] | [[Serialization Strategy]] |
 
 ---
 
@@ -22,4 +22,4 @@ I would highly recommend using message pools whenever possible to help combat a 
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Network Message Interpreters]] | TBD |
+| [[Directory]] | [[Network Message Interpreters]] | [[Serialization Strategy]] |
