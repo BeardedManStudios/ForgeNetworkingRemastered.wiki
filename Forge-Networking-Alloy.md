@@ -22,7 +22,7 @@ Forge Networking Alloy is the 3.0 version of Forge Networking released in 2020. 
 - No CCU limitations
 - Multiple servers/clients per instance which enables things like
   - Server sharding
-  - VOiP
+  - VoIP
   - Text based chat
   - API server co-communication
   - And any other parallel network requirements
