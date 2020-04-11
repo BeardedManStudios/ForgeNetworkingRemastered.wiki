@@ -4,6 +4,7 @@
   * [[Network Messages]]
   * [[Network Message Interpreters]]
   * [[Message Pools]]
+  * [[Serialization Strategy]]
 * **Examples**
   * [[Chat Example]]
   * [[Spawning Example]]
