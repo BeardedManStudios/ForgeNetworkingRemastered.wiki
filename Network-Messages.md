@@ -17,9 +17,9 @@ After you select the network message script option you will be presented with th
 
 **Message name**: This will be the C# class name for your script. The word `Message` is automatically appended to the end of the message name, so there is no need for you to type that as part of the name.
 
-**Interpret on server**: If this checkbox is enabled, then this message is allowed to be interpreted on the server. This means if a client sends this mess age to the server, it will execute it's behavior. If you do not check this box, then the server will ignore this message if it is received.
+**Interpret on server**: If this checkbox is enabled, then this message is allowed to be interpreted on the server. This means if a client sends this message to the server, it will execute its behavior. If you do not check this box, then the server will ignore this message if it is received.
 
-**Interpret on client**: If this checkbox is enabled, then this message is allowed to be interpreted on the client. This means if a server sends this mess age to the client, it will execute it's behavior. If you do not check this box, then the client will ignore this message if it is received.
+**Interpret on client**: If this checkbox is enabled, then this message is allowed to be interpreted on the client. This means if a server sends this message to the client, it will execute its behavior. If you do not check this box, then the client will ignore this message if it is received.
 
 **Singleton Interpreter**: This is the default and probably isn't something you would want to turn off unless you are an advanced developer in need of creating new instances of this interpreter for the message to be read by. By turning this on, you will still be able to new up the class (for unit tests and any other reasons), so don't worry.
 
@@ -57,7 +57,7 @@ Next you will notice the **Interpreter** for the message, this is the class that
 
 Now on to the **Deserialize** and the **Serialize** functions respectively. It is important that you take note of the order that you serialize and deserialize your message data. These functions are the place where you can write custom code to compress your data (say you want to send less data over the wire) or you can send the data raw. You could even choose not to send specific fields of the message and instead use that field for other purposes to describe how to compress the message for example. Again, the order **does** matter. Make sure if you `Serialize` first the **Name** field and then the **Text** field, that you `Deserialize` them in that exact same order **Name** then **Text** just as you can see in the sample.
 
-Lastly you see the `ForgeSerializer` come into play here for serialization and deserialization. We will go more into details about the `ForgeSerializer` in the [[Serialization Strategy]] documentation page. For now, just know that it is responsible for knowing how to take a specific data type and write it to bytes and also how to take a series of bytes and covert them back into a specific data type.
+Lastly you see the `ForgeSerializer` come into play here for serialization and deserialization. We will go more into details about the `ForgeSerializer` in the [[Serialization Strategy]] documentation page. For now, just know that it is responsible for knowing how to take a specific data type and write it to bytes and also how to take a series of bytes and convert them back into a specific data type.
 
 ## Troubleshoot
 What if 2 of my messages have the same message code (6 in our sample)?
@@ -72,7 +72,7 @@ You may have come to this section of the documentation to learn about what the `
 
 The message contract attribute is responsible for separating out the messages by a given id (6 in our sample above). When the message comes across the network there has to be a way of identifying what type of message it is, this code is responsible for looking up what type to create based on the identifier.
 
-The reason there are many attributes is because we want to make sure that the underlying Forge Networking code has the ability to create some pre-made messages for the system to operate. So that we don't overwrite developers identifiers, we have made it so that you, the developer, will use `EngineMessageContractAttribute` to describe your messages. This basically is the negative number space, while Forge will occupy the positive number space (so you get 1 extra message than the Forge number space).
+The reason there are many attributes is because we want to make sure that the underlying Forge Networking code has the ability to create some pre-made messages for the system to operate. So that we don't overwrite developers' identifiers, we have made it so that you, the developer, will use `EngineMessageContractAttribute` to describe your messages. This basically is the negative number space, while Forge will occupy the positive number space (so you get 1 extra message than the Forge number space).
 
 If this is all confusing, don't worry, you can come back to this at a later time, there is no need for you to worry about understanding this portion right now.
 
