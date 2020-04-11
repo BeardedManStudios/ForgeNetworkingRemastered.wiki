@@ -46,6 +46,7 @@ You are free to contribute to the wiki to help improve it for all other people w
 3. If you wish to make a wiki page in another language, please also make an English page as well if you can as that is the primary language of both the library and the primary developers
 4. Feel free to create video tutorials to explain a wiki page; however, if you do, please write out a text based tutorial as well so that it can remain up to date and have the ability to be translated to other languages easily
 5. Please make sure to use the [[Wiki Page Template]] (click edit and copy body, please do not change!)
+6. We call people who play our games **players** not *users*. Please be mindful to use the word **player** or **players** to describe people who will be playing games in the documentation.
 
 ---
 
