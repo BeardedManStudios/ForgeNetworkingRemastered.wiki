@@ -92,6 +92,9 @@ The reason there are many attributes is because we want to make sure that the un
 
 If this is all confusing, don't worry, you can come back to this at a later time, there is no need for you to worry about understanding this portion right now.
 
+## Message template files
+The template system in Forge Alloy is much less a system and much more a file selection and modifying it's contents. The file templates can be located in the `Assets/ForgeNetworking/Editor/Resources/ForgeNetworking/Templates` folder. As it relates to Messages, you'll see a **MessageTemplate.txt** file and a **MessageTemplateSingleton.txt**. Based on if you select for the interpreter to be a singleton or not will select which of the two templates to use.
+
 ---
 
 | Directory | Previous | Next |
