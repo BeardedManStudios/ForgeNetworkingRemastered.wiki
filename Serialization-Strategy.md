@@ -6,7 +6,29 @@
 
 The serialization strategy is a way of being able to describe how to serialize any type to a `byte[]` and back from a `byte[]` back to it's type. There are plenty of standard C# ways to do this kind of thing; however, we often want to use the minimal amount of bandwidth to send the same information which can be re-constructed on the other side of the network. For this, the serialization strategy allows you to swap and add new ways of serializing specific types to a `byte[]`.
 
-## TBD
+## Default serializers
+Forge has a few default types serilizers that you can use right away.
+
+**Forge default serializers**
+* [bool](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/BoolSerializer.cs)
+* [byte[]](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/ByteArraySerializer.cs)
+* [byte](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/ByteSerializer.cs)
+* [double](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/DoubleSerializer.cs)
+* [float](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/FloatSerializer.cs)
+* [ForgeSignature](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/ForgeSignatureSerializer.cs)
+* [int](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/IntSerializer.cs)
+* [long](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/LongSerializer.cs)
+* [sbyte](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/SByteSerializer.cs)
+* [short](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/ShortSerializer.cs)
+* [string](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/StringSerializer.cs)
+* [uint](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/UIntSerializer.cs)
+* [ulong](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/ULongSerializer.cs)
+* [ushort](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/UShortSerializer.cs)
+* [Vector3d](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/Vector3DSerializer.cs)
+
+**Unity default serializers**
+* [Quaternion](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Serialization/QuaternionSerializer.cs)
+* [Vector3](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Serialization/Vector3Serializer.cs)
 
 ---
 
