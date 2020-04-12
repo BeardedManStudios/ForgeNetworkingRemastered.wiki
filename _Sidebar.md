@@ -132,8 +132,4 @@
 
 * [[Directory]]<br>
 * [[Getting Started With Alloy]]<br>
-* [[Alloy Design Patterns]]<br>
-* [[Network Messages]]<br>
-* [[Message Pools]]<br>
-* [[Chat Example]]<br>
 </details>
