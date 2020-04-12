@@ -6,7 +6,7 @@
   * [[Message Pools]]
   * [[Serialization Strategy]]
   * [[Engine Facade]]
-* **Examples**
+* **[[Examples]]**
   * [[Chat Example]]
   * [[Spawning Example]]
   * [[Complex Example]]
