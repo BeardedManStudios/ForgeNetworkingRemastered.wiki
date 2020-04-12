@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Forge Networking Alloy]] | [[Chat Example]] |
+| [[Directory]] | [[Forge Networking Alloy]] | [[Network Messages]] |
 
 ---
 
@@ -21,4 +21,4 @@ This page is currently being filled out, please check back soon for more informa
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Forge Networking Alloy]] | [[Chat Example]] |
+| [[Directory]] | [[Forge Networking Alloy]] | [[Network Messages]] |
