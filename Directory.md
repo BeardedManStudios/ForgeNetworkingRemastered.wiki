@@ -6,6 +6,7 @@
   * [[Message Pools]]
   * [[Serialization Strategy]]
   * [[Engine Facade]]
+  * [[BMSByte]]
 * **[[Examples]]**
   * [[Chat Example]]
   * [[Spawning Example]]
