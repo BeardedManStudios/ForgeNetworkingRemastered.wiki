@@ -127,7 +127,7 @@
 * [[Run Two Unity Instances with Shared Assets for Easiest Dedicated Client Workflow]]<br>
 </details>
 </details>
-<details closed>
+<details open>
 <summary>[[Forge Networking Alloy]]</summary>
 
 * [[Directory]]<br>
