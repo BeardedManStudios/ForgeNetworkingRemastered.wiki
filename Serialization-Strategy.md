@@ -59,8 +59,13 @@ public class Vector3Serializer : ITypeSerializer
 }
 ```
 
+## How to register your serializer
+You can check out the [ForgeRegistrations](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Engine/ForgeRegistrations.cs) class to see how the `Vector3Serializer` and the `QuaternionSerializer` are registered. You can either choose to modify this class to add your registrations or make a call to `ForgeSerializer.Instance.AddSerializer` to add your serializer when you want to add it.
+
+After adding your serializer to the `ForgeSerializer` you can call `ForgeSerializer.Instance.Serialize` and pass in an object that matches the serialized type to be serialized. You can also call `ForgeSerializer.Instance.Deserialize` to deserialize bytes into the type you have registered. *You must register your type before you can call these methods using your type*.
+
 ## A note about compression
-TBD
+There are 2 places where you can apply compression to your types, the first one being here in the serializer, this will make it so that the compression you apply is global to your program whenever you use the `ForgeSerializer` to serialize a type. The second place is directly inside of a message when you do serialize & deserialize which will be for that specific message.
 
 ---
 
