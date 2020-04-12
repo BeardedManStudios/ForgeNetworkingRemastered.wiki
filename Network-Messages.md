@@ -51,7 +51,7 @@ public class ChatMessage : ForgeMessage
 }
 ```
 
-Let's start by going over the properties. We have 2 properties **Name** and **Text** (both happen to be strings in this case, but you can use any data type you wish). These fields are to be filled out when you create the message, but before you send the message across the network. This is the data that you are wishing to send, this could be player position (Vector3), some sort of identifier (int), etc.
+Let's start by going over the properties. We have 2 properties **Name** and **Text** (both happen to be strings in this case, but you can use any data type you wish). These fields do not need to be filled out when you create the message, but need to be filled out before you send the message across the network. This is the data that you are wishing to send, this could be player position (Vector3), some sort of identifier (int), etc.
 
 Next you will notice the **Interpreter** for the message, this is the class that will be handling this message when it is received on the network. We will go into more details on what the interpreter is and does in the [[Network Message Interpreters]] documentation page.
 
