@@ -18,7 +18,7 @@ The complex example shows many key concepts and will require more exploration of
 * Simple interpolated character controller
 * In scene network objects, even when changing between scenes
 * Persistent network objects between scenes (player characters)
-* Spwning of non-networked objects over the network
+* Spawning of non-networked objects over the network
 
 ---
 
