@@ -31,6 +31,35 @@ Forge has a few default types serilizers that you can use right away. Below is a
 * [Vector3](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Serialization/Vector3Serializer.cs)
 
 ## Creating a type serializer
+There are a couple things to know about creating type serializers.
+1. Your class must implement `ITypeSerializer`
+2. Pack your binary data into a [[BMSByte]]
+3. Implement the `Serialize` function
+4. Implement the `Deserialize` function
+
+Below is an example of a custom serializer for a `Vector3`. Since a `Vector3` just has 3 variables that describe it `float x`, `float y`, and `float z` we will serialize and deserialize it by those. It is important to note that we serialize **into** a [[BMSByte]] and you pull your binary representation of the data **from** a [[BMSByte]].
+
+```csharp
+public class Vector3Serializer : ITypeSerializer
+{
+	public object Deserialize(BMSByte buffer)
+	{
+		return new Vector3(buffer.GetBasicType<float>(),
+			buffer.GetBasicType<float>(),
+			buffer.GetBasicType<float>());
+	}
+
+	public void Serialize(object val, BMSByte buffer)
+	{
+		var vec = (Vector3)val;
+		buffer.Append(BitConverter.GetBytes(vec.x));
+		buffer.Append(BitConverter.GetBytes(vec.y));
+		buffer.Append(BitConverter.GetBytes(vec.z));
+	}
+}
+```
+
+## A note about compression
 TBD
 
 ---
