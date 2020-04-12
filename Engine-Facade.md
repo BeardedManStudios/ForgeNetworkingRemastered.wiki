@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Serialization Strategy]] | TBD |
+| [[Directory]] | [[Serialization Strategy]] | [[BMSByte]] |
 
 ---
 
@@ -10,4 +10,4 @@
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Serialization Strategy]] | TBD |
+| [[Directory]] | [[Serialization Strategy]] | [[BMSByte]] |
