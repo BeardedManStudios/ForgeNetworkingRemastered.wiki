@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Serialization Strategy]] | [[Chat Example]] |
+| [[Directory]] | [[Serialization Strategy]] | TBD |
 
 ---
 
@@ -10,4 +10,4 @@
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Serialization Strategy]] | [[Chat Example]] |
+| [[Directory]] | [[Serialization Strategy]] | TBD |
