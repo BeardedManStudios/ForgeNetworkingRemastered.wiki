@@ -1,6 +1,6 @@
-| Directory | Next |
-|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] |
+| Directory | Next | Examples |
+|---|---|---|
+| [[Directory]] | [[Getting Started With Alloy]] | [[Examples]] |
 
 ---
 
@@ -56,6 +56,6 @@ You are free to contribute to the wiki to help improve it for all other people w
 
 ---
 
-| Directory | Next |
-|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] |
+| Directory | Next | Examples |
+|---|---|---|
+| [[Directory]] | [[Getting Started With Alloy]] | [[Examples]] |
