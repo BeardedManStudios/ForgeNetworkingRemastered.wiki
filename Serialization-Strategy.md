@@ -7,7 +7,7 @@
 The serialization strategy is a way of being able to describe how to serialize any type to a `byte[]` and back from a `byte[]` back to it's type. There are plenty of standard C# ways to do this kind of thing; however, we often want to use the minimal amount of bandwidth to send the same information which can be re-constructed on the other side of the network. For this, the serialization strategy allows you to swap and add new ways of serializing specific types to a `byte[]`.
 
 ## Default serializers
-Forge has a few default types serilizers that you can use right away.
+Forge has a few default types serilizers that you can use right away. Below is a list of serializers that are available to you. If you try to serialize a type that is either not in this list, or ones that you've created/downloaded, then you not be able to serialize that type.
 
 **Forge default serializers**
 * [bool](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Serialization/Serializers/BoolSerializer.cs)
@@ -29,6 +29,9 @@ Forge has a few default types serilizers that you can use right away.
 **Unity default serializers**
 * [Quaternion](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Serialization/QuaternionSerializer.cs)
 * [Vector3](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/src/Serialization/Vector3Serializer.cs)
+
+## Creating a type serializer
+TBD
 
 ---
 
