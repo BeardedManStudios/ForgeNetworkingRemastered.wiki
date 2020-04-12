@@ -1,6 +1,6 @@
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Spawning Example]] |
+| [[Directory]] | [[Examples]] | [[Spawning Example]] |
 
 ---
 
@@ -98,4 +98,4 @@ This is all the critical code that is needed for the chat program to work across
 
 | Directory | Previous | Next |
 |---|---|---|
-| [[Directory]] | [[Getting Started With Alloy]] | [[Spawning Example]] |
+| [[Directory]] | [[Examples]] | [[Spawning Example]] |
