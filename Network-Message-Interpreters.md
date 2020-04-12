@@ -22,6 +22,9 @@ The message interpreter will be automatically setup based on the checkboxes you 
 
 TBD
 
+## Message interpreter template files
+The template system in Forge Alloy is much less a system and much more a file selection and modifying it's contents. The file templates can be located in the `Assets/ForgeNetworking/Editor/Resources/ForgeNetworking/Templates` folder. As it relates to Messages, you'll see a **MessageInterpreterTemplate.txt** file and a **MessageInterpreterTemplateSingleton.txt**. Based on if you select for the interpreter to be a singleton or not will select which of the two templates to use.
+
 ---
 
 | Directory | Previous | Next |
