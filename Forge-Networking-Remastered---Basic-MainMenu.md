@@ -1,7 +1,7 @@
 /*
 Special thank you to NFMynster for helping me with this script.
 The purpose of this script is to make it as easy as possible for you
-to be able to have a basic network login. All you have to do is 
+to be able to have a basic network connection. All you have to do is 
 throw this on the Canvas, connect a couple buttons to call the 
 methods and it will just work. ~ LordBailey
 Created on April 30th 2020.
