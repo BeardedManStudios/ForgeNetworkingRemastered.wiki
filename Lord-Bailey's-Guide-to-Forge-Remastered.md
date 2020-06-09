@@ -1,4 +1,4 @@
-_**Greetings fellow developers, **_
+_Greetings fellow developers,_
 
 **Note:**
 {Before we get started I will be expecting that you understand basic C# and how the Unity editor works.
