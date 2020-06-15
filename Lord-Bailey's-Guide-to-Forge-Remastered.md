@@ -5,7 +5,7 @@ You should not look at this as a complete expert level full guide but a helpful 
 things. Another thing you should note is that I am not presenting myself as a master of Forge so if you
 know of a better way by all means do that instead, **this is just my way**.
 
-**WARNING: Sometimes Forge will bug out sometimes when you enter the NCW. It is HIGHLY Advised that you do a full back up of your generated file before ever touching the NCW just in case. Trust me this will save you loads of headache later.**
+**WARNING: It is Advised that you do a back up of your generated file before ever touching the NCW just in case if you make a mistake and need a roll back.**
 
 I will update this guide as I learn so it may feel empty for a time, but will grow as I do. 
 
@@ -23,16 +23,16 @@ Note: Should be called by all peers and not just the owner.
 
 ### **How to spawn an object**
 `        
-if (!NetworkManager.Instance.IsServer)
-        {
-         NetworkManager.Instance.InstantiatePlayerCube();
-        }
+  NetworkManager.Instance.InstantiatePlayerCube();
 `
+
 Note: You need to setup the object in the NCW (That menu where you can set values) before you try to make a script.
 So After you make some thing like SuperAwesomePlayer you'll then create a script with SuperAwesomePlayerBehavior in
 the inheritance with BeardedManStudios.Forge.Networking.Generated; as a using statement.
 Next drag your model into unity, assign the script to it and make it a prefab. Then go into the bearded man studios prefab folder and find the networkManager prefab, You'll find a slot inside of it if you click on it, Drag and drop your prefab into the SuperAwesomePlayer slot. Esstentally it's a Gameobject Array which I'm sure you know all about. 
 Now if you did everything right it should spawn. @!LordBailey if you need help. 
+
+2nd Note: Who ever instantiated the object is considered it's Owner!
 
 ### **How to know when player connected**
 `
