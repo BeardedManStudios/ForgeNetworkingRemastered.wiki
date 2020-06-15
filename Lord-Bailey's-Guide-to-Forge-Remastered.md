@@ -5,8 +5,65 @@ You should not look at this as a complete expert level full guide but a helpful 
 things. Another thing you should note is that I am not presenting myself as a master of Forge so if you
 know of a better way by all means do that instead, **this is just my way**.
 
+WARNING: Sometimes Forge will bug out anytime you enter the NCW!!!!!!!!!!!! It is HIGHLY Advised that you do a full back up of your project before ever touching the NCW just in case. Trust me this will save you loads of headache later.
+
 I will update this guide as I learn so it may feel empty for a time, but will grow as I do. 
 
 So Hello World! Let's make a multiplayer game.
 
 
+**How to destroy a player's object after they disconnect**
+`
+if (networkObject.Owner.Disconnected) { networkObject.Destroy(); }
+`
+Note: Should be called by all peers and not just the owner.
+
+**How to get the player who sent a RPC uint id**
+`args.Info.SendingPlayer`
+
+**How to spawn an object**
+`        if (!NetworkManager.Instance.IsServer)
+        {
+         NetworkManager.Instance.InstantiatePlayerCube();
+        }
+`
+Note: You need to setup the object in the NCW (That menu where you can set values) before you try to make a script.
+So After you make some thing like SuperAwesomePlayer you'll then create a script with SuperAwesomePlayerBehavior in
+the inheritance with BeardedManStudios.Forge.Networking.Generated; as a using statement.
+Next drag your model into unity, assign the script to it and make it a prefab. Then go into the bearded man studios prefab folder and find the networkManager prefab, You'll find a slot inside of it if you click on it, Drag and drop your prefab into the SuperAwesomePlayer slot. Esstentally it's a Gameobject Array which I'm sure you know all about. 
+Now if you did everything right it should spawn. @!LordBailey if you need help. 
+
+**How to know when player connected**
+`protected override void NetworkStart()
+    {
+        base.NetworkStart();
+
+    }
+This should work, just make sure you don't put anything before base.NetworkStart(); I know there is also other ways, But currently I haven't found it. So if you do know a way then please @!LordBailey so I can update this. Sharing is caring :)
+
+**How do I target only my player?**
+`if(networkObject.isOwner)`
+**The Server?**
+`if(networkObject.isServer)`
+
+**How to sync movement**
+First make sure you have two fields inside of your NCW for that object you made that should be
+position Vector3
+rotation Quaternion
+
+then inside of the Update code you'll want to do the following
+
+`if(!networkObject.isOwner)`
+`{`
+ `transform.position = networkObject.position;`
+ `transform.rotation = networkObject.rotation;`
+ `return;`
+`//This says if you're not the owner of the object (The one that spawned it) you'll just update from the network.`
+`}`
+`else`
+`{`
+`networkObject.position = transform.position;`
+`networkObject.rotation = transform.rotation;`
+`//This says if you are the owner (Players that spawned this object) you'll set the network values based.`
+`}`
+`//After this you can add whatever kind of movement code locally, Note you can also send RPCs to do movement but this is the most simple way that I've found.`
