@@ -38,7 +38,7 @@ Now if you did everything right it should spawn. @!LordBailey if you need help.
     {
         base.NetworkStart();
 
-    }
+    }`
 This should work, just make sure you don't put anything before base.NetworkStart(); I know there is also other ways, But currently I haven't found it. So if you do know a way then please @!LordBailey so I can update this. Sharing is caring :)
 
 **How do I target only my player?**
