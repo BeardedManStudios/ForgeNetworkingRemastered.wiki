@@ -5,7 +5,7 @@ You should not look at this as a complete expert level full guide but a helpful 
 things. Another thing you should note is that I am not presenting myself as a master of Forge so if you
 know of a better way by all means do that instead, **this is just my way**.
 
-**WARNING: Sometimes Forge will bug out anytime you enter the NCW!!!!!!!!!!!! It is HIGHLY Advised that you do a full back up of your project before ever touching the NCW just in case. Trust me this will save you loads of headache later.**
+**WARNING: Sometimes Forge will bug out sometimes when you enter the NCW. It is HIGHLY Advised that you do a full back up of your generated file before ever touching the NCW just in case. Trust me this will save you loads of headache later.**
 
 I will update this guide as I learn so it may feel empty for a time, but will grow as I do. 
 
