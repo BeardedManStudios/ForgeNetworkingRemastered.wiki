@@ -22,7 +22,8 @@ Note: Should be called by all peers and not just the owner.
 `args.Info.SendingPlayer`
 
 **How to spawn an object**
-`        if (!NetworkManager.Instance.IsServer)
+`        
+if (!NetworkManager.Instance.IsServer)
         {
          NetworkManager.Instance.InstantiatePlayerCube();
         }
@@ -34,17 +35,24 @@ Next drag your model into unity, assign the script to it and make it a prefab. T
 Now if you did everything right it should spawn. @!LordBailey if you need help. 
 
 **How to know when player connected**
-`protected override void NetworkStart()
+`
+protected override void NetworkStart()
     {
         base.NetworkStart();
 
-    }`
+    }
+`
 This should work, just make sure you don't put anything before base.NetworkStart(); I know there is also other ways, But currently I haven't found it. So if you do know a way then please @!LordBailey so I can update this. Sharing is caring :)
 
 **How do I target only my player?**
-`if(networkObject.isOwner)`
+`
+if(networkObject.isOwner)
+`
+
 **The Server?**
-`if(networkObject.isServer)`
+`
+if(networkObject.isServer)
+`
 
 **How to sync movement**
 First make sure you have two fields inside of your NCW for that object you made that should be
@@ -53,17 +61,17 @@ rotation Quaternion
 
 then inside of the Update code you'll want to do the following
 
-`if(!networkObject.isOwner)`
-`{`
- `transform.position = networkObject.position;`
- `transform.rotation = networkObject.rotation;`
- `return;`
-`//This says if you're not the owner of the object (The one that spawned it) you'll just update from the network.`
-`}`
-`else`
-`{`
-`networkObject.position = transform.position;`
-`networkObject.rotation = transform.rotation;`
-`//This says if you are the owner (Players that spawned this object) you'll set the network values based.`
-`}`
-`//After this you can add whatever kind of movement code locally, Note you can also send RPCs to do movement but this is the most simple way that I've found.`
+`if(!networkObject.isOwner)
+{
+ transform.position = networkObject.position;
+ transform.rotation = networkObject.rotation;
+ return;
+//This says if you're not the owner of the object (The one that spawned it) you'll just update from the network.
+}
+else
+{
+networkObject.position = transform.position;
+networkObject.rotation = transform.rotation;
+//This says if you are the owner (Players that spawned this object) you'll set the network values based.
+}
+//After this you can add whatever kind of movement code locally, Note you can also send RPCs to do movement but this is the most simple way that I've found.`
