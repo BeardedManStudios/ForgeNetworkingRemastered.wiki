@@ -5,7 +5,7 @@ You should not look at this as a complete expert level full guide but a helpful 
 things. Another thing you should note is that I am not presenting myself as a master of Forge so if you
 know of a better way by all means do that instead, **this is just my way**.
 
-**WARNING: It is Advised that you do a back up of your generated file before ever touching the NCW just in case if you make a mistake and need a roll back.**
+**It is advised to have a backup of your generated files in case if you need to roll back**
 
 I will update this guide as I learn so it may feel empty for a time, but will grow as I do. 
 
