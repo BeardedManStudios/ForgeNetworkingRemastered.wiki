@@ -102,3 +102,10 @@ string hello = "Hello World");
 networkObject.SendRPC(RPC_HELLO,Recievers.All,hello);
 
 Run the app and you'll see Hello World being printed a bunch of times.
+
+
+### **I am lost, Where do I go for help?**
+https://discord.gg/h2HYkye and you can @!LordBailey or @NFMynster
+
+
+
