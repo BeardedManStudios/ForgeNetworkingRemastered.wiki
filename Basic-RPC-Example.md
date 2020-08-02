@@ -178,7 +178,7 @@ Now that we have done all of the network programming required for our end goal, 
 4. Attach our **MoveCube** script to this cube
 5. Save the scene as **MoveCube**
 6. Open up the build properties for Unity
-7. Add the **MultiplayerMenu** scene as the first scene
+7. Add the defailt Forge **MultiplayerMenu** scene as the first scene
 8. Add your **MoveCube** scene as the second scene
 
 #### Test
