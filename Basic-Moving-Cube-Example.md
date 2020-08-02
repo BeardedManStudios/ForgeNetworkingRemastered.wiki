@@ -114,7 +114,7 @@ Now that we have done all the network programming required for our end goal, it 
 8. Attach our **BasicCube** script to this cube
 9. Save the scene as **BasicCube**
 10. Open up the build properties for Unity
-11. Add the **MultiplayerMenu** scene as the first scene
+11. Add the default Forge **MultiplayerMenu** scene as the first scene
 12. Add your **BasicCube** scene as the second scene
 
 ## Test
