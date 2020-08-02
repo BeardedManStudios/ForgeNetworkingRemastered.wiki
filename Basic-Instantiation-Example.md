@@ -146,7 +146,7 @@ Now that we have setup our **NetworkManager** we are ready to make our instantia
 5. Write the rest of the logic for instantiating the cube (seen below)
 6. Attach the newly created script to the **Main Camera** object in the scene (this is just to have the script in the scene, no other particular reason)
 7. Save the scene as **GameScene**
-8. Add the **MultiplayerMenu** scene as the first scene
+8. Add the default Forge **MultiplayerMenu** scene as the first scene
 9. Add your **GameScene** scene as the second scene
 
 ### GameLogic
