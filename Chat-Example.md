@@ -6,6 +6,8 @@
 
 ## Running the sample
 
+[![Forge Alloy Chat Example - How to run it](https://yt-embed.herokuapp.com/embed?v=pL5tZuvH_FI)](https://www.youtube.com/watch?v=pL5tZuvH_FI "Forge Alloy Chat Example - How to run it")
+
 Chat is about as basic as we can get for an example of networking as the only thing to worry about is sending a string across the network and when it arrives we display it in some way to the player. To start we need to tell the game that we wish to open the chat example when we host/connect.
 
 1. Open the MultiplayerMenu scene
