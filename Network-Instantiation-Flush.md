@@ -16,6 +16,9 @@ On the server:
 
 On the client when not switching scenes, or switching scenes manually:
 ```cssharp
+    //Networker client = new UDPClient();
+    //client.Connect("127.0.0.1", 8888);
+
     client.serverAccepted += OnAccepted;
 
     ...
