@@ -14,7 +14,7 @@ Here is a synopsis of their differences:
 * Automatic Interpolation Possible
 * **Send Rate** - Tick-Rate (networkObject.UpdateInterval)
 
-**Notes:**
+# Notes:
 * Both RPCs and Fields, under the hood, are grouped together when about to be sent.
 * RPCs are Reliable, yet, they [can become Unreliable](https://discord.com/channels/284018837828141057/350388630423863328/402642521206816770). This comes with the extreme use-case of being tiny bit faster (but you can miss entire structs from the network!)
 * Fields' interpolation, from [0,1], will never reach 1. Because of Unity, it will reach 0.999 or whatever. Take care of this edge-case.
