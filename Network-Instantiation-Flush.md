@@ -29,3 +29,10 @@ On the client when not switching scenes, or switching scenes manually:
 ```
 
 If you are manually loading new scenes then `Flush` needs to be called every time when the new scene loaded on **both the server and the client**. The easiest is to subscribe to Unity's `SceneManager.sceneLoaded` event. Optionally you could use the `NetworkManager.SceneReady` method just like it would be used when "Automatic Scenes" is turned on.
+
+### NetworkObject is null! NetworkStart() still doesn't run!
+* Try turning off "Automatic Scenes" (NetworkManager) and "DontChangeScenesOnConnect" (MultiplayerMenu)
+* Make sure you flush as shown above
+
+If your networkObject is still null, the problem is likely that it exists before MultiplayerMenu (has created a server or client)
+Try creating it locally, after MultiplayerMenu has executed to the point you have a network, or, if you want to be certain it works, simply [Instantiate](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Network-Instantiation) your networkObject when a connection is made.
