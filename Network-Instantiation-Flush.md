@@ -30,6 +30,8 @@ On the client when not switching scenes, or switching scenes manually:
 
 If you are manually loading new scenes then `Flush` needs to be called every time when the new scene loaded on **both the server and the client**. The easiest is to subscribe to Unity's `SceneManager.sceneLoaded` event. Optionally you could use the `NetworkManager.SceneReady` method just like it would be used when "Automatic Scenes" is turned on.
 
+**Note:** If you have a networkObject, with turned off "Automatic Scenes" (NetworkManager) and "DontChangeScenesOnConnect" (MultiplayerMenu), and you load scenes manually, and additively, **flushing won't affect it**. So, if you assume you are going to have only 1 networkObject, on the "main scene", where you add scenes additively atop that scene, you need not bother flushing, or registering on scene events. Flushing is only for networkObjects which are marked to be created. Pending networkObjects, awaiting to be created.
+
 ### NetworkObject is null! NetworkStart() still doesn't run!
 * Try turning off "Automatic Scenes" (NetworkManager) and "DontChangeScenesOnConnect" (MultiplayerMenu)
 * Make sure you flush as shown above
