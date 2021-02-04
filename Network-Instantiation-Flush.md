@@ -34,5 +34,5 @@ If you are manually loading new scenes then `Flush` needs to be called every tim
 * Try turning off "Automatic Scenes" (NetworkManager) and "DontChangeScenesOnConnect" (MultiplayerMenu)
 * Make sure you flush as shown above
 
-If your networkObject is still null, the problem is likely that it exists before MultiplayerMenu (has created a server or client)
+If your networkObject is still null, the problem is likely that it exists before MultiplayerMenu (has created a server or client)  
 Try creating it locally, after MultiplayerMenu has executed to the point you have a network, or, if you want to be certain it works, simply [Instantiate](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Network-Instantiation) your networkObject when a connection is made.
