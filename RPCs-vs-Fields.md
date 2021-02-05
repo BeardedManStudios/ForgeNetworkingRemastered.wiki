@@ -15,7 +15,8 @@ Here is a synopsis of their differences:
 * **Send Rate** - Tick-Rate (networkObject.UpdateInterval)
 
 # Notes:
-* Both RPCs and Fields, under the hood, are grouped together when about to be sent.
+* Fields, under the hood, are grouped together when about to be sent.  
+RPCs are sent immediately with whatever data they have, so it is recommended to group/gather a lot of data together with RPCs. There is a reason grouping happens; to avoid sending a lot of individual data updates!
 * RPCs are Reliable, yet, they [can become Unreliable](https://discord.com/channels/284018837828141057/350388630423863328/402642521206816770). This comes with the extreme use-case of being tiny bit faster (but you can miss entire structs from the network!)
 * Fields' interpolation, from [0,1], will never reach 1. Because of Unity, it will reach 0.999 or whatever. Take care of this edge-case.
 
