@@ -12,9 +12,8 @@ public void DisplayPing(double ping, NetWorker player)
 }```
 
 And somewhere, call Ping()!
-```
-NetworkCommunicationController.globalInstance.networkObject.Networker.Ping();
-```
+
+`networkObject.Networker.Ping();`
 
 TODO: Ping here is the time (in milliseconds) from the caller^ to host, or also the time added atop of that, from host back to the caller?
 
