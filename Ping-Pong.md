@@ -23,3 +23,8 @@ To ping each player, you have to check if the client is bound, not null, etc etc
 Maybe you want to add a ping timer atop of that?  
 Here is an [example](https://gist.github.com//HolyFot/39b46bfae5d3b613164adbb9970cfa90), building atop of the above!
 (ctrl+f ping)
+
+## Confirming Ping Difference
+There is [this software](https://github.com/jagt/clumsy) which can simulate lag, packet drops etc etc (it's pretty neat!)
+If you test your game locally, you should have 0~1 ping.
+But using the above, you should see a big difference, and hence, using the above and ping, you can simulate for all sorts of situations!
