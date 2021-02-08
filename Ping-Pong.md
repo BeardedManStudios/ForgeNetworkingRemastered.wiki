@@ -16,8 +16,6 @@ And somewhere, call Ping()!
 
 `networkObject.Networker.Ping();`
 
-TODO: Ping here is the time (in milliseconds) from the caller^ to host, or also the time added atop of that, from host back to the caller?
-
 ## Advanced Ping
 To ping each player, you have to check if the client is bound, not null, etc etc  
 Maybe you want to add a ping timer atop of that?  
