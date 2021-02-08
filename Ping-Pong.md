@@ -6,7 +6,7 @@ First of all, with a networkObject (make sure it is not null!), access the Netwo
 networkObject.Networker.onPingPong += OnPingPong;
 
 
-public void DisplayPing(double ping, NetWorker player)
+public void OnPingPong(double ping, NetWorker player)
 {
     Debug.Log("Ping: " + (int) ping);
 }
