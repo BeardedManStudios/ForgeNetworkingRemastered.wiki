@@ -27,4 +27,4 @@ Here is an [example](https://gist.github.com//HolyFot/39b46bfae5d3b613164adbb997
 ## Confirming Ping Difference
 There is [this software](https://github.com/jagt/clumsy) which can simulate lag, packet drops etc etc (it's pretty neat!)  
 If you test your game locally, you should have 0~1 ping.  
-But using the above, you should see a big difference, and hence, using the above and ping, you can simulate for all sorts of situations!
+But using the above, you should be able to see a big difference, and hence, using the above and ping, you can simulate for all sorts of situations!
