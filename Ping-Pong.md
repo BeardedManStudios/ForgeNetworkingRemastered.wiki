@@ -9,7 +9,8 @@ networkObject.Networker.onPingPong += OnPingPong;
 public void DisplayPing(double ping, NetWorker player)
 {
     Debug.Log("Ping: " + (int) ping);
-}```
+}
+```
 
 And somewhere, call Ping()!
 
