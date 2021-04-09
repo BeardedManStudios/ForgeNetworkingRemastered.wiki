@@ -28,6 +28,7 @@ public class SteamInitManager : MonoBehaviour
 	public bool steamEnabled;
 
 	//Since it is on Awake, it runs before Start() of other gameobjects :)
+        //So, other steam logic scripts will be able to check if steam is active, without race conditions issues.
 	void Awake()
 	{
 		//Steam disabled aka normal build
