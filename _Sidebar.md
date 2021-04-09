@@ -123,7 +123,6 @@
 * [[Offline Mode]]<br>
 * [[Ping Pong]]<br>
 * [[Lobby System]]<br>
-* [[Steamworks P2P Integration]]<br>
 * [[Upgrading Forge Remastered to Develop branch or different version]]<br>
 * [[Forge Networking Classic to Remastered Migration Guide]]<br>
 * [[Script to easily use Forge Networking from sources]]<br>
