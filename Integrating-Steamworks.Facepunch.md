@@ -8,8 +8,8 @@ To rephrase the above:
 https://github.com/Facepunch/Facepunch.Steamworks/releases
 2. Unzip it
 3. Paste it onto your project, into an appropriate folder
-4. "If you use old versions of Unity or have worked on your project for a long time, your Scripting Runtime might be set to the default .NET 2.0, you'll need to set it to .NET 4.x."  
-This is on Edit -> Project Settings -> Player -> Other Settings -> Configuration -> Scripting Runtime Version -> .NET 4.x Equivalent
+4. _"If you use old versions of Unity or have worked on your project for a long time, your Scripting Runtime might be set to the default .NET 2.0, you'll need to set it to .NET 4.x."_
+Edit -> Project Settings -> Player -> Other Settings -> Configuration -> Scripting Runtime Version -> .NET 4.x Equivalent
 5. Create a gameobject called "Steam(Init)Manager" or whatever
 6. Create a script called "Steam(Init)Manager.cs"
 7. The code for this script/class:
