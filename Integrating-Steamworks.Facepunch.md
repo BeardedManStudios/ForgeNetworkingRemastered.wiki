@@ -62,12 +62,9 @@ public class SteamInitManager : MonoBehaviour
 
 	}
 	
-	// Update is called once per frame
+	//Every frame or so you should call RunCallbacks.
 	void Update ()
 	{
-		//Every frame or so you should call RunCallbacks.
-		//This isn't needed if you left asyncCallbacks as true in Client.Init
-                //because it'll be called every frame anyway (in the background).
 		Steamworks.SteamClient.RunCallbacks();
 	}
 
