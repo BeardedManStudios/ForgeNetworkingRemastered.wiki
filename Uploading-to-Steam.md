@@ -1,4 +1,4 @@
-## See this video mostly https://www.youtube.com/watch?v=rK5Fr5hhslM
+## Pretty much this video https://www.youtube.com/watch?v=rK5Fr5hhslM
 I will note the differences
 
 ================
