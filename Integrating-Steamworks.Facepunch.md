@@ -11,7 +11,7 @@ https://github.com/Facepunch/Facepunch.Steamworks/releases
 4. _"If you use old versions of Unity or have worked on your project for a long time, your Scripting Runtime might be set to the default .NET 2.0, you'll need to set it to .NET 4.x."_  
 Edit -> Project Settings -> Player -> Other Settings -> Configuration -> Scripting Runtime Version -> .NET 4.x Equivalent
 5. Create a gameobject called "SteamManager" to exist on the first scene of the game
-6. Create a script called "SteamManager.cs" to be attached on the above gameobject
+6. Create a script called "SteamManager" to be attached on the above gameobject
 7. The code for this script/class:
 ```csharp
 using System;
