@@ -1,0 +1,21 @@
+# See this video mostly  
+I will note the differences
+https://www.youtube.com/watch?v=rK5Fr5hhslM
+
+It is an outdated video, but it works great, and is a far better visual aid than this text.
+Mind you he has used Steamworks.NET instead of Steamworks.Facepunch, but he doesn't touch code here at all, so it doesn't matter.
+He has a SteamManager just like the [previously-made](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Integrating-Steamworks.Facepunch)
+
+Make a build, but make sure the build's name, is the same as what steam expects. See the image below.
+//TODO: Image
+
+Tools>ContentBuilder>Scripts  
+Should have different contents than you. You should have 4, instead of 2.
+Regardless, just replace the appID with your game's appID in all these files.
+And for the depot, do the same (find depot ID by going into your browser and your game, then SteamPipe>Depots)  
+It should be your id + 1 by default.  
+Don't forget to rename them, to match the proper ID btw!  
+
+Everything else is pretty much the same. It could be faster, and he does shill his game a bit much, but the video fully explains how to build.  
+
+Minor detail is that steam depots are like git. They notice diffs, and so, only the first build takes time to upload. So, the process to test should be pretty smooth.
