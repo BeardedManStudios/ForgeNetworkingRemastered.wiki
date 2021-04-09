@@ -7,7 +7,9 @@ Before continuing, I suggest reading/watching the below resources:
 https://github.com/Facepunch/Facepunch.Steamworks
 
 ### Demo of Forge&Steamworks.Facepunch Implementation
-Clean and perfectly working lobby, mixing Forge and Steam SDK  
+Clean and perfectly working!  
+Has fully functional lobby + friend + avatars  
+I highly suggest to read its code, if not use it outright to skip parts of this "tutorial"  
 https://github.com/phalasz/forgesteamworksexample
 
 ### Installing Steamworks.Facepunch
