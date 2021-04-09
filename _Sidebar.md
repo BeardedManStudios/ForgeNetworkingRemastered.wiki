@@ -124,6 +124,7 @@
 * [[Ping Pong]]<br>
 * [[Lobby System]]<br>
 * [[Steamworks P2P Integration]]<br>
+* [[Upgrading Forge Remastered to Develop branch or different version]]<br>
 * [[Forge Networking Classic to Remastered Migration Guide]]<br>
 * [[Script to easily use Forge Networking from sources]]<br>
 * [[Run Two Unity Instances with Shared Assets for Easiest Dedicated Client Workflow]]<br>
@@ -138,7 +139,9 @@
 
 <details open>
 <summary>Steamworks</summary>
+
 * [[Overview]]<br>
 * [[Integrating Steamworks.Facepunch]]<br>
 * [[Uploading to Steam]]<br>
+* [[Merging Steamworks.Facepunch with Forge]]<br>
 </details>
