@@ -1,4 +1,4 @@
-# See this video mostly  
+## See this video mostly  
 I will note the differences
 https://www.youtube.com/watch?v=rK5Fr5hhslM
 
@@ -6,8 +6,8 @@ It is an outdated video, but it works great, and is a far better visual aid than
 Mind you he has used Steamworks.NET instead of Steamworks.Facepunch, but he doesn't touch code here at all, so it doesn't matter.
 He has a SteamManager just like the [previously-made](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Integrating-Steamworks.Facepunch)
 
-Make a build, but make sure the build's name, is the same as what steam expects. See the image below.
-//TODO: Image
+Make a build, but make sure the build's name, is the same as what steam expects. See the image below. I name my steam builds "[GameTitle]Steam.exe"  
+![15](https://user-images.githubusercontent.com/25630803/114241093-7d596f00-993d-11eb-9fd0-825697cec381.PNG)
 
 Tools>ContentBuilder>Scripts  
 Should have different contents than you. You should have 4, instead of 2.
