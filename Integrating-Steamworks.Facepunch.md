@@ -1,6 +1,8 @@
 Follow this pretty much  
 https://wiki.facepunch.com/steamworks/Setting_Up
 
+===========================
+
 To rephrase the above:
 1. Download the releases  
 https://github.com/Facepunch/Facepunch.Steamworks/releases
@@ -88,3 +90,19 @@ public class SteamInitManager : MonoBehaviour
 	}
 }
 ```
+
+==========
+
+The 480 number above, is the app ID of your game.
+480 is the default spacewar, for testing.
+But you should use your own.
+This means having paid the steam fee, and going to https://partner.steamgames.com/ and logging in. It should be next to the title of your game, in a parenthesis. For example:
+
+Spacewar(480)
+
+
+==========
+
+Try testing the above code (don't forget to put steamEnabled = true), by building a build and running it with Steam open.
+It is unknown if it will work, as the proper way is to upload to Steam and download the build from Steam, like players do.
+See next part ;)
