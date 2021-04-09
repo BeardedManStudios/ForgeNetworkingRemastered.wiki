@@ -13,7 +13,7 @@ This is on Edit -> Project Settings -> Player -> Other Settings -> Configuration
 5. Create a gameobject called "Steam(Init)Manager" or whatever
 6. Create a script called "Steam(Init)Manager.cs"
 7. The code for this script/class:
-```
+```csharp
 using System;
 using Steamworks;
 using UnityEngine;
