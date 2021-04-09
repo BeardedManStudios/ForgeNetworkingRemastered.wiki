@@ -13,9 +13,9 @@ I highly suggest to read its code, if not use it outright to skip parts of this 
 https://github.com/phalasz/forgesteamworksexample
 
 ### Installing Steamworks.Facepunch
-It includes the latest Steam SDK. Just follow the instructions, aka copy-paste it on your project, and write the code it says, on appropriate gameobjects.
-https://wiki.facepunch.com/steamworks/Installing_For_Unity
-Alternative link:
+It includes the latest Steam SDK. Just follow the instructions, aka copy-paste it on your project, and write the code it says, on appropriate gameobjects.  
+https://wiki.facepunch.com/steamworks/Installing_For_Unity  
+Alternative link:  
 https://wiki.facepunch.com/steamworks/Setting_Up
 
 ### Original/Raw installation, of Steamworks.NET (NOT FACEPUNCH!!)
