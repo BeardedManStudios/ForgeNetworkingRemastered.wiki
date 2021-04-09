@@ -139,5 +139,5 @@
 <details open>
 <summary>Steamworks</summary>
 * [[Overview]]<br>
-* [[Integrating your Unity game with Steam]]<br>
+* [[Integrating Steamworks.Facepunch]]<br>
 </details>
