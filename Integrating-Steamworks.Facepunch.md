@@ -104,6 +104,6 @@ Spacewar(480)
 
 ==========
 
-Try testing the above code (don't forget to put steamEnabled = true), by building a build and running it with Steam open.
-It is unknown if it will work, as the proper way is to upload to Steam and download the build from Steam, like players do.
+Try testing the above code (don't forget to put steamEnabled = true), by building a build and running it with Steam open.  
+It is unknown if it will work, as the proper way is to upload to Steam and download the build from Steam, like players do.  
 See next part ;)
