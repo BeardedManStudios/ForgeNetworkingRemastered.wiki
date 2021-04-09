@@ -10,18 +10,18 @@ https://github.com/Facepunch/Facepunch.Steamworks/releases
 3. Paste it onto your project, into an appropriate folder
 4. _"If you use old versions of Unity or have worked on your project for a long time, your Scripting Runtime might be set to the default .NET 2.0, you'll need to set it to .NET 4.x."_  
 Edit -> Project Settings -> Player -> Other Settings -> Configuration -> Scripting Runtime Version -> .NET 4.x Equivalent
-5. Create a gameobject called "Steam(Init)Manager" to exist on the first scene of the game
-6. Create a script called "Steam(Init)Manager.cs" to be attached on the above gameobject
+5. Create a gameobject called "SteamManager" to exist on the first scene of the game
+6. Create a script called "SteamManager.cs" to be attached on the above gameobject
 7. The code for this script/class:
 ```csharp
 using System;
 using Steamworks;
 using UnityEngine;
 
-public class SteamInitManager : MonoBehaviour
+public class SteamManager : MonoBehaviour
 {
 	//This is literally a singleton.
-	public static SteamInitManager globalInstance;
+	public static SteamManager globalInstance;
 
 	//This boolean exists because you may want a build to not use Steam.
 	//Without this, every build will try to open steam, or bug heavily lmao
@@ -54,12 +54,6 @@ public class SteamInitManager : MonoBehaviour
 			BeardedManStudios.Forge.Logging.BMSLog.LogException("Steam Client could not be initialized");
 			throw e;
 		}
-	}
-
-	// Use this for initialization
-	void Start ()
-	{
-
 	}
 	
 	//Every frame or so you should call RunCallbacks.
