@@ -9,6 +9,9 @@ He has a SteamManager just like the [previously-made](https://github.com/Bearded
 
 Make a build, but make sure the build's name, is the same as what steam expects. See the image below. I name my steam builds "[GameTitle]Steam.exe"  
 ![15](https://user-images.githubusercontent.com/25630803/114241093-7d596f00-993d-11eb-9fd0-825697cec381.PNG)
+  
+  
+================
 
 Tools>ContentBuilder>Scripts  
 Should have different contents than you. You should have 4, instead of 2.
