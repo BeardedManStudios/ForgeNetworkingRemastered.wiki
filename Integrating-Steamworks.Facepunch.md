@@ -47,8 +47,7 @@ public class SteamInitManager : MonoBehaviour
 
 		try
 		{
-			SteamClient.Init(480);
-			//Invoke("LoadMenu", 1.0f);
+			SteamClient.Init(480);//See 480 number at the bottom.
 		}
 		catch (Exception e)
 		{
