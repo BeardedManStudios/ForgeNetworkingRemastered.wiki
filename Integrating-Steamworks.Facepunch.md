@@ -97,7 +97,8 @@ public class SteamInitManager : MonoBehaviour
 The 480 number above, is the app ID of your game.
 480 is the default spacewar, for testing.
 But you should use your own.
-This means having paid the steam fee, and going to https://partner.steamgames.com/ and logging in. It should be next to the title of your game, in a parenthesis. For example:
+This means having paid the steam fee, and going to https://partner.steamgames.com/ and logging in. It should be next to the title of your game, in a parenthesis.  
+For example:
 
 Spacewar(480)
 
