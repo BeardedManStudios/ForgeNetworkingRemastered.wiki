@@ -1,6 +1,7 @@
-## See this video mostly  
+## See this video mostly https://www.youtube.com/watch?v=rK5Fr5hhslM
 I will note the differences
-https://www.youtube.com/watch?v=rK5Fr5hhslM
+
+================
 
 It is an outdated video, but it works great, and is a far better visual aid than this text.
 Mind you he has used Steamworks.NET instead of Steamworks.Facepunch, but he doesn't touch code here at all, so it doesn't matter.
