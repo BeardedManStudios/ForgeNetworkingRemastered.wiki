@@ -22,6 +22,6 @@ Don't forget to rename them, to match the proper ID btw!
 
 Everything else is pretty much the same. It could be faster, and he does shill his game a bit much, but the video fully explains how to build.  
 
-Minor detail is that steam depots are like git. They notice diffs, and so, only the first build takes time to upload.  
+Please note that steam depots are like git. They notice diffs, and so, only the first build takes time to upload.  
 So, the process to test should be pretty smooth.  
 If you did the [integration with Steamworks.Facepunch](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/wiki/Integrating-Steamworks.Facepunch), try logging out and logging in Steam, before opening the game. You should see the steam layout :)
