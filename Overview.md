@@ -7,7 +7,7 @@ Before continuing, I suggest reading/watching the below resources:
 https://github.com/Facepunch/Facepunch.Steamworks
 
 ### Demo of Forge&Steamworks.Facepunch Implementation
-Clean and perfectly working lobby, mixing Forge and Steam SDK
+Clean and perfectly working lobby, mixing Forge and Steam SDK  
 https://github.com/phalasz/forgesteamworksexample
 
 ### Installing Steamworks.Facepunch
@@ -17,7 +17,7 @@ Alternative link:
 https://wiki.facepunch.com/steamworks/Setting_Up
 
 ### Original/Raw installation, of Steamworks.NET (NOT FACEPUNCH!!)
-It is good to see how it originally works, with steam_app_id etc etc
+It is good to see how it originally works, with steam_app_id etc etc  
 https://www.youtube.com/watch?v=o5-Y-5Dtg_c
 
 ### Uploading to Steam&Managing Builds (using Steamworks.NET, not FACEPUNCH, but the process is the same pretty much)
