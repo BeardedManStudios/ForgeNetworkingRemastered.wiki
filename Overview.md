@@ -16,7 +16,6 @@ https://github.com/phalasz/forgesteamworksexample
 https://steamworks.github.io/installation/
 
 ### Original/Raw installation, of Steamworks.NET
-Great video aid
 https://www.youtube.com/watch?v=o5-Y-5Dtg_c
 
 ### Uploading to Steam&Managing Builds
