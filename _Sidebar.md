@@ -140,7 +140,7 @@
 <summary>Steamworks</summary>
 
 * [[Overview]]<br>
-* [[Integrating Steamworks.Facepunch]]<br>
+* [[Integrating Steamworks.NET with Unity]]<br>
 * [[Uploading to Steam]]<br>
 * [[Merging Steamworks.Facepunch with Forge]]<br>
 </details>
