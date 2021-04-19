@@ -1,5 +1,6 @@
 ## Installation
 ### Choose one of the following options
+<details open>
 <summary>Install from source - stable (master branch)</summary>
 1) Clone the source<br>
 2) Copy the ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\ folder into your Assets folder<br>
