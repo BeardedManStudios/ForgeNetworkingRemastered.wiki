@@ -1,11 +1,5 @@
 ## Installation
 ### Choose one of the following options
-<details open>
-<summary>Install from Asset store package</summary>
-1) Remove any old installation of Forge if you have installed it before March 2019 and have not yet updated <br>
-2) Install new version from Asset store.
-</details>
-<details closed>
 <summary>Install from source - stable (master branch)</summary>
 1) Clone the source<br>
 2) Copy the ForgeNetworkingRemastered\Forge Networking Remastered Unity\Assets\Bearded Man Studios Inc\ folder into your Assets folder<br>
