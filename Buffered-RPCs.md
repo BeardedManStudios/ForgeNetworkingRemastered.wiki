@@ -9,5 +9,5 @@ float explosionVelocity = 99.98f;
 networkObject.SendRpc(RPC_BLOWUP_BARREL, Receivers.AllBuffered, explosionVelocity);
 ```
 
-# Overall ordering not gauranteed
+# Overall ordering not guaranteed
 Even though you can trust a script to run itself in the correct playback order, if you have multiple scripts with multiple Network Objects that are all calling distinct RPCs, the playback ordering of those RPCs will likely not be the same as they occured on the server originally. Be sure to take this into consideration when designing your system.
