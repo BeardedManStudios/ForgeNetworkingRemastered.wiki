@@ -2,9 +2,9 @@
 <details open>
 <summary>Getting Started</summary>
 
-* [Getting Started](https://tracker.iplocation.net/jawi/)<br>
+* [[Getting Started]]<br>
 * [[Basic Moving Cube Example]]<br>
-* [Basic RPC Example](https://tracker.iplocation.net/jawi/)<br>
+* [[Basic RPC Example]]<br>
 * [[Basic Instantiation Example]]<br>
 * [[Jump Start Guide]]<br>
 </details>
@@ -12,7 +12,7 @@
 <details closed>
 <summary>Network Contract Wizard (NCW)</summary>
 
-* [Network Contract Wizard (NCW)](https://tracker.iplocation.net/jawi/)<br>
+* [[Network Contract Wizard (NCW)]]<br>
 * [[Extending Generated Classes]]<br>
 * [[Name Collision Issues]]<br>
 </details>
